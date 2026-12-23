@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvf-mat"
+version = "0.1.0"
+description = "Continuum Vector-Field Multi-Agent Architecture: PDE-driven latent field with threshold-activated local agents"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch"]  # tested with 2.15.0
+
+[tool.setuptools]
+packages = ["cvf_mat"]  # flat layout: each checkout / worktree imports its own code
