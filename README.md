@@ -1,6 +1,6 @@
 # CVF-MAT
 
-**Continuum Vector-Field Multi-Agent Architecture.** Prototipo sperimentale che sostituisce il grafo discreto dei sistemi multi-agente (LangGraph, CrewAI) con un campo latente continuo Φ(x, t), fatto evolvere da una PDE di reazione-diffusione. Agenti locali si attivano dove la concentrazione supera una soglia, leggono il campo, producono un output discreto e scrivono il proprio effetto nel campo.
+**Continuum Vector-Field Multi-Agent Architecture.** Prototipo sperimentale che sostituisce il grafo discreto dei sistemi multi-agente (LangGraph, CrewAI) con un campo latente continuo Φ(x, t), fatto evolvere da una PDE di reazione-diffusione-advezione. Agenti locali si attivano dove la concentrazione supera una soglia, leggono il campo, producono un output discreto e scrivono il proprio effetto nel campo.
 
 Stato: v0.1.0, nucleo numerico senza encoder né agenti reali. Il modello e le scelte numeriche sono spiegati nei commenti dei moduli.
 
@@ -46,6 +46,8 @@ with torch.no_grad():
         for site, result in dispatch(field, gate, agent, radius=3):
             print(step, result, round(site.energy, 2))
 ```
+
+Un agente che fallisce può segnalarlo aggiungendo valore al foglio `error` nella sua modifica: il lavoro che resta si allontana da solo da quella zona, senza una logica di retry.
 
 ## Struttura
 

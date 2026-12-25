@@ -19,11 +19,12 @@ from torch import Tensor  # il tipo delle griglie di numeri, usato nelle firme
 
 ##-- Singolo foglio --
 # Un foglio del campo.
-@dataclass(frozen=True)
+@dataclass(frozen=True) # costruttore, immutabile, confrontabile
 class LayerStructure:
     name: str  # math: il pedice di Φ_name
     channels: int = 1  # numeri salvati in ogni cella  math: componenti di Φ_name
     diffusion_rate: float = 0.1  # velocità iniziale con cui si allarga; poi è apprendibile  math: D
+    error_avoidance: float = 0.0  # quanto in fretta si allontana dalle zone a rischio; 0 = resta dov'è  math: μ
 
 
 ##-- Pila di fogli --
@@ -46,13 +47,17 @@ class FieldStructure:
         # Controlli di consistenza al momento della creazione dell'oggetto
         if self.edges not in PADDING_TYPE:
             raise ValueError(f"edges must be one of {tuple(PADDING_TYPE)}, got {self.edges!r}")
+        
         names = [layer.name for layer in self.layers]
         if len(set(names)) != len(names):
             raise ValueError("layer names must be unique")
+        
+        if "error" not in names and any(layer.error_avoidance for layer in self.layers):
+            raise ValueError("error_avoidance needs a layer named 'error'")
 
     # Proprietà calcolate a partire dagli attributi
 
-    # Numero totale di canali C.
+    # Numero totale di canali C
     @property
     def channels(self) -> int:
         return sum(layer.channels for layer in self.layers)  # math: C
@@ -109,9 +114,12 @@ def default_structure(
     return FieldStructure(
         layers=(
             # Quanto lavoro attende. Si allarga più in fretta, così richieste vicine si sovrappongono.
-            LayerStructure("task", 1, diffusion_rate=0.20),  # math: Φ_task
-            # Di cosa tratta il lavoro. Si allarga poco, per restare dov'è stato scritto.
-            LayerStructure("execution", execution_channels, diffusion_rate=0.05),  # math: Φ_execution
+            LayerStructure("task", 1, diffusion_rate=0.20, error_avoidance=1.0),  # math: Φ_task
+            
+            # Di cosa tratta il lavoro. Si allarga poco, per restare dov'è stato scritto,
+            # ma evita l'errore come "task", altrimenti la descrizione si staccherebbe dal lavoro.
+            LayerStructure("execution", execution_channels, diffusion_rate=0.05, error_avoidance=1.0),  # math: Φ_execution
+            
             # Quanto è rischioso lavorare in quella zona.
             LayerStructure("error", 1, diffusion_rate=0.10),  # math: Φ_error
         ),
