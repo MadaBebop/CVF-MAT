@@ -1,4 +1,5 @@
-"""Decide dove si attivano gli agenti: dal campo continuo a una lista di siti.
+"""
+Decide dove si attivano gli agenti: dal campo continuo a una lista di siti.
 
 Un sito è una cella in cui il campo è concentrato oltre una soglia ed è un
 picco: così una richiesta attiva un solo agente, non uno per cella.
@@ -67,8 +68,7 @@ class ActivationGate(nn.Module):
         # Chiamate di pausa rimaste per ogni cella; creato alla prima chiamata.
         self._silent_for: Tensor | None = None
 
-    # --- Energia -------------------------------------------------------------
-
+    # -- Energia --
     # Energia di ogni cella: [parallel, rows, cols].
     def energy(self, state: Tensor) -> Tensor:  # math: Φ → e(x)
         watched = state[:, self.watched_channels]  # math: Φ_w
@@ -91,8 +91,7 @@ class ActivationGate(nn.Module):
     ) -> Tensor:
         return torch.sigmoid((self.energy(state) - self.threshold) / transition_width)  # math: m(x) = σ((e(x) − ε) / τ)
 
-    # --- Scelta dei siti -----------------------------------------------------
-
+    # -- Scelta dei siti --
     # Azzera le pause, per ripartire con un campo nuovo.
     def reset(self) -> None:
         self._silent_for = None
