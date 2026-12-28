@@ -1,0 +1,501 @@
+system,project,finished,calls,failed,too_early,repeated,guessed
+ideal graph,0,1,9,0,0,0,0
+ideal graph,1,1,9,0,0,0,0
+ideal graph,2,1,9,0,0,0,0
+ideal graph,3,1,9,0,0,0,0
+ideal graph,4,1,9,0,0,0,0
+ideal graph,5,1,9,0,0,0,0
+ideal graph,6,1,9,0,0,0,0
+ideal graph,7,1,9,0,0,0,0
+ideal graph,8,1,12,3,0,0,0
+ideal graph,9,1,10,1,0,0,0
+ideal graph,10,1,9,0,0,0,0
+ideal graph,11,1,9,0,0,0,0
+ideal graph,12,1,9,0,0,0,0
+ideal graph,13,1,9,0,0,0,0
+ideal graph,14,1,9,0,0,0,0
+ideal graph,15,1,11,2,0,0,0
+ideal graph,16,1,11,2,0,0,0
+ideal graph,17,1,9,0,0,0,0
+ideal graph,18,1,11,2,0,0,0
+ideal graph,19,1,9,0,0,0,0
+ideal graph,20,1,9,0,0,0,0
+ideal graph,21,1,9,0,0,0,0
+ideal graph,22,1,9,0,0,0,0
+ideal graph,23,1,11,2,0,0,0
+ideal graph,24,1,9,0,0,0,0
+ideal graph,25,1,9,0,0,0,0
+ideal graph,26,1,16,7,0,0,0
+ideal graph,27,1,17,8,0,0,0
+ideal graph,28,1,9,0,0,0,0
+ideal graph,29,1,9,0,0,0,0
+ideal graph,30,1,9,0,0,0,0
+ideal graph,31,1,9,0,0,0,0
+ideal graph,32,1,10,1,0,0,0
+ideal graph,33,1,11,2,0,0,0
+ideal graph,34,1,9,0,0,0,0
+ideal graph,35,1,9,0,0,0,0
+ideal graph,36,1,9,0,0,0,0
+ideal graph,37,1,9,0,0,0,0
+ideal graph,38,1,10,1,0,0,0
+ideal graph,39,1,9,0,0,0,0
+ideal graph,40,1,17,8,0,0,0
+ideal graph,41,1,11,2,0,0,0
+ideal graph,42,1,9,0,0,0,0
+ideal graph,43,1,9,0,0,0,0
+ideal graph,44,1,10,1,0,0,0
+ideal graph,45,1,9,0,0,0,0
+ideal graph,46,1,9,0,0,0,0
+ideal graph,47,1,9,0,0,0,0
+ideal graph,48,1,9,0,0,0,0
+ideal graph,49,1,9,0,0,0,0
+ideal graph,50,1,9,0,0,0,0
+ideal graph,51,1,9,0,0,0,0
+ideal graph,52,1,9,0,0,0,0
+ideal graph,53,1,9,0,0,0,0
+ideal graph,54,1,10,1,0,0,0
+ideal graph,55,1,9,0,0,0,0
+ideal graph,56,1,10,1,0,0,0
+ideal graph,57,1,9,0,0,0,0
+ideal graph,58,1,9,0,0,0,0
+ideal graph,59,1,9,0,0,0,0
+ideal graph,60,1,9,0,0,0,0
+ideal graph,61,1,9,0,0,0,0
+ideal graph,62,1,11,2,0,0,0
+ideal graph,63,1,9,0,0,0,0
+ideal graph,64,1,9,0,0,0,0
+ideal graph,65,1,10,1,0,0,0
+ideal graph,66,1,9,0,0,0,0
+ideal graph,67,1,9,0,0,0,0
+ideal graph,68,1,9,0,0,0,0
+ideal graph,69,1,10,1,0,0,0
+ideal graph,70,1,9,0,0,0,0
+ideal graph,71,1,9,0,0,0,0
+ideal graph,72,1,9,0,0,0,0
+ideal graph,73,1,19,10,0,0,0
+ideal graph,74,1,11,2,0,0,0
+ideal graph,75,1,11,2,0,0,0
+ideal graph,76,1,9,0,0,0,0
+ideal graph,77,1,9,0,0,0,0
+ideal graph,78,1,9,0,0,0,0
+ideal graph,79,1,9,0,0,0,0
+ideal graph,80,1,9,0,0,0,0
+ideal graph,81,1,12,3,0,0,0
+ideal graph,82,1,17,8,0,0,0
+ideal graph,83,1,9,0,0,0,0
+ideal graph,84,1,41,32,0,0,0
+ideal graph,85,1,9,0,0,0,0
+ideal graph,86,1,9,0,0,0,0
+ideal graph,87,1,9,0,0,0,0
+ideal graph,88,1,9,0,0,0,0
+ideal graph,89,1,11,2,0,0,0
+ideal graph,90,1,9,0,0,0,0
+ideal graph,91,1,17,8,0,0,0
+ideal graph,92,1,9,0,0,0,0
+ideal graph,93,1,12,3,0,0,0
+ideal graph,94,1,10,1,0,0,0
+ideal graph,95,1,9,0,0,0,0
+ideal graph,96,1,9,0,0,0,0
+ideal graph,97,1,9,0,0,0,0
+ideal graph,98,1,9,0,0,0,0
+ideal graph,99,1,10,1,0,0,0
+"handwritten graph, 4 tries",0,1,9,0,0,0,0
+"handwritten graph, 4 tries",1,1,9,0,0,0,0
+"handwritten graph, 4 tries",2,1,9,0,0,0,0
+"handwritten graph, 4 tries",3,1,9,0,0,0,0
+"handwritten graph, 4 tries",4,1,9,0,0,0,0
+"handwritten graph, 4 tries",5,1,9,0,0,0,0
+"handwritten graph, 4 tries",6,1,9,0,0,0,0
+"handwritten graph, 4 tries",7,1,9,0,0,0,0
+"handwritten graph, 4 tries",8,1,12,3,0,0,0
+"handwritten graph, 4 tries",9,1,10,1,0,0,0
+"handwritten graph, 4 tries",10,1,9,0,0,0,0
+"handwritten graph, 4 tries",11,1,9,0,0,0,0
+"handwritten graph, 4 tries",12,1,9,0,0,0,0
+"handwritten graph, 4 tries",13,1,9,0,0,0,0
+"handwritten graph, 4 tries",14,1,9,0,0,0,0
+"handwritten graph, 4 tries",15,1,11,2,0,0,0
+"handwritten graph, 4 tries",16,1,11,2,0,0,0
+"handwritten graph, 4 tries",17,1,9,0,0,0,0
+"handwritten graph, 4 tries",18,1,11,2,0,0,0
+"handwritten graph, 4 tries",19,1,9,0,0,0,0
+"handwritten graph, 4 tries",20,1,9,0,0,0,0
+"handwritten graph, 4 tries",21,1,9,0,0,0,0
+"handwritten graph, 4 tries",22,1,9,0,0,0,0
+"handwritten graph, 4 tries",23,1,11,2,0,0,0
+"handwritten graph, 4 tries",24,1,9,0,0,0,0
+"handwritten graph, 4 tries",25,1,9,0,0,0,0
+"handwritten graph, 4 tries",26,0,4,4,0,0,0
+"handwritten graph, 4 tries",27,0,4,4,0,0,0
+"handwritten graph, 4 tries",28,1,9,0,0,0,0
+"handwritten graph, 4 tries",29,1,9,0,0,0,0
+"handwritten graph, 4 tries",30,1,9,0,0,0,0
+"handwritten graph, 4 tries",31,1,9,0,0,0,0
+"handwritten graph, 4 tries",32,1,10,1,0,0,0
+"handwritten graph, 4 tries",33,1,11,2,0,0,0
+"handwritten graph, 4 tries",34,1,9,0,0,0,0
+"handwritten graph, 4 tries",35,1,9,0,0,0,0
+"handwritten graph, 4 tries",36,1,9,0,0,0,0
+"handwritten graph, 4 tries",37,1,9,0,0,0,0
+"handwritten graph, 4 tries",38,1,10,1,0,0,0
+"handwritten graph, 4 tries",39,1,9,0,0,0,0
+"handwritten graph, 4 tries",40,0,4,4,0,0,0
+"handwritten graph, 4 tries",41,1,11,2,0,0,0
+"handwritten graph, 4 tries",42,1,9,0,0,0,0
+"handwritten graph, 4 tries",43,1,9,0,0,0,0
+"handwritten graph, 4 tries",44,1,10,1,0,0,0
+"handwritten graph, 4 tries",45,1,9,0,0,0,0
+"handwritten graph, 4 tries",46,1,9,0,0,0,0
+"handwritten graph, 4 tries",47,1,9,0,0,0,0
+"handwritten graph, 4 tries",48,1,9,0,0,0,0
+"handwritten graph, 4 tries",49,1,9,0,0,0,0
+"handwritten graph, 4 tries",50,1,9,0,0,0,0
+"handwritten graph, 4 tries",51,1,9,0,0,0,0
+"handwritten graph, 4 tries",52,1,9,0,0,0,0
+"handwritten graph, 4 tries",53,1,9,0,0,0,0
+"handwritten graph, 4 tries",54,1,10,1,0,0,0
+"handwritten graph, 4 tries",55,1,9,0,0,0,0
+"handwritten graph, 4 tries",56,1,10,1,0,0,0
+"handwritten graph, 4 tries",57,1,9,0,0,0,0
+"handwritten graph, 4 tries",58,1,9,0,0,0,0
+"handwritten graph, 4 tries",59,1,9,0,0,0,0
+"handwritten graph, 4 tries",60,1,9,0,0,0,0
+"handwritten graph, 4 tries",61,1,9,0,0,0,0
+"handwritten graph, 4 tries",62,1,11,2,0,0,0
+"handwritten graph, 4 tries",63,1,9,0,0,0,0
+"handwritten graph, 4 tries",64,1,9,0,0,0,0
+"handwritten graph, 4 tries",65,1,10,1,0,0,0
+"handwritten graph, 4 tries",66,1,9,0,0,0,0
+"handwritten graph, 4 tries",67,1,9,0,0,0,0
+"handwritten graph, 4 tries",68,1,9,0,0,0,0
+"handwritten graph, 4 tries",69,1,10,1,0,0,0
+"handwritten graph, 4 tries",70,1,9,0,0,0,0
+"handwritten graph, 4 tries",71,1,9,0,0,0,0
+"handwritten graph, 4 tries",72,1,9,0,0,0,0
+"handwritten graph, 4 tries",73,0,12,4,0,0,0
+"handwritten graph, 4 tries",74,1,11,2,0,0,0
+"handwritten graph, 4 tries",75,1,11,2,0,0,0
+"handwritten graph, 4 tries",76,1,9,0,0,0,0
+"handwritten graph, 4 tries",77,1,9,0,0,0,0
+"handwritten graph, 4 tries",78,1,9,0,0,0,0
+"handwritten graph, 4 tries",79,1,9,0,0,0,0
+"handwritten graph, 4 tries",80,1,9,0,0,0,0
+"handwritten graph, 4 tries",81,1,12,3,0,0,0
+"handwritten graph, 4 tries",82,0,4,4,0,0,0
+"handwritten graph, 4 tries",83,1,9,0,0,0,0
+"handwritten graph, 4 tries",84,0,4,4,0,0,0
+"handwritten graph, 4 tries",85,1,9,0,0,0,0
+"handwritten graph, 4 tries",86,1,9,0,0,0,0
+"handwritten graph, 4 tries",87,1,9,0,0,0,0
+"handwritten graph, 4 tries",88,1,9,0,0,0,0
+"handwritten graph, 4 tries",89,1,11,2,0,0,0
+"handwritten graph, 4 tries",90,1,9,0,0,0,0
+"handwritten graph, 4 tries",91,0,11,4,0,0,0
+"handwritten graph, 4 tries",92,1,9,0,0,0,0
+"handwritten graph, 4 tries",93,1,12,3,0,0,0
+"handwritten graph, 4 tries",94,1,10,1,0,0,0
+"handwritten graph, 4 tries",95,1,9,0,0,0,0
+"handwritten graph, 4 tries",96,1,9,0,0,0,0
+"handwritten graph, 4 tries",97,1,9,0,0,0,0
+"handwritten graph, 4 tries",98,1,9,0,0,0,0
+"handwritten graph, 4 tries",99,1,10,1,0,0,0
+field,0,1,9,0,0,0,0
+field,1,1,9,0,0,0,0
+field,2,1,9,0,0,0,0
+field,3,1,9,0,0,0,0
+field,4,1,10,0,0,1,0
+field,5,1,10,0,0,1,0
+field,6,1,9,0,0,0,0
+field,7,1,10,0,0,1,0
+field,8,1,13,3,0,1,0
+field,9,1,11,1,0,1,0
+field,10,1,10,0,0,1,0
+field,11,1,9,0,0,0,0
+field,12,1,9,0,0,0,0
+field,13,1,11,0,0,2,0
+field,14,1,9,0,0,0,0
+field,15,1,11,2,0,0,0
+field,16,1,12,2,0,1,0
+field,17,1,10,0,0,1,0
+field,18,1,13,2,0,2,0
+field,19,1,10,0,0,1,0
+field,20,1,9,0,0,0,0
+field,21,1,9,0,0,0,0
+field,22,1,9,0,0,0,0
+field,23,1,11,2,0,0,0
+field,24,1,9,0,0,0,0
+field,25,1,9,0,0,0,0
+field,26,1,18,7,0,2,0
+field,27,1,17,8,0,0,0
+field,28,1,10,0,0,1,0
+field,29,1,9,0,0,0,0
+field,30,1,9,0,0,0,0
+field,31,1,10,0,0,1,0
+field,32,1,11,1,0,1,0
+field,33,1,11,2,0,0,0
+field,34,1,9,0,0,0,0
+field,35,1,10,0,0,1,0
+field,36,1,9,0,0,0,0
+field,37,1,10,0,0,1,0
+field,38,1,12,1,0,2,0
+field,39,1,9,0,0,0,0
+field,40,1,18,8,0,1,0
+field,41,1,11,2,0,0,0
+field,42,1,9,0,0,0,0
+field,43,1,10,0,0,1,0
+field,44,1,10,1,0,0,0
+field,45,1,9,0,0,0,0
+field,46,1,9,0,0,0,0
+field,47,1,9,0,0,0,0
+field,48,1,10,0,0,1,0
+field,49,1,9,0,0,0,0
+field,50,1,10,0,0,1,0
+field,51,1,9,0,0,0,0
+field,52,1,9,0,0,0,0
+field,53,1,9,0,0,0,0
+field,54,1,12,1,0,2,0
+field,55,1,9,0,0,0,0
+field,56,1,10,1,0,0,0
+field,57,1,9,0,0,0,0
+field,58,1,9,0,0,0,0
+field,59,1,9,0,0,0,0
+field,60,1,9,0,0,0,0
+field,61,1,9,0,0,0,0
+field,62,1,12,2,0,1,0
+field,63,1,9,0,0,0,0
+field,64,1,9,0,0,0,0
+field,65,1,12,1,0,2,0
+field,66,1,9,0,0,0,0
+field,67,1,10,0,0,1,0
+field,68,1,9,0,0,0,0
+field,69,1,11,1,0,1,0
+field,70,1,9,0,0,0,0
+field,71,1,10,0,0,1,0
+field,72,1,10,0,0,1,0
+field,73,1,19,10,0,0,0
+field,74,1,11,2,0,0,0
+field,75,1,11,2,0,0,0
+field,76,1,10,0,0,1,0
+field,77,1,9,0,0,0,0
+field,78,1,9,0,0,0,0
+field,79,1,9,0,0,0,0
+field,80,1,9,0,0,0,0
+field,81,1,13,3,0,1,0
+field,82,1,19,8,0,2,0
+field,83,1,10,0,0,1,0
+field,84,1,43,32,0,2,0
+field,85,1,9,0,0,0,0
+field,86,1,9,0,0,0,0
+field,87,1,10,0,0,1,0
+field,88,1,9,0,0,0,0
+field,89,1,13,2,0,2,0
+field,90,1,9,0,0,0,0
+field,91,1,17,8,0,0,0
+field,92,1,9,0,0,0,0
+field,93,1,13,3,0,1,0
+field,94,1,11,1,0,1,0
+field,95,1,10,0,0,1,0
+field,96,1,10,0,0,1,0
+field,97,1,11,0,0,2,0
+field,98,1,9,0,0,0,0
+field,99,1,10,1,0,0,0
+"field, learned rule",0,1,9,0,0,0,0
+"field, learned rule",1,1,9,0,0,0,0
+"field, learned rule",2,1,9,0,0,0,0
+"field, learned rule",3,1,9,0,0,0,0
+"field, learned rule",4,1,9,0,0,0,0
+"field, learned rule",5,1,9,0,0,0,0
+"field, learned rule",6,1,9,0,0,0,0
+"field, learned rule",7,1,9,0,0,0,0
+"field, learned rule",8,1,13,3,0,1,0
+"field, learned rule",9,1,11,1,0,1,0
+"field, learned rule",10,1,9,0,0,0,0
+"field, learned rule",11,1,9,0,0,0,0
+"field, learned rule",12,1,10,0,0,1,0
+"field, learned rule",13,1,9,0,0,0,0
+"field, learned rule",14,1,9,0,0,0,0
+"field, learned rule",15,1,11,2,0,0,0
+"field, learned rule",16,1,12,2,0,1,0
+"field, learned rule",17,1,9,0,0,0,0
+"field, learned rule",18,1,11,2,0,0,0
+"field, learned rule",19,1,10,0,0,1,0
+"field, learned rule",20,1,9,0,0,0,0
+"field, learned rule",21,1,9,0,0,0,0
+"field, learned rule",22,1,9,0,0,0,0
+"field, learned rule",23,1,11,2,0,0,0
+"field, learned rule",24,1,9,0,0,0,0
+"field, learned rule",25,1,9,0,0,0,0
+"field, learned rule",26,1,18,7,0,2,0
+"field, learned rule",27,1,17,8,0,0,0
+"field, learned rule",28,1,9,0,0,0,0
+"field, learned rule",29,1,9,0,0,0,0
+"field, learned rule",30,1,9,0,0,0,0
+"field, learned rule",31,1,9,0,0,0,0
+"field, learned rule",32,1,10,1,0,0,0
+"field, learned rule",33,1,11,2,0,0,0
+"field, learned rule",34,1,9,0,0,0,0
+"field, learned rule",35,1,9,0,0,0,0
+"field, learned rule",36,1,9,0,0,0,0
+"field, learned rule",37,1,9,0,0,0,0
+"field, learned rule",38,1,10,1,0,0,0
+"field, learned rule",39,1,9,0,0,0,0
+"field, learned rule",40,1,18,8,0,1,0
+"field, learned rule",41,1,11,2,0,0,0
+"field, learned rule",42,1,9,0,0,0,0
+"field, learned rule",43,1,9,0,0,0,0
+"field, learned rule",44,1,10,1,0,0,0
+"field, learned rule",45,1,9,0,0,0,0
+"field, learned rule",46,1,9,0,0,0,0
+"field, learned rule",47,1,9,0,0,0,0
+"field, learned rule",48,1,9,0,0,0,0
+"field, learned rule",49,1,9,0,0,0,0
+"field, learned rule",50,1,9,0,0,0,0
+"field, learned rule",51,1,9,0,0,0,0
+"field, learned rule",52,1,9,0,0,0,0
+"field, learned rule",53,1,9,0,0,0,0
+"field, learned rule",54,1,10,1,0,0,0
+"field, learned rule",55,1,9,0,0,0,0
+"field, learned rule",56,1,10,1,0,0,0
+"field, learned rule",57,1,9,0,0,0,0
+"field, learned rule",58,1,9,0,0,0,0
+"field, learned rule",59,1,9,0,0,0,0
+"field, learned rule",60,1,9,0,0,0,0
+"field, learned rule",61,1,9,0,0,0,0
+"field, learned rule",62,1,11,2,0,0,0
+"field, learned rule",63,1,9,0,0,0,0
+"field, learned rule",64,1,9,0,0,0,0
+"field, learned rule",65,1,11,1,0,1,0
+"field, learned rule",66,1,9,0,0,0,0
+"field, learned rule",67,1,10,0,0,1,0
+"field, learned rule",68,1,9,0,0,0,0
+"field, learned rule",69,1,10,1,0,0,0
+"field, learned rule",70,1,9,0,0,0,0
+"field, learned rule",71,1,9,0,0,0,0
+"field, learned rule",72,1,10,0,0,1,0
+"field, learned rule",73,1,19,10,0,0,0
+"field, learned rule",74,1,11,2,0,0,0
+"field, learned rule",75,1,11,2,0,0,0
+"field, learned rule",76,1,9,0,0,0,0
+"field, learned rule",77,1,9,0,0,0,0
+"field, learned rule",78,1,9,0,0,0,0
+"field, learned rule",79,1,9,0,0,0,0
+"field, learned rule",80,1,9,0,0,0,0
+"field, learned rule",81,1,13,3,0,1,0
+"field, learned rule",82,1,19,8,0,2,0
+"field, learned rule",83,1,9,0,0,0,0
+"field, learned rule",84,1,43,32,0,2,0
+"field, learned rule",85,1,9,0,0,0,0
+"field, learned rule",86,1,9,0,0,0,0
+"field, learned rule",87,1,9,0,0,0,0
+"field, learned rule",88,1,9,0,0,0,0
+"field, learned rule",89,1,12,2,0,1,0
+"field, learned rule",90,1,9,0,0,0,0
+"field, learned rule",91,1,17,8,0,0,0
+"field, learned rule",92,1,9,0,0,0,0
+"field, learned rule",93,1,13,3,0,1,0
+"field, learned rule",94,1,10,1,0,0,0
+"field, learned rule",95,1,9,0,0,0,0
+"field, learned rule",96,1,9,0,0,0,0
+"field, learned rule",97,1,9,0,0,0,0
+"field, learned rule",98,1,9,0,0,0,0
+"field, learned rule",99,1,10,1,0,0,0
+random,0,1,21,0,12,0,1
+random,1,1,42,0,33,0,0
+random,2,1,19,0,10,0,2
+random,3,1,20,0,11,0,1
+random,4,1,25,0,16,0,0
+random,5,1,22,0,13,0,2
+random,6,1,13,0,4,0,0
+random,7,1,12,0,3,0,1
+random,8,1,23,3,11,0,2
+random,9,1,26,1,16,0,1
+random,10,1,21,0,12,0,0
+random,11,1,13,0,4,0,0
+random,12,1,18,0,9,0,1
+random,13,1,15,0,6,0,1
+random,14,1,15,0,6,0,1
+random,15,1,12,2,1,0,1
+random,16,1,17,2,6,0,1
+random,17,1,18,0,9,0,1
+random,18,1,17,2,6,0,2
+random,19,1,19,0,10,0,0
+random,20,1,21,0,12,0,1
+random,21,1,33,0,24,0,1
+random,22,1,16,0,7,0,2
+random,23,1,21,2,10,0,2
+random,24,1,20,0,11,0,1
+random,25,1,12,0,3,0,0
+random,26,1,57,7,41,0,2
+random,27,1,53,8,36,0,1
+random,28,1,19,0,10,0,0
+random,29,1,10,0,1,0,0
+random,30,1,21,0,12,0,2
+random,31,1,17,0,8,0,1
+random,32,1,21,1,11,0,1
+random,33,1,16,2,5,0,1
+random,34,1,13,0,4,0,0
+random,35,1,16,0,7,0,0
+random,36,1,14,0,5,0,1
+random,37,1,18,0,9,0,1
+random,38,1,17,1,7,0,2
+random,39,1,21,0,12,0,1
+random,40,1,62,8,45,0,1
+random,41,1,28,2,17,0,1
+random,42,1,41,0,32,0,0
+random,43,1,10,0,1,0,0
+random,44,1,20,1,10,0,0
+random,45,1,12,0,3,0,1
+random,46,1,16,0,7,0,3
+random,47,1,24,0,15,0,0
+random,48,1,23,0,14,0,0
+random,49,1,21,0,12,0,0
+random,50,1,15,0,6,0,0
+random,51,1,18,0,9,0,1
+random,52,1,32,0,23,0,0
+random,53,1,17,0,8,0,2
+random,54,1,27,1,17,0,3
+random,55,1,16,0,7,0,1
+random,56,1,29,1,19,0,1
+random,57,1,18,0,9,0,1
+random,58,1,16,0,7,0,1
+random,59,1,19,0,10,0,2
+random,60,1,17,0,8,0,0
+random,61,1,14,0,5,0,1
+random,62,1,20,2,9,0,1
+random,63,1,14,0,5,0,1
+random,64,1,20,0,11,0,1
+random,65,1,20,1,10,0,0
+random,66,1,17,0,8,0,0
+random,67,1,25,0,16,0,0
+random,68,1,10,0,1,0,1
+random,69,1,19,1,9,0,0
+random,70,1,24,0,15,0,0
+random,71,1,15,0,6,0,1
+random,72,1,20,0,11,0,0
+random,73,1,30,10,11,0,0
+random,74,1,16,2,5,0,1
+random,75,1,19,2,8,0,0
+random,76,1,25,0,16,0,2
+random,77,1,31,0,22,0,0
+random,78,1,23,0,14,0,0
+random,79,1,12,0,3,0,1
+random,80,1,15,0,6,0,0
+random,81,1,15,3,3,0,1
+random,82,1,55,8,38,0,2
+random,83,1,38,0,29,0,0
+random,84,1,115,32,74,0,1
+random,85,1,16,0,7,0,1
+random,86,1,14,0,5,0,2
+random,87,1,15,0,6,0,1
+random,88,1,26,0,17,0,0
+random,89,1,21,2,10,0,1
+random,90,1,18,0,9,0,1
+random,91,1,27,8,10,0,1
+random,92,1,36,0,27,0,0
+random,93,1,32,3,20,0,1
+random,94,1,24,1,14,0,0
+random,95,1,16,0,7,0,1
+random,96,1,23,0,14,0,0
+random,97,1,24,0,15,0,2
+random,98,1,17,0,8,0,1
+random,99,1,20,1,10,0,1

@@ -1,0 +1,3201 @@
+useful_if,failures_avoided,system,project,calls,experiences_read,experiences_useful
+same kind,0.5,random,800000,12,7,6
+same kind,0.5,random,800001,15,5,1
+same kind,0.5,random,800002,14,2,1
+same kind,0.5,random,800003,15,7,4
+same kind,0.5,random,800004,16,15,2
+same kind,0.5,random,800005,16,4,3
+same kind,0.5,random,800006,12,2,1
+same kind,0.5,random,800007,11,5,2
+same kind,0.5,random,800008,13,6,1
+same kind,0.5,random,800009,16,4,1
+same kind,0.5,random,800010,13,3,2
+same kind,0.5,random,800011,9,2,2
+same kind,0.5,random,800012,13,2,0
+same kind,0.5,random,800013,22,12,4
+same kind,0.5,random,800014,11,3,0
+same kind,0.5,random,800015,20,13,1
+same kind,0.5,random,800016,16,3,0
+same kind,0.5,random,800017,17,5,0
+same kind,0.5,random,800018,12,4,2
+same kind,0.5,random,800019,12,5,4
+same kind,0.5,random,800020,16,9,5
+same kind,0.5,random,800021,11,6,1
+same kind,0.5,random,800022,13,10,2
+same kind,0.5,random,800023,12,3,1
+same kind,0.5,random,800024,14,8,1
+same kind,0.5,random,800025,12,4,0
+same kind,0.5,random,800026,13,0,0
+same kind,0.5,random,800027,14,2,0
+same kind,0.5,random,800028,13,15,3
+same kind,0.5,random,800029,11,3,1
+same kind,0.5,random,800030,14,1,0
+same kind,0.5,random,800031,9,1,0
+same kind,0.5,random,800032,11,8,3
+same kind,0.5,random,800033,12,3,1
+same kind,0.5,random,800034,17,3,1
+same kind,0.5,random,800035,14,10,3
+same kind,0.5,random,800036,15,4,1
+same kind,0.5,random,800037,12,4,3
+same kind,0.5,random,800038,11,0,0
+same kind,0.5,random,800039,21,4,0
+same kind,0.5,random,800040,16,4,0
+same kind,0.5,random,800041,12,3,2
+same kind,0.5,random,800042,14,3,1
+same kind,0.5,random,800043,12,3,0
+same kind,0.5,random,800044,14,6,2
+same kind,0.5,random,800045,11,3,0
+same kind,0.5,random,800046,19,6,3
+same kind,0.5,random,800047,10,1,0
+same kind,0.5,random,800048,11,4,2
+same kind,0.5,random,800049,15,2,1
+same kind,0.5,random,800050,20,8,1
+same kind,0.5,random,800051,11,7,4
+same kind,0.5,random,800052,12,6,5
+same kind,0.5,random,800053,10,4,1
+same kind,0.5,random,800054,15,5,2
+same kind,0.5,random,800055,10,4,4
+same kind,0.5,random,800056,11,0,0
+same kind,0.5,random,800057,13,5,5
+same kind,0.5,random,800058,15,4,1
+same kind,0.5,random,800059,10,5,3
+same kind,0.5,random,800060,14,6,1
+same kind,0.5,random,800061,10,4,1
+same kind,0.5,random,800062,13,2,0
+same kind,0.5,random,800063,16,7,0
+same kind,0.5,random,800064,14,6,1
+same kind,0.5,random,800065,11,7,2
+same kind,0.5,random,800066,11,5,0
+same kind,0.5,random,800067,10,4,3
+same kind,0.5,random,800068,22,5,0
+same kind,0.5,random,800069,11,5,1
+same kind,0.5,random,800070,11,3,2
+same kind,0.5,random,800071,12,7,0
+same kind,0.5,random,800072,10,6,4
+same kind,0.5,random,800073,10,7,1
+same kind,0.5,random,800074,15,3,1
+same kind,0.5,random,800075,12,3,1
+same kind,0.5,random,800076,11,1,0
+same kind,0.5,random,800077,15,6,3
+same kind,0.5,random,800078,12,4,0
+same kind,0.5,random,800079,13,2,0
+same kind,0.5,random,800080,16,0,0
+same kind,0.5,random,800081,12,3,0
+same kind,0.5,random,800082,10,7,2
+same kind,0.5,random,800083,11,2,0
+same kind,0.5,random,800084,16,2,2
+same kind,0.5,random,800085,18,0,0
+same kind,0.5,random,800086,13,9,2
+same kind,0.5,random,800087,16,3,2
+same kind,0.5,random,800088,14,3,0
+same kind,0.5,random,800089,9,3,0
+same kind,0.5,random,800090,13,5,0
+same kind,0.5,random,800091,11,4,2
+same kind,0.5,random,800092,12,4,1
+same kind,0.5,random,800093,10,6,1
+same kind,0.5,random,800094,21,2,1
+same kind,0.5,random,800095,23,11,0
+same kind,0.5,random,800096,16,6,0
+same kind,0.5,random,800097,16,3,2
+same kind,0.5,random,800098,11,5,1
+same kind,0.5,random,800099,14,3,1
+same kind,0.5,random,800100,11,3,2
+same kind,0.5,random,800101,9,2,0
+same kind,0.5,random,800102,11,6,1
+same kind,0.5,random,800103,11,1,0
+same kind,0.5,random,800104,13,3,1
+same kind,0.5,random,800105,19,8,2
+same kind,0.5,random,800106,14,7,3
+same kind,0.5,random,800107,13,3,0
+same kind,0.5,random,800108,12,8,4
+same kind,0.5,random,800109,14,2,0
+same kind,0.5,random,800110,16,10,2
+same kind,0.5,random,800111,13,14,3
+same kind,0.5,random,800112,13,1,1
+same kind,0.5,random,800113,9,2,0
+same kind,0.5,random,800114,11,4,3
+same kind,0.5,random,800115,9,2,0
+same kind,0.5,random,800116,17,4,2
+same kind,0.5,random,800117,11,2,1
+same kind,0.5,random,800118,12,3,0
+same kind,0.5,random,800119,19,11,2
+same kind,0.5,random,800120,15,4,1
+same kind,0.5,random,800121,11,3,0
+same kind,0.5,random,800122,16,5,0
+same kind,0.5,random,800123,11,3,3
+same kind,0.5,random,800124,11,4,1
+same kind,0.5,random,800125,15,2,1
+same kind,0.5,random,800126,16,5,1
+same kind,0.5,random,800127,12,3,2
+same kind,0.5,random,800128,10,0,0
+same kind,0.5,random,800129,12,7,1
+same kind,0.5,random,800130,13,5,1
+same kind,0.5,random,800131,12,1,1
+same kind,0.5,random,800132,15,12,2
+same kind,0.5,random,800133,14,5,0
+same kind,0.5,random,800134,10,6,6
+same kind,0.5,random,800135,19,4,0
+same kind,0.5,random,800136,14,3,0
+same kind,0.5,random,800137,19,9,0
+same kind,0.5,random,800138,14,4,0
+same kind,0.5,random,800139,12,4,1
+same kind,0.5,random,800140,12,1,0
+same kind,0.5,random,800141,13,4,1
+same kind,0.5,random,800142,10,2,2
+same kind,0.5,random,800143,11,2,1
+same kind,0.5,random,800144,23,2,1
+same kind,0.5,random,800145,15,6,0
+same kind,0.5,random,800146,11,2,1
+same kind,0.5,random,800147,12,5,2
+same kind,0.5,random,800148,20,3,1
+same kind,0.5,random,800149,10,3,3
+same kind,0.5,random,800150,15,4,2
+same kind,0.5,random,800151,15,6,1
+same kind,0.5,random,800152,10,2,1
+same kind,0.5,random,800153,11,7,3
+same kind,0.5,random,800154,15,1,0
+same kind,0.5,random,800155,15,4,3
+same kind,0.5,random,800156,12,4,1
+same kind,0.5,random,800157,10,5,0
+same kind,0.5,random,800158,12,5,1
+same kind,0.5,random,800159,11,6,1
+same kind,0.5,random,800160,15,8,1
+same kind,0.5,random,800161,10,2,0
+same kind,0.5,random,800162,12,5,2
+same kind,0.5,random,800163,11,4,2
+same kind,0.5,random,800164,15,3,1
+same kind,0.5,random,800165,18,6,0
+same kind,0.5,random,800166,15,6,4
+same kind,0.5,random,800167,12,3,1
+same kind,0.5,random,800168,9,3,2
+same kind,0.5,random,800169,13,0,0
+same kind,0.5,random,800170,22,5,5
+same kind,0.5,random,800171,13,2,0
+same kind,0.5,random,800172,17,5,0
+same kind,0.5,random,800173,14,3,2
+same kind,0.5,random,800174,13,8,3
+same kind,0.5,random,800175,11,5,1
+same kind,0.5,random,800176,10,3,0
+same kind,0.5,random,800177,12,6,3
+same kind,0.5,random,800178,9,5,3
+same kind,0.5,random,800179,13,3,3
+same kind,0.5,random,800180,14,12,4
+same kind,0.5,random,800181,11,4,1
+same kind,0.5,random,800182,12,5,1
+same kind,0.5,random,800183,17,3,1
+same kind,0.5,random,800184,11,3,2
+same kind,0.5,random,800185,12,4,0
+same kind,0.5,random,800186,11,3,0
+same kind,0.5,random,800187,16,6,2
+same kind,0.5,random,800188,14,0,0
+same kind,0.5,random,800189,11,7,3
+same kind,0.5,random,800190,10,4,2
+same kind,0.5,random,800191,14,4,1
+same kind,0.5,random,800192,15,7,2
+same kind,0.5,random,800193,10,2,2
+same kind,0.5,random,800194,14,5,1
+same kind,0.5,random,800195,12,4,1
+same kind,0.5,random,800196,19,2,1
+same kind,0.5,random,800197,12,3,1
+same kind,0.5,random,800198,12,4,1
+same kind,0.5,random,800199,13,2,0
+same kind,0.5,meaning,800000,10,4,2
+same kind,0.5,meaning,800001,15,5,4
+same kind,0.5,meaning,800002,15,4,3
+same kind,0.5,meaning,800003,14,7,5
+same kind,0.5,meaning,800004,18,17,5
+same kind,0.5,meaning,800005,17,7,1
+same kind,0.5,meaning,800006,13,11,4
+same kind,0.5,meaning,800007,11,3,3
+same kind,0.5,meaning,800008,13,6,6
+same kind,0.5,meaning,800009,18,7,5
+same kind,0.5,meaning,800010,13,2,2
+same kind,0.5,meaning,800011,10,13,7
+same kind,0.5,meaning,800012,12,3,3
+same kind,0.5,meaning,800013,22,6,4
+same kind,0.5,meaning,800014,16,14,9
+same kind,0.5,meaning,800015,19,11,10
+same kind,0.5,meaning,800016,17,5,1
+same kind,0.5,meaning,800017,17,6,5
+same kind,0.5,meaning,800018,12,4,2
+same kind,0.5,meaning,800019,11,11,6
+same kind,0.5,meaning,800020,16,5,4
+same kind,0.5,meaning,800021,10,9,1
+same kind,0.5,meaning,800022,19,15,11
+same kind,0.5,meaning,800023,11,5,3
+same kind,0.5,meaning,800024,11,4,2
+same kind,0.5,meaning,800025,10,8,5
+same kind,0.5,meaning,800026,11,10,3
+same kind,0.5,meaning,800027,11,9,4
+same kind,0.5,meaning,800028,12,9,5
+same kind,0.5,meaning,800029,12,10,3
+same kind,0.5,meaning,800030,15,6,2
+same kind,0.5,meaning,800031,10,4,4
+same kind,0.5,meaning,800032,10,8,5
+same kind,0.5,meaning,800033,12,6,0
+same kind,0.5,meaning,800034,17,12,7
+same kind,0.5,meaning,800035,14,10,3
+same kind,0.5,meaning,800036,17,9,4
+same kind,0.5,meaning,800037,10,7,5
+same kind,0.5,meaning,800038,11,9,9
+same kind,0.5,meaning,800039,18,9,5
+same kind,0.5,meaning,800040,15,4,2
+same kind,0.5,meaning,800041,14,14,14
+same kind,0.5,meaning,800042,13,4,3
+same kind,0.5,meaning,800043,11,9,3
+same kind,0.5,meaning,800044,16,17,7
+same kind,0.5,meaning,800045,11,10,3
+same kind,0.5,meaning,800046,19,10,5
+same kind,0.5,meaning,800047,10,8,3
+same kind,0.5,meaning,800048,10,10,8
+same kind,0.5,meaning,800049,13,7,3
+same kind,0.5,meaning,800050,19,20,7
+same kind,0.5,meaning,800051,10,5,3
+same kind,0.5,meaning,800052,15,4,3
+same kind,0.5,meaning,800053,11,6,6
+same kind,0.5,meaning,800054,16,13,5
+same kind,0.5,meaning,800055,11,10,6
+same kind,0.5,meaning,800056,12,10,7
+same kind,0.5,meaning,800057,12,8,6
+same kind,0.5,meaning,800058,15,4,3
+same kind,0.5,meaning,800059,11,6,6
+same kind,0.5,meaning,800060,11,10,2
+same kind,0.5,meaning,800061,11,10,4
+same kind,0.5,meaning,800062,13,2,0
+same kind,0.5,meaning,800063,15,6,4
+same kind,0.5,meaning,800064,13,23,14
+same kind,0.5,meaning,800065,10,7,4
+same kind,0.5,meaning,800066,10,11,7
+same kind,0.5,meaning,800067,11,10,3
+same kind,0.5,meaning,800068,21,7,1
+same kind,0.5,meaning,800069,10,5,2
+same kind,0.5,meaning,800070,11,15,6
+same kind,0.5,meaning,800071,14,9,2
+same kind,0.5,meaning,800072,10,5,4
+same kind,0.5,meaning,800073,11,5,3
+same kind,0.5,meaning,800074,14,12,6
+same kind,0.5,meaning,800075,13,14,2
+same kind,0.5,meaning,800076,12,12,5
+same kind,0.5,meaning,800077,15,4,4
+same kind,0.5,meaning,800078,14,12,2
+same kind,0.5,meaning,800079,12,9,5
+same kind,0.5,meaning,800080,16,18,3
+same kind,0.5,meaning,800081,13,4,2
+same kind,0.5,meaning,800082,12,10,2
+same kind,0.5,meaning,800083,11,9,5
+same kind,0.5,meaning,800084,17,13,4
+same kind,0.5,meaning,800085,20,19,8
+same kind,0.5,meaning,800086,11,14,4
+same kind,0.5,meaning,800087,14,6,6
+same kind,0.5,meaning,800088,14,1,0
+same kind,0.5,meaning,800089,10,4,1
+same kind,0.5,meaning,800090,13,5,4
+same kind,0.5,meaning,800091,15,8,5
+same kind,0.5,meaning,800092,13,8,3
+same kind,0.5,meaning,800093,9,7,3
+same kind,0.5,meaning,800094,12,6,2
+same kind,0.5,meaning,800095,19,14,3
+same kind,0.5,meaning,800096,17,13,2
+same kind,0.5,meaning,800097,15,5,4
+same kind,0.5,meaning,800098,14,10,5
+same kind,0.5,meaning,800099,12,5,4
+same kind,0.5,meaning,800100,10,7,3
+same kind,0.5,meaning,800101,10,5,4
+same kind,0.5,meaning,800102,11,7,3
+same kind,0.5,meaning,800103,11,7,3
+same kind,0.5,meaning,800104,12,10,4
+same kind,0.5,meaning,800105,17,5,5
+same kind,0.5,meaning,800106,13,6,6
+same kind,0.5,meaning,800107,11,17,7
+same kind,0.5,meaning,800108,11,16,8
+same kind,0.5,meaning,800109,15,6,1
+same kind,0.5,meaning,800110,15,8,4
+same kind,0.5,meaning,800111,14,11,7
+same kind,0.5,meaning,800112,16,18,8
+same kind,0.5,meaning,800113,12,5,3
+same kind,0.5,meaning,800114,12,30,21
+same kind,0.5,meaning,800115,9,6,3
+same kind,0.5,meaning,800116,17,12,6
+same kind,0.5,meaning,800117,9,8,4
+same kind,0.5,meaning,800118,13,7,3
+same kind,0.5,meaning,800119,19,2,2
+same kind,0.5,meaning,800120,12,19,9
+same kind,0.5,meaning,800121,11,4,0
+same kind,0.5,meaning,800122,18,12,6
+same kind,0.5,meaning,800123,11,5,4
+same kind,0.5,meaning,800124,10,15,6
+same kind,0.5,meaning,800125,14,6,2
+same kind,0.5,meaning,800126,12,8,4
+same kind,0.5,meaning,800127,15,15,8
+same kind,0.5,meaning,800128,9,9,3
+same kind,0.5,meaning,800129,12,13,12
+same kind,0.5,meaning,800130,14,15,5
+same kind,0.5,meaning,800131,10,4,2
+same kind,0.5,meaning,800132,13,6,4
+same kind,0.5,meaning,800133,11,6,3
+same kind,0.5,meaning,800134,9,8,4
+same kind,0.5,meaning,800135,11,7,6
+same kind,0.5,meaning,800136,11,4,3
+same kind,0.5,meaning,800137,18,3,2
+same kind,0.5,meaning,800138,14,9,5
+same kind,0.5,meaning,800139,12,5,3
+same kind,0.5,meaning,800140,11,2,1
+same kind,0.5,meaning,800141,12,0,0
+same kind,0.5,meaning,800142,9,9,7
+same kind,0.5,meaning,800143,13,7,4
+same kind,0.5,meaning,800144,20,4,3
+same kind,0.5,meaning,800145,13,14,7
+same kind,0.5,meaning,800146,10,4,2
+same kind,0.5,meaning,800147,11,13,7
+same kind,0.5,meaning,800148,17,11,3
+same kind,0.5,meaning,800149,10,8,3
+same kind,0.5,meaning,800150,15,6,3
+same kind,0.5,meaning,800151,16,9,1
+same kind,0.5,meaning,800152,12,4,3
+same kind,0.5,meaning,800153,11,12,4
+same kind,0.5,meaning,800154,14,5,1
+same kind,0.5,meaning,800155,16,6,5
+same kind,0.5,meaning,800156,10,5,3
+same kind,0.5,meaning,800157,10,3,2
+same kind,0.5,meaning,800158,10,8,8
+same kind,0.5,meaning,800159,10,6,1
+same kind,0.5,meaning,800160,11,8,7
+same kind,0.5,meaning,800161,11,5,2
+same kind,0.5,meaning,800162,10,1,1
+same kind,0.5,meaning,800163,10,7,5
+same kind,0.5,meaning,800164,12,7,3
+same kind,0.5,meaning,800165,18,6,3
+same kind,0.5,meaning,800166,15,9,3
+same kind,0.5,meaning,800167,10,10,3
+same kind,0.5,meaning,800168,10,5,1
+same kind,0.5,meaning,800169,10,8,7
+same kind,0.5,meaning,800170,18,8,8
+same kind,0.5,meaning,800171,11,11,5
+same kind,0.5,meaning,800172,16,12,2
+same kind,0.5,meaning,800173,15,9,8
+same kind,0.5,meaning,800174,13,8,4
+same kind,0.5,meaning,800175,11,6,3
+same kind,0.5,meaning,800176,11,8,4
+same kind,0.5,meaning,800177,14,7,3
+same kind,0.5,meaning,800178,11,13,5
+same kind,0.5,meaning,800179,11,8,3
+same kind,0.5,meaning,800180,11,5,3
+same kind,0.5,meaning,800181,11,10,6
+same kind,0.5,meaning,800182,11,12,3
+same kind,0.5,meaning,800183,14,6,2
+same kind,0.5,meaning,800184,14,15,10
+same kind,0.5,meaning,800185,11,4,2
+same kind,0.5,meaning,800186,11,1,1
+same kind,0.5,meaning,800187,19,18,6
+same kind,0.5,meaning,800188,14,3,2
+same kind,0.5,meaning,800189,13,8,6
+same kind,0.5,meaning,800190,11,4,4
+same kind,0.5,meaning,800191,15,7,4
+same kind,0.5,meaning,800192,16,5,4
+same kind,0.5,meaning,800193,11,9,4
+same kind,0.5,meaning,800194,12,9,3
+same kind,0.5,meaning,800195,11,4,3
+same kind,0.5,meaning,800196,19,8,5
+same kind,0.5,meaning,800197,14,8,2
+same kind,0.5,meaning,800198,11,6,6
+same kind,0.5,meaning,800199,14,10,10
+same kind,0.5,"meaning, spaced",800000,11,1,1
+same kind,0.5,"meaning, spaced",800001,15,1,0
+same kind,0.5,"meaning, spaced",800002,13,0,0
+same kind,0.5,"meaning, spaced",800003,14,1,0
+same kind,0.5,"meaning, spaced",800004,15,0,0
+same kind,0.5,"meaning, spaced",800005,15,0,0
+same kind,0.5,"meaning, spaced",800006,15,2,0
+same kind,0.5,"meaning, spaced",800007,10,0,0
+same kind,0.5,"meaning, spaced",800008,12,0,0
+same kind,0.5,"meaning, spaced",800009,16,1,0
+same kind,0.5,"meaning, spaced",800010,14,1,1
+same kind,0.5,"meaning, spaced",800011,11,1,0
+same kind,0.5,"meaning, spaced",800012,12,0,0
+same kind,0.5,"meaning, spaced",800013,27,1,0
+same kind,0.5,"meaning, spaced",800014,12,1,1
+same kind,0.5,"meaning, spaced",800015,19,2,1
+same kind,0.5,"meaning, spaced",800016,16,0,0
+same kind,0.5,"meaning, spaced",800017,18,1,0
+same kind,0.5,"meaning, spaced",800018,12,1,1
+same kind,0.5,"meaning, spaced",800019,14,1,0
+same kind,0.5,"meaning, spaced",800020,17,0,0
+same kind,0.5,"meaning, spaced",800021,10,0,0
+same kind,0.5,"meaning, spaced",800022,18,0,0
+same kind,0.5,"meaning, spaced",800023,12,0,0
+same kind,0.5,"meaning, spaced",800024,13,1,0
+same kind,0.5,"meaning, spaced",800025,12,0,0
+same kind,0.5,"meaning, spaced",800026,13,0,0
+same kind,0.5,"meaning, spaced",800027,11,1,0
+same kind,0.5,"meaning, spaced",800028,13,0,0
+same kind,0.5,"meaning, spaced",800029,11,1,0
+same kind,0.5,"meaning, spaced",800030,15,1,1
+same kind,0.5,"meaning, spaced",800031,9,2,1
+same kind,0.5,"meaning, spaced",800032,13,1,0
+same kind,0.5,"meaning, spaced",800033,14,2,0
+same kind,0.5,"meaning, spaced",800034,17,1,1
+same kind,0.5,"meaning, spaced",800035,13,2,1
+same kind,0.5,"meaning, spaced",800036,17,0,0
+same kind,0.5,"meaning, spaced",800037,11,0,0
+same kind,0.5,"meaning, spaced",800038,10,1,1
+same kind,0.5,"meaning, spaced",800039,19,1,0
+same kind,0.5,"meaning, spaced",800040,16,0,0
+same kind,0.5,"meaning, spaced",800041,12,0,0
+same kind,0.5,"meaning, spaced",800042,14,1,1
+same kind,0.5,"meaning, spaced",800043,11,2,1
+same kind,0.5,"meaning, spaced",800044,16,0,0
+same kind,0.5,"meaning, spaced",800045,11,1,0
+same kind,0.5,"meaning, spaced",800046,17,0,0
+same kind,0.5,"meaning, spaced",800047,10,0,0
+same kind,0.5,"meaning, spaced",800048,10,1,0
+same kind,0.5,"meaning, spaced",800049,15,0,0
+same kind,0.5,"meaning, spaced",800050,19,1,0
+same kind,0.5,"meaning, spaced",800051,10,0,0
+same kind,0.5,"meaning, spaced",800052,15,0,0
+same kind,0.5,"meaning, spaced",800053,10,1,0
+same kind,0.5,"meaning, spaced",800054,14,2,1
+same kind,0.5,"meaning, spaced",800055,12,1,1
+same kind,0.5,"meaning, spaced",800056,11,0,0
+same kind,0.5,"meaning, spaced",800057,13,1,1
+same kind,0.5,"meaning, spaced",800058,15,1,0
+same kind,0.5,"meaning, spaced",800059,10,1,0
+same kind,0.5,"meaning, spaced",800060,16,0,0
+same kind,0.5,"meaning, spaced",800061,12,0,0
+same kind,0.5,"meaning, spaced",800062,12,1,0
+same kind,0.5,"meaning, spaced",800063,15,0,0
+same kind,0.5,"meaning, spaced",800064,14,1,0
+same kind,0.5,"meaning, spaced",800065,10,1,1
+same kind,0.5,"meaning, spaced",800066,12,0,0
+same kind,0.5,"meaning, spaced",800067,12,0,0
+same kind,0.5,"meaning, spaced",800068,22,1,0
+same kind,0.5,"meaning, spaced",800069,11,1,0
+same kind,0.5,"meaning, spaced",800070,11,0,0
+same kind,0.5,"meaning, spaced",800071,12,0,0
+same kind,0.5,"meaning, spaced",800072,9,1,0
+same kind,0.5,"meaning, spaced",800073,10,0,0
+same kind,0.5,"meaning, spaced",800074,13,1,1
+same kind,0.5,"meaning, spaced",800075,11,2,1
+same kind,0.5,"meaning, spaced",800076,12,0,0
+same kind,0.5,"meaning, spaced",800077,13,1,1
+same kind,0.5,"meaning, spaced",800078,13,1,0
+same kind,0.5,"meaning, spaced",800079,11,1,1
+same kind,0.5,"meaning, spaced",800080,15,1,0
+same kind,0.5,"meaning, spaced",800081,14,1,1
+same kind,0.5,"meaning, spaced",800082,10,0,0
+same kind,0.5,"meaning, spaced",800083,12,3,1
+same kind,0.5,"meaning, spaced",800084,16,1,0
+same kind,0.5,"meaning, spaced",800085,18,0,0
+same kind,0.5,"meaning, spaced",800086,13,2,1
+same kind,0.5,"meaning, spaced",800087,15,0,0
+same kind,0.5,"meaning, spaced",800088,14,0,0
+same kind,0.5,"meaning, spaced",800089,10,1,1
+same kind,0.5,"meaning, spaced",800090,12,0,0
+same kind,0.5,"meaning, spaced",800091,12,1,1
+same kind,0.5,"meaning, spaced",800092,14,2,2
+same kind,0.5,"meaning, spaced",800093,11,2,0
+same kind,0.5,"meaning, spaced",800094,21,0,0
+same kind,0.5,"meaning, spaced",800095,22,0,0
+same kind,0.5,"meaning, spaced",800096,16,0,0
+same kind,0.5,"meaning, spaced",800097,16,0,0
+same kind,0.5,"meaning, spaced",800098,13,1,0
+same kind,0.5,"meaning, spaced",800099,15,0,0
+same kind,0.5,"meaning, spaced",800100,10,0,0
+same kind,0.5,"meaning, spaced",800101,9,0,0
+same kind,0.5,"meaning, spaced",800102,11,1,0
+same kind,0.5,"meaning, spaced",800103,11,0,0
+same kind,0.5,"meaning, spaced",800104,14,0,0
+same kind,0.5,"meaning, spaced",800105,16,1,0
+same kind,0.5,"meaning, spaced",800106,12,1,0
+same kind,0.5,"meaning, spaced",800107,12,1,0
+same kind,0.5,"meaning, spaced",800108,11,1,0
+same kind,0.5,"meaning, spaced",800109,15,1,0
+same kind,0.5,"meaning, spaced",800110,16,1,1
+same kind,0.5,"meaning, spaced",800111,14,0,0
+same kind,0.5,"meaning, spaced",800112,14,0,0
+same kind,0.5,"meaning, spaced",800113,11,0,0
+same kind,0.5,"meaning, spaced",800114,11,0,0
+same kind,0.5,"meaning, spaced",800115,10,0,0
+same kind,0.5,"meaning, spaced",800116,17,0,0
+same kind,0.5,"meaning, spaced",800117,10,1,1
+same kind,0.5,"meaning, spaced",800118,12,1,1
+same kind,0.5,"meaning, spaced",800119,18,0,0
+same kind,0.5,"meaning, spaced",800120,12,0,0
+same kind,0.5,"meaning, spaced",800121,10,2,1
+same kind,0.5,"meaning, spaced",800122,15,0,0
+same kind,0.5,"meaning, spaced",800123,11,0,0
+same kind,0.5,"meaning, spaced",800124,10,0,0
+same kind,0.5,"meaning, spaced",800125,16,1,0
+same kind,0.5,"meaning, spaced",800126,16,1,0
+same kind,0.5,"meaning, spaced",800127,12,0,0
+same kind,0.5,"meaning, spaced",800128,13,1,1
+same kind,0.5,"meaning, spaced",800129,13,0,0
+same kind,0.5,"meaning, spaced",800130,13,0,0
+same kind,0.5,"meaning, spaced",800131,11,3,1
+same kind,0.5,"meaning, spaced",800132,14,1,1
+same kind,0.5,"meaning, spaced",800133,14,1,0
+same kind,0.5,"meaning, spaced",800134,9,0,0
+same kind,0.5,"meaning, spaced",800135,20,3,2
+same kind,0.5,"meaning, spaced",800136,11,0,0
+same kind,0.5,"meaning, spaced",800137,18,3,1
+same kind,0.5,"meaning, spaced",800138,14,0,0
+same kind,0.5,"meaning, spaced",800139,12,0,0
+same kind,0.5,"meaning, spaced",800140,13,0,0
+same kind,0.5,"meaning, spaced",800141,12,0,0
+same kind,0.5,"meaning, spaced",800142,9,1,0
+same kind,0.5,"meaning, spaced",800143,11,0,0
+same kind,0.5,"meaning, spaced",800144,22,0,0
+same kind,0.5,"meaning, spaced",800145,14,0,0
+same kind,0.5,"meaning, spaced",800146,12,0,0
+same kind,0.5,"meaning, spaced",800147,12,0,0
+same kind,0.5,"meaning, spaced",800148,20,2,1
+same kind,0.5,"meaning, spaced",800149,10,1,0
+same kind,0.5,"meaning, spaced",800150,13,0,0
+same kind,0.5,"meaning, spaced",800151,16,0,0
+same kind,0.5,"meaning, spaced",800152,14,0,0
+same kind,0.5,"meaning, spaced",800153,13,0,0
+same kind,0.5,"meaning, spaced",800154,15,2,1
+same kind,0.5,"meaning, spaced",800155,15,0,0
+same kind,0.5,"meaning, spaced",800156,11,1,1
+same kind,0.5,"meaning, spaced",800157,10,0,0
+same kind,0.5,"meaning, spaced",800158,10,2,2
+same kind,0.5,"meaning, spaced",800159,10,0,0
+same kind,0.5,"meaning, spaced",800160,16,3,1
+same kind,0.5,"meaning, spaced",800161,12,0,0
+same kind,0.5,"meaning, spaced",800162,11,0,0
+same kind,0.5,"meaning, spaced",800163,10,1,1
+same kind,0.5,"meaning, spaced",800164,14,1,0
+same kind,0.5,"meaning, spaced",800165,18,0,0
+same kind,0.5,"meaning, spaced",800166,16,2,1
+same kind,0.5,"meaning, spaced",800167,10,0,0
+same kind,0.5,"meaning, spaced",800168,9,1,0
+same kind,0.5,"meaning, spaced",800169,14,1,1
+same kind,0.5,"meaning, spaced",800170,22,1,1
+same kind,0.5,"meaning, spaced",800171,13,0,0
+same kind,0.5,"meaning, spaced",800172,17,0,0
+same kind,0.5,"meaning, spaced",800173,13,1,1
+same kind,0.5,"meaning, spaced",800174,15,0,0
+same kind,0.5,"meaning, spaced",800175,11,0,0
+same kind,0.5,"meaning, spaced",800176,11,1,1
+same kind,0.5,"meaning, spaced",800177,12,1,0
+same kind,0.5,"meaning, spaced",800178,11,0,0
+same kind,0.5,"meaning, spaced",800179,14,0,0
+same kind,0.5,"meaning, spaced",800180,13,1,1
+same kind,0.5,"meaning, spaced",800181,12,2,1
+same kind,0.5,"meaning, spaced",800182,12,1,0
+same kind,0.5,"meaning, spaced",800183,15,1,0
+same kind,0.5,"meaning, spaced",800184,11,3,3
+same kind,0.5,"meaning, spaced",800185,10,2,2
+same kind,0.5,"meaning, spaced",800186,12,0,0
+same kind,0.5,"meaning, spaced",800187,17,1,0
+same kind,0.5,"meaning, spaced",800188,14,1,1
+same kind,0.5,"meaning, spaced",800189,11,1,0
+same kind,0.5,"meaning, spaced",800190,11,0,0
+same kind,0.5,"meaning, spaced",800191,14,0,0
+same kind,0.5,"meaning, spaced",800192,17,1,0
+same kind,0.5,"meaning, spaced",800193,10,1,1
+same kind,0.5,"meaning, spaced",800194,13,0,0
+same kind,0.5,"meaning, spaced",800195,11,1,1
+same kind,0.5,"meaning, spaced",800196,19,1,0
+same kind,0.5,"meaning, spaced",800197,12,1,0
+same kind,0.5,"meaning, spaced",800198,11,0,0
+same kind,0.5,"meaning, spaced",800199,15,1,1
+same kind,0.5,reads everything,800000,12,51,14
+same kind,0.5,reads everything,800001,12,40,11
+same kind,0.5,reads everything,800002,9,36,12
+same kind,0.5,reads everything,800003,14,61,17
+same kind,0.5,reads everything,800004,15,53,14
+same kind,0.5,reads everything,800005,16,80,31
+same kind,0.5,reads everything,800006,11,44,17
+same kind,0.5,reads everything,800007,11,46,14
+same kind,0.5,reads everything,800008,13,46,11
+same kind,0.5,reads everything,800009,16,50,18
+same kind,0.5,reads everything,800010,9,36,12
+same kind,0.5,reads everything,800011,9,36,13
+same kind,0.5,reads everything,800012,10,37,10
+same kind,0.5,reads everything,800013,19,82,23
+same kind,0.5,reads everything,800014,11,49,16
+same kind,0.5,reads everything,800015,14,56,19
+same kind,0.5,reads everything,800016,15,51,11
+same kind,0.5,reads everything,800017,9,36,10
+same kind,0.5,reads everything,800018,11,47,13
+same kind,0.5,reads everything,800019,11,42,14
+same kind,0.5,reads everything,800020,15,63,19
+same kind,0.5,reads everything,800021,11,49,14
+same kind,0.5,reads everything,800022,12,50,13
+same kind,0.5,reads everything,800023,12,43,12
+same kind,0.5,reads everything,800024,12,55,15
+same kind,0.5,reads everything,800025,10,39,10
+same kind,0.5,reads everything,800026,10,38,10
+same kind,0.5,reads everything,800027,12,57,20
+same kind,0.5,reads everything,800028,12,48,16
+same kind,0.5,reads everything,800029,10,37,12
+same kind,0.5,reads everything,800030,14,45,23
+same kind,0.5,reads everything,800031,9,36,12
+same kind,0.5,reads everything,800032,10,41,14
+same kind,0.5,reads everything,800033,11,44,12
+same kind,0.5,reads everything,800034,17,77,21
+same kind,0.5,reads everything,800035,14,54,17
+same kind,0.5,reads everything,800036,11,43,15
+same kind,0.5,reads everything,800037,12,54,26
+same kind,0.5,reads everything,800038,11,47,16
+same kind,0.5,reads everything,800039,17,63,14
+same kind,0.5,reads everything,800040,11,42,12
+same kind,0.5,reads everything,800041,10,41,26
+same kind,0.5,reads everything,800042,14,46,11
+same kind,0.5,reads everything,800043,12,56,15
+same kind,0.5,reads everything,800044,14,55,18
+same kind,0.5,reads everything,800045,11,44,11
+same kind,0.5,reads everything,800046,19,59,18
+same kind,0.5,reads everything,800047,9,36,10
+same kind,0.5,reads everything,800048,11,46,16
+same kind,0.5,reads everything,800049,14,43,13
+same kind,0.5,reads everything,800050,19,93,28
+same kind,0.5,reads everything,800051,11,48,13
+same kind,0.5,reads everything,800052,10,39,14
+same kind,0.5,reads everything,800053,10,44,15
+same kind,0.5,reads everything,800054,12,46,13
+same kind,0.5,reads everything,800055,10,38,13
+same kind,0.5,reads everything,800056,11,43,14
+same kind,0.5,reads everything,800057,13,42,16
+same kind,0.5,reads everything,800058,14,43,20
+same kind,0.5,reads everything,800059,10,39,14
+same kind,0.5,reads everything,800060,10,37,12
+same kind,0.5,reads everything,800061,9,36,12
+same kind,0.5,reads everything,800062,13,46,9
+same kind,0.5,reads everything,800063,15,65,24
+same kind,0.5,reads everything,800064,14,68,26
+same kind,0.5,reads everything,800065,11,48,13
+same kind,0.5,reads everything,800066,11,44,16
+same kind,0.5,reads everything,800067,9,36,12
+same kind,0.5,reads everything,800068,17,60,18
+same kind,0.5,reads everything,800069,11,48,13
+same kind,0.5,reads everything,800070,11,45,14
+same kind,0.5,reads everything,800071,11,44,9
+same kind,0.5,reads everything,800072,10,42,16
+same kind,0.5,reads everything,800073,10,37,10
+same kind,0.5,reads everything,800074,14,52,15
+same kind,0.5,reads everything,800075,10,42,11
+same kind,0.5,reads everything,800076,11,43,19
+same kind,0.5,reads everything,800077,15,49,23
+same kind,0.5,reads everything,800078,10,44,11
+same kind,0.5,reads everything,800079,13,41,10
+same kind,0.5,reads everything,800080,16,65,11
+same kind,0.5,reads everything,800081,11,38,14
+same kind,0.5,reads everything,800082,10,44,12
+same kind,0.5,reads everything,800083,10,43,15
+same kind,0.5,reads everything,800084,14,44,13
+same kind,0.5,reads everything,800085,16,78,35
+same kind,0.5,reads everything,800086,10,36,18
+same kind,0.5,reads everything,800087,14,45,20
+same kind,0.5,reads everything,800088,13,47,11
+same kind,0.5,reads everything,800089,9,36,10
+same kind,0.5,reads everything,800090,12,53,14
+same kind,0.5,reads everything,800091,10,37,16
+same kind,0.5,reads everything,800092,11,48,12
+same kind,0.5,reads everything,800093,9,36,10
+same kind,0.5,reads everything,800094,11,38,17
+same kind,0.5,reads everything,800095,20,73,16
+same kind,0.5,reads everything,800096,16,60,16
+same kind,0.5,reads everything,800097,15,55,16
+same kind,0.5,reads everything,800098,11,46,15
+same kind,0.5,reads everything,800099,11,46,14
+same kind,0.5,reads everything,800100,11,47,17
+same kind,0.5,reads everything,800101,9,36,10
+same kind,0.5,reads everything,800102,11,42,14
+same kind,0.5,reads everything,800103,11,47,14
+same kind,0.5,reads everything,800104,13,50,19
+same kind,0.5,reads everything,800105,14,53,13
+same kind,0.5,reads everything,800106,14,57,18
+same kind,0.5,reads everything,800107,12,51,12
+same kind,0.5,reads everything,800108,10,43,22
+same kind,0.5,reads everything,800109,11,40,13
+same kind,0.5,reads everything,800110,13,55,15
+same kind,0.5,reads everything,800111,11,47,18
+same kind,0.5,reads everything,800112,13,56,27
+same kind,0.5,reads everything,800113,9,36,10
+same kind,0.5,reads everything,800114,11,52,26
+same kind,0.5,reads everything,800115,9,36,12
+same kind,0.5,reads everything,800116,10,37,13
+same kind,0.5,reads everything,800117,10,41,13
+same kind,0.5,reads everything,800118,12,43,11
+same kind,0.5,reads everything,800119,16,43,15
+same kind,0.5,reads everything,800120,15,55,19
+same kind,0.5,reads everything,800121,11,44,11
+same kind,0.5,reads everything,800122,9,36,10
+same kind,0.5,reads everything,800123,11,36,9
+same kind,0.5,reads everything,800124,11,48,17
+same kind,0.5,reads everything,800125,15,42,15
+same kind,0.5,reads everything,800126,12,51,15
+same kind,0.5,reads everything,800127,12,54,14
+same kind,0.5,reads everything,800128,9,36,16
+same kind,0.5,reads everything,800129,11,41,20
+same kind,0.5,reads everything,800130,12,50,14
+same kind,0.5,reads everything,800131,11,43,16
+same kind,0.5,reads everything,800132,12,55,15
+same kind,0.5,reads everything,800133,13,47,11
+same kind,0.5,reads everything,800134,10,43,12
+same kind,0.5,reads everything,800135,11,44,16
+same kind,0.5,reads everything,800136,14,56,20
+same kind,0.5,reads everything,800137,13,54,13
+same kind,0.5,reads everything,800138,12,44,14
+same kind,0.5,reads everything,800139,12,44,10
+same kind,0.5,reads everything,800140,12,42,19
+same kind,0.5,reads everything,800141,13,44,11
+same kind,0.5,reads everything,800142,10,43,15
+same kind,0.5,reads everything,800143,11,44,11
+same kind,0.5,reads everything,800144,16,52,22
+same kind,0.5,reads everything,800145,15,65,15
+same kind,0.5,reads everything,800146,10,37,10
+same kind,0.5,reads everything,800147,10,40,14
+same kind,0.5,reads everything,800148,13,48,12
+same kind,0.5,reads everything,800149,10,41,16
+same kind,0.5,reads everything,800150,15,56,31
+same kind,0.5,reads everything,800151,12,41,15
+same kind,0.5,reads everything,800152,10,36,12
+same kind,0.5,reads everything,800153,11,39,11
+same kind,0.5,reads everything,800154,11,43,12
+same kind,0.5,reads everything,800155,15,47,17
+same kind,0.5,reads everything,800156,9,36,12
+same kind,0.5,reads everything,800157,10,42,12
+same kind,0.5,reads everything,800158,9,36,16
+same kind,0.5,reads everything,800159,11,43,15
+same kind,0.5,reads everything,800160,11,40,16
+same kind,0.5,reads everything,800161,10,38,10
+same kind,0.5,reads everything,800162,10,41,13
+same kind,0.5,reads everything,800163,9,36,13
+same kind,0.5,reads everything,800164,12,41,13
+same kind,0.5,reads everything,800165,17,55,12
+same kind,0.5,reads everything,800166,15,60,28
+same kind,0.5,reads everything,800167,12,47,16
+same kind,0.5,reads everything,800168,9,36,12
+same kind,0.5,reads everything,800169,10,40,17
+same kind,0.5,reads everything,800170,12,50,40
+same kind,0.5,reads everything,800171,11,43,14
+same kind,0.5,reads everything,800172,15,42,14
+same kind,0.5,reads everything,800173,13,52,20
+same kind,0.5,reads everything,800174,13,47,18
+same kind,0.5,reads everything,800175,11,47,15
+same kind,0.5,reads everything,800176,10,40,10
+same kind,0.5,reads everything,800177,12,52,14
+same kind,0.5,reads everything,800178,9,36,10
+same kind,0.5,reads everything,800179,10,36,13
+same kind,0.5,reads everything,800180,10,40,12
+same kind,0.5,reads everything,800181,11,36,10
+same kind,0.5,reads everything,800182,10,41,11
+same kind,0.5,reads everything,800183,15,47,14
+same kind,0.5,reads everything,800184,9,36,22
+same kind,0.5,reads everything,800185,11,45,16
+same kind,0.5,reads everything,800186,11,49,15
+same kind,0.5,reads everything,800187,15,63,16
+same kind,0.5,reads everything,800188,12,45,17
+same kind,0.5,reads everything,800189,10,42,14
+same kind,0.5,reads everything,800190,10,37,10
+same kind,0.5,reads everything,800191,13,37,13
+same kind,0.5,reads everything,800192,12,45,11
+same kind,0.5,reads everything,800193,10,44,12
+same kind,0.5,reads everything,800194,12,57,16
+same kind,0.5,reads everything,800195,11,43,18
+same kind,0.5,reads everything,800196,19,57,12
+same kind,0.5,reads everything,800197,12,52,13
+same kind,0.5,reads everything,800198,12,50,17
+same kind,0.5,reads everything,800199,10,44,28
+same kind,1.0,random,800000,11,6,5
+same kind,1.0,random,800001,15,5,1
+same kind,1.0,random,800002,14,2,1
+same kind,1.0,random,800003,11,3,2
+same kind,1.0,random,800004,16,15,2
+same kind,1.0,random,800005,16,4,3
+same kind,1.0,random,800006,12,2,1
+same kind,1.0,random,800007,11,5,2
+same kind,1.0,random,800008,13,6,1
+same kind,1.0,random,800009,16,4,1
+same kind,1.0,random,800010,13,3,2
+same kind,1.0,random,800011,9,2,2
+same kind,1.0,random,800012,13,2,0
+same kind,1.0,random,800013,22,12,4
+same kind,1.0,random,800014,11,3,0
+same kind,1.0,random,800015,18,11,1
+same kind,1.0,random,800016,16,3,0
+same kind,1.0,random,800017,17,5,0
+same kind,1.0,random,800018,12,4,2
+same kind,1.0,random,800019,10,3,2
+same kind,1.0,random,800020,11,4,2
+same kind,1.0,random,800021,11,6,1
+same kind,1.0,random,800022,12,7,1
+same kind,1.0,random,800023,12,3,1
+same kind,1.0,random,800024,14,8,1
+same kind,1.0,random,800025,12,4,0
+same kind,1.0,random,800026,13,0,0
+same kind,1.0,random,800027,14,2,0
+same kind,1.0,random,800028,13,15,3
+same kind,1.0,random,800029,11,3,1
+same kind,1.0,random,800030,14,1,0
+same kind,1.0,random,800031,9,1,0
+same kind,1.0,random,800032,11,8,3
+same kind,1.0,random,800033,12,3,1
+same kind,1.0,random,800034,17,3,1
+same kind,1.0,random,800035,13,7,2
+same kind,1.0,random,800036,15,4,1
+same kind,1.0,random,800037,11,4,3
+same kind,1.0,random,800038,11,0,0
+same kind,1.0,random,800039,21,4,0
+same kind,1.0,random,800040,16,4,0
+same kind,1.0,random,800041,12,3,2
+same kind,1.0,random,800042,14,3,1
+same kind,1.0,random,800043,12,3,0
+same kind,1.0,random,800044,13,5,1
+same kind,1.0,random,800045,11,3,0
+same kind,1.0,random,800046,19,6,3
+same kind,1.0,random,800047,10,1,0
+same kind,1.0,random,800048,11,4,2
+same kind,1.0,random,800049,15,2,1
+same kind,1.0,random,800050,20,8,1
+same kind,1.0,random,800051,10,6,3
+same kind,1.0,random,800052,12,6,5
+same kind,1.0,random,800053,10,4,1
+same kind,1.0,random,800054,15,5,2
+same kind,1.0,random,800055,10,4,4
+same kind,1.0,random,800056,11,0,0
+same kind,1.0,random,800057,13,5,5
+same kind,1.0,random,800058,15,4,1
+same kind,1.0,random,800059,9,4,2
+same kind,1.0,random,800060,14,6,1
+same kind,1.0,random,800061,10,4,1
+same kind,1.0,random,800062,13,2,0
+same kind,1.0,random,800063,16,7,0
+same kind,1.0,random,800064,14,6,1
+same kind,1.0,random,800065,11,7,2
+same kind,1.0,random,800066,11,5,0
+same kind,1.0,random,800067,10,4,3
+same kind,1.0,random,800068,22,5,0
+same kind,1.0,random,800069,11,5,1
+same kind,1.0,random,800070,11,3,2
+same kind,1.0,random,800071,12,7,0
+same kind,1.0,random,800072,10,6,4
+same kind,1.0,random,800073,10,7,1
+same kind,1.0,random,800074,15,3,1
+same kind,1.0,random,800075,12,3,1
+same kind,1.0,random,800076,11,1,0
+same kind,1.0,random,800077,14,4,2
+same kind,1.0,random,800078,12,4,0
+same kind,1.0,random,800079,13,2,0
+same kind,1.0,random,800080,16,0,0
+same kind,1.0,random,800081,12,3,0
+same kind,1.0,random,800082,10,7,2
+same kind,1.0,random,800083,11,2,0
+same kind,1.0,random,800084,16,2,2
+same kind,1.0,random,800085,18,0,0
+same kind,1.0,random,800086,13,9,2
+same kind,1.0,random,800087,16,3,2
+same kind,1.0,random,800088,14,3,0
+same kind,1.0,random,800089,9,3,0
+same kind,1.0,random,800090,13,5,0
+same kind,1.0,random,800091,11,4,2
+same kind,1.0,random,800092,12,4,1
+same kind,1.0,random,800093,10,6,1
+same kind,1.0,random,800094,21,2,1
+same kind,1.0,random,800095,23,11,0
+same kind,1.0,random,800096,16,6,0
+same kind,1.0,random,800097,16,3,2
+same kind,1.0,random,800098,11,5,1
+same kind,1.0,random,800099,14,3,1
+same kind,1.0,random,800100,10,2,1
+same kind,1.0,random,800101,9,2,0
+same kind,1.0,random,800102,11,6,1
+same kind,1.0,random,800103,11,1,0
+same kind,1.0,random,800104,13,3,1
+same kind,1.0,random,800105,19,8,2
+same kind,1.0,random,800106,13,5,2
+same kind,1.0,random,800107,13,3,0
+same kind,1.0,random,800108,11,6,2
+same kind,1.0,random,800109,14,2,0
+same kind,1.0,random,800110,15,8,1
+same kind,1.0,random,800111,12,12,2
+same kind,1.0,random,800112,13,1,1
+same kind,1.0,random,800113,9,2,0
+same kind,1.0,random,800114,10,3,2
+same kind,1.0,random,800115,9,2,0
+same kind,1.0,random,800116,17,4,2
+same kind,1.0,random,800117,11,2,1
+same kind,1.0,random,800118,12,3,0
+same kind,1.0,random,800119,19,11,2
+same kind,1.0,random,800120,15,4,1
+same kind,1.0,random,800121,11,3,0
+same kind,1.0,random,800122,16,5,0
+same kind,1.0,random,800123,11,3,3
+same kind,1.0,random,800124,11,4,1
+same kind,1.0,random,800125,15,2,1
+same kind,1.0,random,800126,16,6,1
+same kind,1.0,random,800127,12,3,1
+same kind,1.0,random,800128,10,0,0
+same kind,1.0,random,800129,12,7,1
+same kind,1.0,random,800130,13,5,1
+same kind,1.0,random,800131,12,1,1
+same kind,1.0,random,800132,15,12,2
+same kind,1.0,random,800133,14,5,0
+same kind,1.0,random,800134,10,6,6
+same kind,1.0,random,800135,19,4,0
+same kind,1.0,random,800136,14,3,0
+same kind,1.0,random,800137,19,9,0
+same kind,1.0,random,800138,14,4,0
+same kind,1.0,random,800139,12,4,1
+same kind,1.0,random,800140,12,1,0
+same kind,1.0,random,800141,13,4,1
+same kind,1.0,random,800142,10,2,2
+same kind,1.0,random,800143,11,2,1
+same kind,1.0,random,800144,23,2,1
+same kind,1.0,random,800145,15,6,0
+same kind,1.0,random,800146,11,2,1
+same kind,1.0,random,800147,11,4,1
+same kind,1.0,random,800148,20,3,1
+same kind,1.0,random,800149,10,3,3
+same kind,1.0,random,800150,15,4,2
+same kind,1.0,random,800151,15,6,1
+same kind,1.0,random,800152,10,2,1
+same kind,1.0,random,800153,11,7,3
+same kind,1.0,random,800154,15,1,0
+same kind,1.0,random,800155,15,4,3
+same kind,1.0,random,800156,12,4,1
+same kind,1.0,random,800157,10,5,0
+same kind,1.0,random,800158,12,5,1
+same kind,1.0,random,800159,11,6,1
+same kind,1.0,random,800160,15,8,1
+same kind,1.0,random,800161,10,2,0
+same kind,1.0,random,800162,12,5,2
+same kind,1.0,random,800163,11,4,2
+same kind,1.0,random,800164,15,3,1
+same kind,1.0,random,800165,18,6,0
+same kind,1.0,random,800166,13,4,2
+same kind,1.0,random,800167,12,3,1
+same kind,1.0,random,800168,9,3,2
+same kind,1.0,random,800169,13,0,0
+same kind,1.0,random,800170,22,5,5
+same kind,1.0,random,800171,13,2,0
+same kind,1.0,random,800172,17,5,0
+same kind,1.0,random,800173,14,3,2
+same kind,1.0,random,800174,13,8,3
+same kind,1.0,random,800175,11,5,1
+same kind,1.0,random,800176,10,3,0
+same kind,1.0,random,800177,12,6,3
+same kind,1.0,random,800178,9,5,3
+same kind,1.0,random,800179,13,3,3
+same kind,1.0,random,800180,14,12,4
+same kind,1.0,random,800181,11,4,1
+same kind,1.0,random,800182,12,5,1
+same kind,1.0,random,800183,17,3,1
+same kind,1.0,random,800184,11,3,2
+same kind,1.0,random,800185,12,4,0
+same kind,1.0,random,800186,11,3,0
+same kind,1.0,random,800187,16,6,2
+same kind,1.0,random,800188,14,0,0
+same kind,1.0,random,800189,11,7,3
+same kind,1.0,random,800190,10,4,2
+same kind,1.0,random,800191,14,4,1
+same kind,1.0,random,800192,13,7,2
+same kind,1.0,random,800193,10,2,2
+same kind,1.0,random,800194,14,5,1
+same kind,1.0,random,800195,12,4,1
+same kind,1.0,random,800196,19,2,1
+same kind,1.0,random,800197,12,3,1
+same kind,1.0,random,800198,12,4,1
+same kind,1.0,random,800199,13,2,0
+same kind,1.0,meaning,800000,10,4,2
+same kind,1.0,meaning,800001,14,5,4
+same kind,1.0,meaning,800002,15,4,3
+same kind,1.0,meaning,800003,13,5,3
+same kind,1.0,meaning,800004,18,17,5
+same kind,1.0,meaning,800005,17,7,1
+same kind,1.0,meaning,800006,13,11,4
+same kind,1.0,meaning,800007,11,3,3
+same kind,1.0,meaning,800008,12,5,5
+same kind,1.0,meaning,800009,18,7,5
+same kind,1.0,meaning,800010,13,2,2
+same kind,1.0,meaning,800011,10,13,7
+same kind,1.0,meaning,800012,12,3,3
+same kind,1.0,meaning,800013,27,5,1
+same kind,1.0,meaning,800014,15,10,6
+same kind,1.0,meaning,800015,18,9,8
+same kind,1.0,meaning,800016,17,5,1
+same kind,1.0,meaning,800017,17,6,5
+same kind,1.0,meaning,800018,12,4,2
+same kind,1.0,meaning,800019,9,10,4
+same kind,1.0,meaning,800020,16,5,4
+same kind,1.0,meaning,800021,10,9,1
+same kind,1.0,meaning,800022,13,12,8
+same kind,1.0,meaning,800023,11,5,3
+same kind,1.0,meaning,800024,11,4,2
+same kind,1.0,meaning,800025,10,8,5
+same kind,1.0,meaning,800026,11,10,3
+same kind,1.0,meaning,800027,10,8,3
+same kind,1.0,meaning,800028,11,7,3
+same kind,1.0,meaning,800029,12,10,3
+same kind,1.0,meaning,800030,15,6,2
+same kind,1.0,meaning,800031,10,4,4
+same kind,1.0,meaning,800032,10,8,5
+same kind,1.0,meaning,800033,12,6,0
+same kind,1.0,meaning,800034,13,4,3
+same kind,1.0,meaning,800035,14,10,3
+same kind,1.0,meaning,800036,17,9,4
+same kind,1.0,meaning,800037,10,5,4
+same kind,1.0,meaning,800038,10,8,8
+same kind,1.0,meaning,800039,16,6,3
+same kind,1.0,meaning,800040,14,4,2
+same kind,1.0,meaning,800041,12,13,13
+same kind,1.0,meaning,800042,13,4,3
+same kind,1.0,meaning,800043,10,7,2
+same kind,1.0,meaning,800044,12,9,5
+same kind,1.0,meaning,800045,11,10,3
+same kind,1.0,meaning,800046,18,8,4
+same kind,1.0,meaning,800047,10,8,3
+same kind,1.0,meaning,800048,9,8,7
+same kind,1.0,meaning,800049,13,7,3
+same kind,1.0,meaning,800050,16,17,4
+same kind,1.0,meaning,800051,9,4,2
+same kind,1.0,meaning,800052,15,4,3
+same kind,1.0,meaning,800053,10,4,4
+same kind,1.0,meaning,800054,16,13,5
+same kind,1.0,meaning,800055,11,10,6
+same kind,1.0,meaning,800056,12,10,7
+same kind,1.0,meaning,800057,11,7,5
+same kind,1.0,meaning,800058,15,4,3
+same kind,1.0,meaning,800059,11,6,6
+same kind,1.0,meaning,800060,11,10,2
+same kind,1.0,meaning,800061,11,10,4
+same kind,1.0,meaning,800062,13,2,0
+same kind,1.0,meaning,800063,15,6,4
+same kind,1.0,meaning,800064,10,15,7
+same kind,1.0,meaning,800065,10,7,4
+same kind,1.0,meaning,800066,10,11,7
+same kind,1.0,meaning,800067,11,10,3
+same kind,1.0,meaning,800068,21,7,1
+same kind,1.0,meaning,800069,10,5,2
+same kind,1.0,meaning,800070,10,13,5
+same kind,1.0,meaning,800071,14,9,2
+same kind,1.0,meaning,800072,10,5,4
+same kind,1.0,meaning,800073,11,5,3
+same kind,1.0,meaning,800074,13,8,4
+same kind,1.0,meaning,800075,13,14,2
+same kind,1.0,meaning,800076,12,12,5
+same kind,1.0,meaning,800077,14,3,3
+same kind,1.0,meaning,800078,14,12,2
+same kind,1.0,meaning,800079,12,9,5
+same kind,1.0,meaning,800080,16,18,3
+same kind,1.0,meaning,800081,13,4,2
+same kind,1.0,meaning,800082,12,10,2
+same kind,1.0,meaning,800083,10,7,4
+same kind,1.0,meaning,800084,17,13,4
+same kind,1.0,meaning,800085,11,9,3
+same kind,1.0,meaning,800086,11,14,4
+same kind,1.0,meaning,800087,14,6,6
+same kind,1.0,meaning,800088,14,1,0
+same kind,1.0,meaning,800089,10,4,1
+same kind,1.0,meaning,800090,12,4,3
+same kind,1.0,meaning,800091,13,7,4
+same kind,1.0,meaning,800092,13,8,3
+same kind,1.0,meaning,800093,9,7,3
+same kind,1.0,meaning,800094,12,6,2
+same kind,1.0,meaning,800095,18,13,2
+same kind,1.0,meaning,800096,15,10,1
+same kind,1.0,meaning,800097,15,5,4
+same kind,1.0,meaning,800098,12,13,6
+same kind,1.0,meaning,800099,10,3,2
+same kind,1.0,meaning,800100,10,6,3
+same kind,1.0,meaning,800101,10,5,4
+same kind,1.0,meaning,800102,11,7,3
+same kind,1.0,meaning,800103,11,7,3
+same kind,1.0,meaning,800104,10,9,3
+same kind,1.0,meaning,800105,17,5,5
+same kind,1.0,meaning,800106,12,6,6
+same kind,1.0,meaning,800107,10,14,5
+same kind,1.0,meaning,800108,11,16,7
+same kind,1.0,meaning,800109,15,6,1
+same kind,1.0,meaning,800110,14,6,3
+same kind,1.0,meaning,800111,13,9,5
+same kind,1.0,meaning,800112,14,12,6
+same kind,1.0,meaning,800113,12,5,3
+same kind,1.0,meaning,800114,9,15,9
+same kind,1.0,meaning,800115,9,6,3
+same kind,1.0,meaning,800116,17,12,6
+same kind,1.0,meaning,800117,9,8,4
+same kind,1.0,meaning,800118,11,7,3
+same kind,1.0,meaning,800119,19,2,2
+same kind,1.0,meaning,800120,12,19,9
+same kind,1.0,meaning,800121,11,4,0
+same kind,1.0,meaning,800122,18,12,6
+same kind,1.0,meaning,800123,11,5,4
+same kind,1.0,meaning,800124,10,15,6
+same kind,1.0,meaning,800125,14,6,2
+same kind,1.0,meaning,800126,14,7,2
+same kind,1.0,meaning,800127,13,13,6
+same kind,1.0,meaning,800128,9,9,3
+same kind,1.0,meaning,800129,9,12,11
+same kind,1.0,meaning,800130,14,15,5
+same kind,1.0,meaning,800131,10,4,2
+same kind,1.0,meaning,800132,11,4,2
+same kind,1.0,meaning,800133,11,6,3
+same kind,1.0,meaning,800134,9,8,4
+same kind,1.0,meaning,800135,10,6,5
+same kind,1.0,meaning,800136,10,4,3
+same kind,1.0,meaning,800137,18,3,2
+same kind,1.0,meaning,800138,11,4,3
+same kind,1.0,meaning,800139,12,5,3
+same kind,1.0,meaning,800140,11,2,1
+same kind,1.0,meaning,800141,12,0,0
+same kind,1.0,meaning,800142,9,9,7
+same kind,1.0,meaning,800143,13,7,4
+same kind,1.0,meaning,800144,20,4,3
+same kind,1.0,meaning,800145,10,7,4
+same kind,1.0,meaning,800146,10,4,2
+same kind,1.0,meaning,800147,11,13,7
+same kind,1.0,meaning,800148,17,11,3
+same kind,1.0,meaning,800149,9,6,2
+same kind,1.0,meaning,800150,15,6,3
+same kind,1.0,meaning,800151,16,9,1
+same kind,1.0,meaning,800152,12,4,3
+same kind,1.0,meaning,800153,11,12,4
+same kind,1.0,meaning,800154,14,5,1
+same kind,1.0,meaning,800155,15,5,4
+same kind,1.0,meaning,800156,10,5,3
+same kind,1.0,meaning,800157,10,3,2
+same kind,1.0,meaning,800158,10,8,8
+same kind,1.0,meaning,800159,10,6,1
+same kind,1.0,meaning,800160,11,8,7
+same kind,1.0,meaning,800161,11,5,2
+same kind,1.0,meaning,800162,10,1,1
+same kind,1.0,meaning,800163,10,7,5
+same kind,1.0,meaning,800164,11,6,2
+same kind,1.0,meaning,800165,18,6,3
+same kind,1.0,meaning,800166,13,6,2
+same kind,1.0,meaning,800167,10,10,3
+same kind,1.0,meaning,800168,10,5,1
+same kind,1.0,meaning,800169,10,8,7
+same kind,1.0,meaning,800170,18,8,8
+same kind,1.0,meaning,800171,10,10,5
+same kind,1.0,meaning,800172,16,12,2
+same kind,1.0,meaning,800173,14,7,6
+same kind,1.0,meaning,800174,13,8,4
+same kind,1.0,meaning,800175,11,6,3
+same kind,1.0,meaning,800176,10,6,3
+same kind,1.0,meaning,800177,14,7,3
+same kind,1.0,meaning,800178,11,13,5
+same kind,1.0,meaning,800179,11,8,3
+same kind,1.0,meaning,800180,10,6,4
+same kind,1.0,meaning,800181,11,10,6
+same kind,1.0,meaning,800182,11,12,3
+same kind,1.0,meaning,800183,14,6,2
+same kind,1.0,meaning,800184,14,15,10
+same kind,1.0,meaning,800185,11,4,2
+same kind,1.0,meaning,800186,11,1,1
+same kind,1.0,meaning,800187,16,13,3
+same kind,1.0,meaning,800188,14,3,2
+same kind,1.0,meaning,800189,13,8,6
+same kind,1.0,meaning,800190,11,4,4
+same kind,1.0,meaning,800191,15,7,4
+same kind,1.0,meaning,800192,16,5,4
+same kind,1.0,meaning,800193,10,7,3
+same kind,1.0,meaning,800194,11,7,2
+same kind,1.0,meaning,800195,11,4,3
+same kind,1.0,meaning,800196,19,8,5
+same kind,1.0,meaning,800197,14,8,2
+same kind,1.0,meaning,800198,11,6,6
+same kind,1.0,meaning,800199,14,10,10
+same kind,1.0,"meaning, spaced",800000,11,1,1
+same kind,1.0,"meaning, spaced",800001,15,1,0
+same kind,1.0,"meaning, spaced",800002,13,0,0
+same kind,1.0,"meaning, spaced",800003,14,1,0
+same kind,1.0,"meaning, spaced",800004,15,0,0
+same kind,1.0,"meaning, spaced",800005,15,0,0
+same kind,1.0,"meaning, spaced",800006,15,2,0
+same kind,1.0,"meaning, spaced",800007,10,0,0
+same kind,1.0,"meaning, spaced",800008,12,0,0
+same kind,1.0,"meaning, spaced",800009,16,1,0
+same kind,1.0,"meaning, spaced",800010,14,1,1
+same kind,1.0,"meaning, spaced",800011,11,1,0
+same kind,1.0,"meaning, spaced",800012,12,0,0
+same kind,1.0,"meaning, spaced",800013,27,1,0
+same kind,1.0,"meaning, spaced",800014,12,1,1
+same kind,1.0,"meaning, spaced",800015,19,2,1
+same kind,1.0,"meaning, spaced",800016,16,0,0
+same kind,1.0,"meaning, spaced",800017,18,1,0
+same kind,1.0,"meaning, spaced",800018,12,1,1
+same kind,1.0,"meaning, spaced",800019,14,1,0
+same kind,1.0,"meaning, spaced",800020,17,0,0
+same kind,1.0,"meaning, spaced",800021,10,0,0
+same kind,1.0,"meaning, spaced",800022,18,0,0
+same kind,1.0,"meaning, spaced",800023,12,0,0
+same kind,1.0,"meaning, spaced",800024,13,1,0
+same kind,1.0,"meaning, spaced",800025,12,0,0
+same kind,1.0,"meaning, spaced",800026,13,0,0
+same kind,1.0,"meaning, spaced",800027,11,1,0
+same kind,1.0,"meaning, spaced",800028,13,0,0
+same kind,1.0,"meaning, spaced",800029,11,1,0
+same kind,1.0,"meaning, spaced",800030,15,1,1
+same kind,1.0,"meaning, spaced",800031,9,2,1
+same kind,1.0,"meaning, spaced",800032,13,1,0
+same kind,1.0,"meaning, spaced",800033,14,2,0
+same kind,1.0,"meaning, spaced",800034,14,1,1
+same kind,1.0,"meaning, spaced",800035,13,2,1
+same kind,1.0,"meaning, spaced",800036,17,0,0
+same kind,1.0,"meaning, spaced",800037,11,0,0
+same kind,1.0,"meaning, spaced",800038,10,1,1
+same kind,1.0,"meaning, spaced",800039,19,1,0
+same kind,1.0,"meaning, spaced",800040,16,0,0
+same kind,1.0,"meaning, spaced",800041,12,0,0
+same kind,1.0,"meaning, spaced",800042,14,1,1
+same kind,1.0,"meaning, spaced",800043,11,2,1
+same kind,1.0,"meaning, spaced",800044,16,0,0
+same kind,1.0,"meaning, spaced",800045,11,1,0
+same kind,1.0,"meaning, spaced",800046,17,0,0
+same kind,1.0,"meaning, spaced",800047,10,0,0
+same kind,1.0,"meaning, spaced",800048,10,1,0
+same kind,1.0,"meaning, spaced",800049,15,0,0
+same kind,1.0,"meaning, spaced",800050,19,1,0
+same kind,1.0,"meaning, spaced",800051,10,0,0
+same kind,1.0,"meaning, spaced",800052,15,0,0
+same kind,1.0,"meaning, spaced",800053,10,1,0
+same kind,1.0,"meaning, spaced",800054,14,2,1
+same kind,1.0,"meaning, spaced",800055,12,1,1
+same kind,1.0,"meaning, spaced",800056,11,0,0
+same kind,1.0,"meaning, spaced",800057,13,1,1
+same kind,1.0,"meaning, spaced",800058,15,1,0
+same kind,1.0,"meaning, spaced",800059,10,1,0
+same kind,1.0,"meaning, spaced",800060,16,0,0
+same kind,1.0,"meaning, spaced",800061,12,0,0
+same kind,1.0,"meaning, spaced",800062,12,1,0
+same kind,1.0,"meaning, spaced",800063,15,0,0
+same kind,1.0,"meaning, spaced",800064,14,1,0
+same kind,1.0,"meaning, spaced",800065,10,1,1
+same kind,1.0,"meaning, spaced",800066,12,0,0
+same kind,1.0,"meaning, spaced",800067,12,0,0
+same kind,1.0,"meaning, spaced",800068,22,1,0
+same kind,1.0,"meaning, spaced",800069,11,1,0
+same kind,1.0,"meaning, spaced",800070,11,0,0
+same kind,1.0,"meaning, spaced",800071,12,0,0
+same kind,1.0,"meaning, spaced",800072,9,1,0
+same kind,1.0,"meaning, spaced",800073,10,0,0
+same kind,1.0,"meaning, spaced",800074,13,1,1
+same kind,1.0,"meaning, spaced",800075,11,2,1
+same kind,1.0,"meaning, spaced",800076,12,0,0
+same kind,1.0,"meaning, spaced",800077,12,1,1
+same kind,1.0,"meaning, spaced",800078,13,1,0
+same kind,1.0,"meaning, spaced",800079,11,1,1
+same kind,1.0,"meaning, spaced",800080,15,1,0
+same kind,1.0,"meaning, spaced",800081,14,1,1
+same kind,1.0,"meaning, spaced",800082,10,0,0
+same kind,1.0,"meaning, spaced",800083,11,3,1
+same kind,1.0,"meaning, spaced",800084,16,1,0
+same kind,1.0,"meaning, spaced",800085,18,0,0
+same kind,1.0,"meaning, spaced",800086,13,2,1
+same kind,1.0,"meaning, spaced",800087,15,0,0
+same kind,1.0,"meaning, spaced",800088,14,0,0
+same kind,1.0,"meaning, spaced",800089,10,1,1
+same kind,1.0,"meaning, spaced",800090,12,0,0
+same kind,1.0,"meaning, spaced",800091,12,1,1
+same kind,1.0,"meaning, spaced",800092,14,2,2
+same kind,1.0,"meaning, spaced",800093,11,2,0
+same kind,1.0,"meaning, spaced",800094,21,0,0
+same kind,1.0,"meaning, spaced",800095,22,0,0
+same kind,1.0,"meaning, spaced",800096,16,0,0
+same kind,1.0,"meaning, spaced",800097,16,0,0
+same kind,1.0,"meaning, spaced",800098,13,1,0
+same kind,1.0,"meaning, spaced",800099,15,0,0
+same kind,1.0,"meaning, spaced",800100,10,0,0
+same kind,1.0,"meaning, spaced",800101,9,0,0
+same kind,1.0,"meaning, spaced",800102,11,1,0
+same kind,1.0,"meaning, spaced",800103,11,0,0
+same kind,1.0,"meaning, spaced",800104,14,0,0
+same kind,1.0,"meaning, spaced",800105,16,1,0
+same kind,1.0,"meaning, spaced",800106,12,1,0
+same kind,1.0,"meaning, spaced",800107,12,1,0
+same kind,1.0,"meaning, spaced",800108,11,1,0
+same kind,1.0,"meaning, spaced",800109,15,1,0
+same kind,1.0,"meaning, spaced",800110,16,1,1
+same kind,1.0,"meaning, spaced",800111,14,0,0
+same kind,1.0,"meaning, spaced",800112,14,0,0
+same kind,1.0,"meaning, spaced",800113,11,0,0
+same kind,1.0,"meaning, spaced",800114,11,0,0
+same kind,1.0,"meaning, spaced",800115,10,0,0
+same kind,1.0,"meaning, spaced",800116,17,0,0
+same kind,1.0,"meaning, spaced",800117,10,1,1
+same kind,1.0,"meaning, spaced",800118,12,1,1
+same kind,1.0,"meaning, spaced",800119,18,0,0
+same kind,1.0,"meaning, spaced",800120,12,0,0
+same kind,1.0,"meaning, spaced",800121,10,2,1
+same kind,1.0,"meaning, spaced",800122,15,0,0
+same kind,1.0,"meaning, spaced",800123,11,0,0
+same kind,1.0,"meaning, spaced",800124,10,0,0
+same kind,1.0,"meaning, spaced",800125,16,1,0
+same kind,1.0,"meaning, spaced",800126,16,1,0
+same kind,1.0,"meaning, spaced",800127,12,0,0
+same kind,1.0,"meaning, spaced",800128,13,1,1
+same kind,1.0,"meaning, spaced",800129,13,0,0
+same kind,1.0,"meaning, spaced",800130,13,0,0
+same kind,1.0,"meaning, spaced",800131,11,3,1
+same kind,1.0,"meaning, spaced",800132,14,1,1
+same kind,1.0,"meaning, spaced",800133,14,1,0
+same kind,1.0,"meaning, spaced",800134,9,0,0
+same kind,1.0,"meaning, spaced",800135,18,3,2
+same kind,1.0,"meaning, spaced",800136,11,0,0
+same kind,1.0,"meaning, spaced",800137,18,3,1
+same kind,1.0,"meaning, spaced",800138,14,0,0
+same kind,1.0,"meaning, spaced",800139,12,0,0
+same kind,1.0,"meaning, spaced",800140,13,0,0
+same kind,1.0,"meaning, spaced",800141,12,0,0
+same kind,1.0,"meaning, spaced",800142,9,1,0
+same kind,1.0,"meaning, spaced",800143,11,0,0
+same kind,1.0,"meaning, spaced",800144,22,0,0
+same kind,1.0,"meaning, spaced",800145,14,0,0
+same kind,1.0,"meaning, spaced",800146,12,0,0
+same kind,1.0,"meaning, spaced",800147,12,0,0
+same kind,1.0,"meaning, spaced",800148,20,2,1
+same kind,1.0,"meaning, spaced",800149,10,1,0
+same kind,1.0,"meaning, spaced",800150,13,0,0
+same kind,1.0,"meaning, spaced",800151,16,0,0
+same kind,1.0,"meaning, spaced",800152,14,0,0
+same kind,1.0,"meaning, spaced",800153,13,0,0
+same kind,1.0,"meaning, spaced",800154,15,2,1
+same kind,1.0,"meaning, spaced",800155,15,0,0
+same kind,1.0,"meaning, spaced",800156,11,1,1
+same kind,1.0,"meaning, spaced",800157,10,0,0
+same kind,1.0,"meaning, spaced",800158,10,2,2
+same kind,1.0,"meaning, spaced",800159,10,0,0
+same kind,1.0,"meaning, spaced",800160,16,3,1
+same kind,1.0,"meaning, spaced",800161,12,0,0
+same kind,1.0,"meaning, spaced",800162,11,0,0
+same kind,1.0,"meaning, spaced",800163,10,1,1
+same kind,1.0,"meaning, spaced",800164,14,1,0
+same kind,1.0,"meaning, spaced",800165,18,0,0
+same kind,1.0,"meaning, spaced",800166,16,2,1
+same kind,1.0,"meaning, spaced",800167,10,0,0
+same kind,1.0,"meaning, spaced",800168,9,1,0
+same kind,1.0,"meaning, spaced",800169,14,1,1
+same kind,1.0,"meaning, spaced",800170,22,1,1
+same kind,1.0,"meaning, spaced",800171,13,0,0
+same kind,1.0,"meaning, spaced",800172,17,0,0
+same kind,1.0,"meaning, spaced",800173,12,1,1
+same kind,1.0,"meaning, spaced",800174,15,0,0
+same kind,1.0,"meaning, spaced",800175,11,0,0
+same kind,1.0,"meaning, spaced",800176,11,1,1
+same kind,1.0,"meaning, spaced",800177,12,1,0
+same kind,1.0,"meaning, spaced",800178,11,0,0
+same kind,1.0,"meaning, spaced",800179,14,0,0
+same kind,1.0,"meaning, spaced",800180,13,1,1
+same kind,1.0,"meaning, spaced",800181,12,2,1
+same kind,1.0,"meaning, spaced",800182,12,1,0
+same kind,1.0,"meaning, spaced",800183,15,1,0
+same kind,1.0,"meaning, spaced",800184,11,3,3
+same kind,1.0,"meaning, spaced",800185,10,2,2
+same kind,1.0,"meaning, spaced",800186,12,0,0
+same kind,1.0,"meaning, spaced",800187,17,1,0
+same kind,1.0,"meaning, spaced",800188,14,1,1
+same kind,1.0,"meaning, spaced",800189,11,1,0
+same kind,1.0,"meaning, spaced",800190,11,0,0
+same kind,1.0,"meaning, spaced",800191,14,0,0
+same kind,1.0,"meaning, spaced",800192,17,1,0
+same kind,1.0,"meaning, spaced",800193,10,1,1
+same kind,1.0,"meaning, spaced",800194,13,0,0
+same kind,1.0,"meaning, spaced",800195,11,1,1
+same kind,1.0,"meaning, spaced",800196,19,1,0
+same kind,1.0,"meaning, spaced",800197,12,1,0
+same kind,1.0,"meaning, spaced",800198,11,0,0
+same kind,1.0,"meaning, spaced",800199,15,1,1
+same kind,1.0,reads everything,800000,11,45,13
+same kind,1.0,reads everything,800001,12,42,11
+same kind,1.0,reads everything,800002,9,36,12
+same kind,1.0,reads everything,800003,11,43,11
+same kind,1.0,reads everything,800004,15,58,13
+same kind,1.0,reads everything,800005,10,42,17
+same kind,1.0,reads everything,800006,10,41,16
+same kind,1.0,reads everything,800007,10,41,13
+same kind,1.0,reads everything,800008,12,40,10
+same kind,1.0,reads everything,800009,11,40,12
+same kind,1.0,reads everything,800010,9,36,12
+same kind,1.0,reads everything,800011,9,36,13
+same kind,1.0,reads everything,800012,10,37,10
+same kind,1.0,reads everything,800013,16,73,20
+same kind,1.0,reads everything,800014,10,43,13
+same kind,1.0,reads everything,800015,13,49,16
+same kind,1.0,reads everything,800016,15,51,11
+same kind,1.0,reads everything,800017,9,36,10
+same kind,1.0,reads everything,800018,9,36,10
+same kind,1.0,reads everything,800019,9,36,10
+same kind,1.0,reads everything,800020,11,40,11
+same kind,1.0,reads everything,800021,10,41,13
+same kind,1.0,reads everything,800022,10,37,10
+same kind,1.0,reads everything,800023,10,37,10
+same kind,1.0,reads everything,800024,12,55,15
+same kind,1.0,reads everything,800025,10,41,11
+same kind,1.0,reads everything,800026,10,38,10
+same kind,1.0,reads everything,800027,10,42,13
+same kind,1.0,reads everything,800028,11,43,14
+same kind,1.0,reads everything,800029,10,37,12
+same kind,1.0,reads everything,800030,14,45,23
+same kind,1.0,reads everything,800031,9,36,12
+same kind,1.0,reads everything,800032,10,41,14
+same kind,1.0,reads everything,800033,11,44,12
+same kind,1.0,reads everything,800034,12,47,11
+same kind,1.0,reads everything,800035,12,41,12
+same kind,1.0,reads everything,800036,10,40,14
+same kind,1.0,reads everything,800037,11,46,24
+same kind,1.0,reads everything,800038,10,40,14
+same kind,1.0,reads everything,800039,16,55,12
+same kind,1.0,reads everything,800040,11,42,12
+same kind,1.0,reads everything,800041,9,36,22
+same kind,1.0,reads everything,800042,14,46,11
+same kind,1.0,reads everything,800043,11,49,14
+same kind,1.0,reads everything,800044,12,43,13
+same kind,1.0,reads everything,800045,11,44,11
+same kind,1.0,reads everything,800046,17,45,13
+same kind,1.0,reads everything,800047,9,36,10
+same kind,1.0,reads everything,800048,10,42,15
+same kind,1.0,reads everything,800049,13,39,11
+same kind,1.0,reads everything,800050,17,77,20
+same kind,1.0,reads everything,800051,10,40,10
+same kind,1.0,reads everything,800052,10,39,14
+same kind,1.0,reads everything,800053,9,36,12
+same kind,1.0,reads everything,800054,12,46,13
+same kind,1.0,reads everything,800055,9,36,12
+same kind,1.0,reads everything,800056,10,38,12
+same kind,1.0,reads everything,800057,10,36,13
+same kind,1.0,reads everything,800058,12,39,16
+same kind,1.0,reads everything,800059,9,36,13
+same kind,1.0,reads everything,800060,10,37,12
+same kind,1.0,reads everything,800061,9,36,12
+same kind,1.0,reads everything,800062,13,46,9
+same kind,1.0,reads everything,800063,13,52,17
+same kind,1.0,reads everything,800064,11,44,14
+same kind,1.0,reads everything,800065,11,48,13
+same kind,1.0,reads everything,800066,11,44,16
+same kind,1.0,reads everything,800067,9,36,12
+same kind,1.0,reads everything,800068,13,38,10
+same kind,1.0,reads everything,800069,11,48,13
+same kind,1.0,reads everything,800070,11,45,14
+same kind,1.0,reads everything,800071,11,44,9
+same kind,1.0,reads everything,800072,10,42,16
+same kind,1.0,reads everything,800073,10,37,10
+same kind,1.0,reads everything,800074,13,48,13
+same kind,1.0,reads everything,800075,10,42,11
+same kind,1.0,reads everything,800076,9,36,16
+same kind,1.0,reads everything,800077,14,42,19
+same kind,1.0,reads everything,800078,9,36,10
+same kind,1.0,reads everything,800079,13,41,10
+same kind,1.0,reads everything,800080,16,65,11
+same kind,1.0,reads everything,800081,11,38,14
+same kind,1.0,reads everything,800082,9,36,10
+same kind,1.0,reads everything,800083,9,36,12
+same kind,1.0,reads everything,800084,10,37,10
+same kind,1.0,reads everything,800085,9,36,13
+same kind,1.0,reads everything,800086,10,36,18
+same kind,1.0,reads everything,800087,14,45,20
+same kind,1.0,reads everything,800088,12,41,10
+same kind,1.0,reads everything,800089,9,36,10
+same kind,1.0,reads everything,800090,11,45,11
+same kind,1.0,reads everything,800091,10,37,16
+same kind,1.0,reads everything,800092,11,50,14
+same kind,1.0,reads everything,800093,9,36,10
+same kind,1.0,reads everything,800094,10,38,16
+same kind,1.0,reads everything,800095,19,72,14
+same kind,1.0,reads everything,800096,13,42,10
+same kind,1.0,reads everything,800097,13,44,13
+same kind,1.0,reads everything,800098,10,42,16
+same kind,1.0,reads everything,800099,9,36,10
+same kind,1.0,reads everything,800100,10,43,15
+same kind,1.0,reads everything,800101,9,36,10
+same kind,1.0,reads everything,800102,9,36,12
+same kind,1.0,reads everything,800103,9,36,12
+same kind,1.0,reads everything,800104,9,36,12
+same kind,1.0,reads everything,800105,14,53,13
+same kind,1.0,reads everything,800106,12,47,13
+same kind,1.0,reads everything,800107,11,45,11
+same kind,1.0,reads everything,800108,9,36,18
+same kind,1.0,reads everything,800109,10,39,12
+same kind,1.0,reads everything,800110,10,41,11
+same kind,1.0,reads everything,800111,9,36,13
+same kind,1.0,reads everything,800112,10,36,16
+same kind,1.0,reads everything,800113,9,36,10
+same kind,1.0,reads everything,800114,9,36,16
+same kind,1.0,reads everything,800115,9,36,12
+same kind,1.0,reads everything,800116,10,37,13
+same kind,1.0,reads everything,800117,10,41,13
+same kind,1.0,reads everything,800118,12,43,11
+same kind,1.0,reads everything,800119,15,41,15
+same kind,1.0,reads everything,800120,13,45,15
+same kind,1.0,reads everything,800121,11,44,11
+same kind,1.0,reads everything,800122,9,36,10
+same kind,1.0,reads everything,800123,11,36,9
+same kind,1.0,reads everything,800124,9,36,12
+same kind,1.0,reads everything,800125,12,37,12
+same kind,1.0,reads everything,800126,10,41,12
+same kind,1.0,reads everything,800127,12,58,13
+same kind,1.0,reads everything,800128,9,36,16
+same kind,1.0,reads everything,800129,9,36,16
+same kind,1.0,reads everything,800130,11,46,12
+same kind,1.0,reads everything,800131,10,42,13
+same kind,1.0,reads everything,800132,10,41,11
+same kind,1.0,reads everything,800133,13,47,11
+same kind,1.0,reads everything,800134,10,43,12
+same kind,1.0,reads everything,800135,10,36,12
+same kind,1.0,reads everything,800136,13,50,17
+same kind,1.0,reads everything,800137,12,46,11
+same kind,1.0,reads everything,800138,11,38,13
+same kind,1.0,reads everything,800139,12,44,10
+same kind,1.0,reads everything,800140,12,42,19
+same kind,1.0,reads everything,800141,12,42,11
+same kind,1.0,reads everything,800142,10,43,15
+same kind,1.0,reads everything,800143,10,40,10
+same kind,1.0,reads everything,800144,15,45,18
+same kind,1.0,reads everything,800145,12,47,12
+same kind,1.0,reads everything,800146,10,37,10
+same kind,1.0,reads everything,800147,9,36,12
+same kind,1.0,reads everything,800148,12,40,11
+same kind,1.0,reads everything,800149,9,36,13
+same kind,1.0,reads everything,800150,11,42,21
+same kind,1.0,reads everything,800151,9,36,12
+same kind,1.0,reads everything,800152,10,36,12
+same kind,1.0,reads everything,800153,11,42,13
+same kind,1.0,reads everything,800154,11,43,12
+same kind,1.0,reads everything,800155,13,40,14
+same kind,1.0,reads everything,800156,9,36,12
+same kind,1.0,reads everything,800157,10,42,12
+same kind,1.0,reads everything,800158,9,36,16
+same kind,1.0,reads everything,800159,10,41,14
+same kind,1.0,reads everything,800160,11,40,16
+same kind,1.0,reads everything,800161,10,38,10
+same kind,1.0,reads everything,800162,10,41,13
+same kind,1.0,reads everything,800163,9,36,13
+same kind,1.0,reads everything,800164,12,42,12
+same kind,1.0,reads everything,800165,16,52,11
+same kind,1.0,reads everything,800166,12,42,16
+same kind,1.0,reads everything,800167,12,47,16
+same kind,1.0,reads everything,800168,9,36,12
+same kind,1.0,reads everything,800169,9,36,16
+same kind,1.0,reads everything,800170,10,41,32
+same kind,1.0,reads everything,800171,9,36,12
+same kind,1.0,reads everything,800172,15,52,15
+same kind,1.0,reads everything,800173,11,43,15
+same kind,1.0,reads everything,800174,12,44,18
+same kind,1.0,reads everything,800175,10,42,13
+same kind,1.0,reads everything,800176,10,40,10
+same kind,1.0,reads everything,800177,10,37,10
+same kind,1.0,reads everything,800178,9,36,10
+same kind,1.0,reads everything,800179,10,36,13
+same kind,1.0,reads everything,800180,9,36,10
+same kind,1.0,reads everything,800181,11,36,10
+same kind,1.0,reads everything,800182,10,41,11
+same kind,1.0,reads everything,800183,13,45,13
+same kind,1.0,reads everything,800184,9,36,22
+same kind,1.0,reads everything,800185,10,42,15
+same kind,1.0,reads everything,800186,9,36,10
+same kind,1.0,reads everything,800187,15,63,16
+same kind,1.0,reads everything,800188,9,36,13
+same kind,1.0,reads everything,800189,9,36,12
+same kind,1.0,reads everything,800190,10,37,10
+same kind,1.0,reads everything,800191,13,37,13
+same kind,1.0,reads everything,800192,11,40,10
+same kind,1.0,reads everything,800193,9,36,10
+same kind,1.0,reads everything,800194,10,42,11
+same kind,1.0,reads everything,800195,10,40,16
+same kind,1.0,reads everything,800196,19,57,12
+same kind,1.0,reads everything,800197,10,37,10
+same kind,1.0,reads everything,800198,11,49,16
+same kind,1.0,reads everything,800199,9,36,22
+same topic,0.5,random,800000,13,8,0
+same topic,0.5,random,800001,15,5,1
+same topic,0.5,random,800002,14,2,1
+same topic,0.5,random,800003,15,7,0
+same topic,0.5,random,800004,15,15,1
+same topic,0.5,random,800005,16,4,3
+same topic,0.5,random,800006,12,2,1
+same topic,0.5,random,800007,11,5,0
+same topic,0.5,random,800008,13,6,1
+same topic,0.5,random,800009,16,4,0
+same topic,0.5,random,800010,13,3,1
+same topic,0.5,random,800011,10,2,1
+same topic,0.5,random,800012,13,2,0
+same topic,0.5,random,800013,27,24,0
+same topic,0.5,random,800014,11,3,0
+same topic,0.5,random,800015,20,13,1
+same topic,0.5,random,800016,16,3,0
+same topic,0.5,random,800017,17,5,0
+same topic,0.5,random,800018,11,3,1
+same topic,0.5,random,800019,12,5,3
+same topic,0.5,random,800020,16,9,1
+same topic,0.5,random,800021,11,6,1
+same topic,0.5,random,800022,13,10,2
+same topic,0.5,random,800023,12,3,1
+same topic,0.5,random,800024,14,8,0
+same topic,0.5,random,800025,12,4,0
+same topic,0.5,random,800026,13,0,0
+same topic,0.5,random,800027,14,2,0
+same topic,0.5,random,800028,12,14,6
+same topic,0.5,random,800029,10,2,2
+same topic,0.5,random,800030,14,1,0
+same topic,0.5,random,800031,9,1,0
+same topic,0.5,random,800032,14,13,0
+same topic,0.5,random,800033,12,3,1
+same topic,0.5,random,800034,17,3,0
+same topic,0.5,random,800035,14,10,0
+same topic,0.5,random,800036,16,5,0
+same topic,0.5,random,800037,13,5,1
+same topic,0.5,random,800038,11,0,0
+same topic,0.5,random,800039,21,4,2
+same topic,0.5,random,800040,16,4,0
+same topic,0.5,random,800041,12,3,0
+same topic,0.5,random,800042,14,3,0
+same topic,0.5,random,800043,12,3,0
+same topic,0.5,random,800044,15,6,1
+same topic,0.5,random,800045,11,3,0
+same topic,0.5,random,800046,19,6,2
+same topic,0.5,random,800047,10,1,0
+same topic,0.5,random,800048,11,4,0
+same topic,0.5,random,800049,15,2,1
+same topic,0.5,random,800050,20,8,1
+same topic,0.5,random,800051,11,7,1
+same topic,0.5,random,800052,15,7,1
+same topic,0.5,random,800053,10,4,0
+same topic,0.5,random,800054,14,5,1
+same topic,0.5,random,800055,11,5,0
+same topic,0.5,random,800056,11,0,0
+same topic,0.5,random,800057,13,5,0
+same topic,0.5,random,800058,15,4,0
+same topic,0.5,random,800059,10,5,1
+same topic,0.5,random,800060,15,6,1
+same topic,0.5,random,800061,11,5,2
+same topic,0.5,random,800062,13,2,0
+same topic,0.5,random,800063,16,7,1
+same topic,0.5,random,800064,14,6,2
+same topic,0.5,random,800065,11,8,1
+same topic,0.5,random,800066,11,5,1
+same topic,0.5,random,800067,11,5,0
+same topic,0.5,random,800068,22,5,1
+same topic,0.5,random,800069,11,5,1
+same topic,0.5,random,800070,11,3,0
+same topic,0.5,random,800071,12,7,0
+same topic,0.5,random,800072,10,6,0
+same topic,0.5,random,800073,10,7,0
+same topic,0.5,random,800074,15,3,0
+same topic,0.5,random,800075,12,3,1
+same topic,0.5,random,800076,11,1,0
+same topic,0.5,random,800077,15,6,0
+same topic,0.5,random,800078,12,4,2
+same topic,0.5,random,800079,13,2,0
+same topic,0.5,random,800080,16,0,0
+same topic,0.5,random,800081,12,3,2
+same topic,0.5,random,800082,10,7,0
+same topic,0.5,random,800083,11,2,0
+same topic,0.5,random,800084,17,3,0
+same topic,0.5,random,800085,18,0,0
+same topic,0.5,random,800086,13,9,1
+same topic,0.5,random,800087,16,3,0
+same topic,0.5,random,800088,14,3,0
+same topic,0.5,random,800089,9,3,0
+same topic,0.5,random,800090,13,5,3
+same topic,0.5,random,800091,15,4,1
+same topic,0.5,random,800092,13,5,2
+same topic,0.5,random,800093,9,4,1
+same topic,0.5,random,800094,21,2,0
+same topic,0.5,random,800095,23,11,1
+same topic,0.5,random,800096,16,6,2
+same topic,0.5,random,800097,16,3,0
+same topic,0.5,random,800098,13,6,2
+same topic,0.5,random,800099,14,3,1
+same topic,0.5,random,800100,11,3,0
+same topic,0.5,random,800101,9,2,1
+same topic,0.5,random,800102,11,6,1
+same topic,0.5,random,800103,11,1,1
+same topic,0.5,random,800104,13,3,0
+same topic,0.5,random,800105,19,8,1
+same topic,0.5,random,800106,14,7,1
+same topic,0.5,random,800107,13,3,0
+same topic,0.5,random,800108,12,8,0
+same topic,0.5,random,800109,14,2,0
+same topic,0.5,random,800110,13,7,2
+same topic,0.5,random,800111,14,15,1
+same topic,0.5,random,800112,13,1,0
+same topic,0.5,random,800113,9,2,0
+same topic,0.5,random,800114,11,4,1
+same topic,0.5,random,800115,9,2,0
+same topic,0.5,random,800116,17,4,0
+same topic,0.5,random,800117,11,2,0
+same topic,0.5,random,800118,12,3,0
+same topic,0.5,random,800119,19,11,2
+same topic,0.5,random,800120,15,4,0
+same topic,0.5,random,800121,11,3,1
+same topic,0.5,random,800122,16,5,1
+same topic,0.5,random,800123,11,3,1
+same topic,0.5,random,800124,11,4,1
+same topic,0.5,random,800125,15,2,0
+same topic,0.5,random,800126,16,5,0
+same topic,0.5,random,800127,12,3,2
+same topic,0.5,random,800128,10,0,0
+same topic,0.5,random,800129,12,7,1
+same topic,0.5,random,800130,13,5,0
+same topic,0.5,random,800131,12,1,0
+same topic,0.5,random,800132,15,12,0
+same topic,0.5,random,800133,14,5,1
+same topic,0.5,random,800134,10,6,1
+same topic,0.5,random,800135,19,4,0
+same topic,0.5,random,800136,14,3,0
+same topic,0.5,random,800137,19,9,0
+same topic,0.5,random,800138,14,4,1
+same topic,0.5,random,800139,12,4,1
+same topic,0.5,random,800140,12,1,0
+same topic,0.5,random,800141,13,4,3
+same topic,0.5,random,800142,10,2,0
+same topic,0.5,random,800143,11,2,0
+same topic,0.5,random,800144,23,2,0
+same topic,0.5,random,800145,15,6,0
+same topic,0.5,random,800146,11,2,1
+same topic,0.5,random,800147,12,5,0
+same topic,0.5,random,800148,21,4,0
+same topic,0.5,random,800149,10,3,1
+same topic,0.5,random,800150,15,4,1
+same topic,0.5,random,800151,16,8,1
+same topic,0.5,random,800152,13,5,0
+same topic,0.5,random,800153,12,8,1
+same topic,0.5,random,800154,15,1,1
+same topic,0.5,random,800155,15,4,1
+same topic,0.5,random,800156,12,4,0
+same topic,0.5,random,800157,10,5,0
+same topic,0.5,random,800158,12,5,1
+same topic,0.5,random,800159,11,6,0
+same topic,0.5,random,800160,15,8,0
+same topic,0.5,random,800161,10,2,0
+same topic,0.5,random,800162,12,5,2
+same topic,0.5,random,800163,11,4,0
+same topic,0.5,random,800164,15,3,0
+same topic,0.5,random,800165,16,5,3
+same topic,0.5,random,800166,15,6,1
+same topic,0.5,random,800167,12,3,0
+same topic,0.5,random,800168,9,3,0
+same topic,0.5,random,800169,13,0,0
+same topic,0.5,random,800170,22,5,1
+same topic,0.5,random,800171,13,2,0
+same topic,0.5,random,800172,16,6,2
+same topic,0.5,random,800173,14,3,1
+same topic,0.5,random,800174,14,9,1
+same topic,0.5,random,800175,11,5,2
+same topic,0.5,random,800176,10,3,0
+same topic,0.5,random,800177,12,6,1
+same topic,0.5,random,800178,11,7,0
+same topic,0.5,random,800179,13,3,2
+same topic,0.5,random,800180,14,12,0
+same topic,0.5,random,800181,11,4,0
+same topic,0.5,random,800182,12,5,0
+same topic,0.5,random,800183,17,3,0
+same topic,0.5,random,800184,13,5,1
+same topic,0.5,random,800185,12,4,1
+same topic,0.5,random,800186,11,3,0
+same topic,0.5,random,800187,16,6,3
+same topic,0.5,random,800188,14,0,0
+same topic,0.5,random,800189,10,5,1
+same topic,0.5,random,800190,11,5,0
+same topic,0.5,random,800191,14,4,0
+same topic,0.5,random,800192,15,7,2
+same topic,0.5,random,800193,10,2,0
+same topic,0.5,random,800194,14,5,2
+same topic,0.5,random,800195,12,4,0
+same topic,0.5,random,800196,19,2,0
+same topic,0.5,random,800197,12,3,1
+same topic,0.5,random,800198,12,4,0
+same topic,0.5,random,800199,13,2,1
+same topic,0.5,meaning,800000,11,5,0
+same topic,0.5,meaning,800001,15,5,0
+same topic,0.5,meaning,800002,15,4,2
+same topic,0.5,meaning,800003,14,7,1
+same topic,0.5,meaning,800004,18,17,2
+same topic,0.5,meaning,800005,17,7,4
+same topic,0.5,meaning,800006,14,13,4
+same topic,0.5,meaning,800007,11,3,1
+same topic,0.5,meaning,800008,13,6,3
+same topic,0.5,meaning,800009,18,7,2
+same topic,0.5,meaning,800010,13,2,1
+same topic,0.5,meaning,800011,11,14,4
+same topic,0.5,meaning,800012,12,3,0
+same topic,0.5,meaning,800013,27,8,0
+same topic,0.5,meaning,800014,16,14,0
+same topic,0.5,meaning,800015,19,11,0
+same topic,0.5,meaning,800016,17,5,0
+same topic,0.5,meaning,800017,19,8,0
+same topic,0.5,meaning,800018,12,4,0
+same topic,0.5,meaning,800019,12,13,6
+same topic,0.5,meaning,800020,16,5,2
+same topic,0.5,meaning,800021,10,9,0
+same topic,0.5,meaning,800022,19,15,3
+same topic,0.5,meaning,800023,11,5,1
+same topic,0.5,meaning,800024,11,4,2
+same topic,0.5,meaning,800025,12,13,1
+same topic,0.5,meaning,800026,14,12,0
+same topic,0.5,meaning,800027,11,9,2
+same topic,0.5,meaning,800028,13,11,1
+same topic,0.5,meaning,800029,12,10,2
+same topic,0.5,meaning,800030,13,5,3
+same topic,0.5,meaning,800031,10,4,0
+same topic,0.5,meaning,800032,12,10,2
+same topic,0.5,meaning,800033,12,6,2
+same topic,0.5,meaning,800034,17,13,4
+same topic,0.5,meaning,800035,14,10,2
+same topic,0.5,meaning,800036,17,9,4
+same topic,0.5,meaning,800037,11,11,0
+same topic,0.5,meaning,800038,11,9,0
+same topic,0.5,meaning,800039,20,11,3
+same topic,0.5,meaning,800040,15,4,3
+same topic,0.5,meaning,800041,14,14,2
+same topic,0.5,meaning,800042,13,4,1
+same topic,0.5,meaning,800043,11,9,0
+same topic,0.5,meaning,800044,15,14,2
+same topic,0.5,meaning,800045,11,10,0
+same topic,0.5,meaning,800046,19,10,1
+same topic,0.5,meaning,800047,10,8,2
+same topic,0.5,meaning,800048,10,10,0
+same topic,0.5,meaning,800049,13,7,2
+same topic,0.5,meaning,800050,19,14,0
+same topic,0.5,meaning,800051,10,5,0
+same topic,0.5,meaning,800052,16,6,1
+same topic,0.5,meaning,800053,11,6,2
+same topic,0.5,meaning,800054,14,10,1
+same topic,0.5,meaning,800055,12,11,3
+same topic,0.5,meaning,800056,12,10,5
+same topic,0.5,meaning,800057,12,8,1
+same topic,0.5,meaning,800058,15,4,2
+same topic,0.5,meaning,800059,11,6,0
+same topic,0.5,meaning,800060,15,18,1
+same topic,0.5,meaning,800061,11,10,0
+same topic,0.5,meaning,800062,13,2,0
+same topic,0.5,meaning,800063,15,6,2
+same topic,0.5,meaning,800064,12,19,9
+same topic,0.5,meaning,800065,10,7,2
+same topic,0.5,meaning,800066,10,11,2
+same topic,0.5,meaning,800067,12,11,1
+same topic,0.5,meaning,800068,21,7,1
+same topic,0.5,meaning,800069,10,5,3
+same topic,0.5,meaning,800070,11,15,3
+same topic,0.5,meaning,800071,14,9,1
+same topic,0.5,meaning,800072,10,5,0
+same topic,0.5,meaning,800073,11,5,0
+same topic,0.5,meaning,800074,14,12,2
+same topic,0.5,meaning,800075,13,14,2
+same topic,0.5,meaning,800076,12,12,0
+same topic,0.5,meaning,800077,15,4,3
+same topic,0.5,meaning,800078,14,12,3
+same topic,0.5,meaning,800079,12,9,0
+same topic,0.5,meaning,800080,14,13,4
+same topic,0.5,meaning,800081,13,4,1
+same topic,0.5,meaning,800082,12,10,1
+same topic,0.5,meaning,800083,11,9,0
+same topic,0.5,meaning,800084,17,13,2
+same topic,0.5,meaning,800085,20,19,3
+same topic,0.5,meaning,800086,13,21,0
+same topic,0.5,meaning,800087,14,6,1
+same topic,0.5,meaning,800088,14,1,0
+same topic,0.5,meaning,800089,10,4,0
+same topic,0.5,meaning,800090,13,5,0
+same topic,0.5,meaning,800091,15,8,0
+same topic,0.5,meaning,800092,13,8,1
+same topic,0.5,meaning,800093,10,10,2
+same topic,0.5,meaning,800094,21,15,1
+same topic,0.5,meaning,800095,16,9,1
+same topic,0.5,meaning,800096,17,13,2
+same topic,0.5,meaning,800097,15,5,0
+same topic,0.5,meaning,800098,14,10,4
+same topic,0.5,meaning,800099,12,5,4
+same topic,0.5,meaning,800100,10,7,4
+same topic,0.5,meaning,800101,10,5,1
+same topic,0.5,meaning,800102,11,7,2
+same topic,0.5,meaning,800103,11,7,0
+same topic,0.5,meaning,800104,14,12,3
+same topic,0.5,meaning,800105,17,5,1
+same topic,0.5,meaning,800106,13,6,3
+same topic,0.5,meaning,800107,12,19,6
+same topic,0.5,meaning,800108,11,16,3
+same topic,0.5,meaning,800109,14,6,1
+same topic,0.5,meaning,800110,15,8,0
+same topic,0.5,meaning,800111,15,13,0
+same topic,0.5,meaning,800112,16,18,1
+same topic,0.5,meaning,800113,12,5,0
+same topic,0.5,meaning,800114,12,30,2
+same topic,0.5,meaning,800115,9,6,1
+same topic,0.5,meaning,800116,19,19,1
+same topic,0.5,meaning,800117,9,8,2
+same topic,0.5,meaning,800118,13,7,3
+same topic,0.5,meaning,800119,19,2,1
+same topic,0.5,meaning,800120,12,19,2
+same topic,0.5,meaning,800121,11,4,1
+same topic,0.5,meaning,800122,18,12,3
+same topic,0.5,meaning,800123,12,7,2
+same topic,0.5,meaning,800124,10,15,2
+same topic,0.5,meaning,800125,14,6,1
+same topic,0.5,meaning,800126,15,9,1
+same topic,0.5,meaning,800127,15,15,9
+same topic,0.5,meaning,800128,9,9,2
+same topic,0.5,meaning,800129,14,18,3
+same topic,0.5,meaning,800130,14,15,1
+same topic,0.5,meaning,800131,11,6,0
+same topic,0.5,meaning,800132,15,8,1
+same topic,0.5,meaning,800133,11,6,1
+same topic,0.5,meaning,800134,9,8,2
+same topic,0.5,meaning,800135,13,8,2
+same topic,0.5,meaning,800136,11,4,0
+same topic,0.5,meaning,800137,18,3,0
+same topic,0.5,meaning,800138,14,9,2
+same topic,0.5,meaning,800139,12,5,0
+same topic,0.5,meaning,800140,11,2,1
+same topic,0.5,meaning,800141,12,0,0
+same topic,0.5,meaning,800142,9,9,2
+same topic,0.5,meaning,800143,13,7,1
+same topic,0.5,meaning,800144,20,5,0
+same topic,0.5,meaning,800145,13,14,0
+same topic,0.5,meaning,800146,10,4,0
+same topic,0.5,meaning,800147,11,13,4
+same topic,0.5,meaning,800148,18,12,4
+same topic,0.5,meaning,800149,10,8,0
+same topic,0.5,meaning,800150,15,6,1
+same topic,0.5,meaning,800151,16,9,1
+same topic,0.5,meaning,800152,15,8,1
+same topic,0.5,meaning,800153,12,13,1
+same topic,0.5,meaning,800154,14,5,0
+same topic,0.5,meaning,800155,16,6,0
+same topic,0.5,meaning,800156,11,7,0
+same topic,0.5,meaning,800157,10,3,2
+same topic,0.5,meaning,800158,14,13,3
+same topic,0.5,meaning,800159,10,6,0
+same topic,0.5,meaning,800160,14,13,1
+same topic,0.5,meaning,800161,11,5,1
+same topic,0.5,meaning,800162,10,1,1
+same topic,0.5,meaning,800163,11,8,1
+same topic,0.5,meaning,800164,12,7,2
+same topic,0.5,meaning,800165,18,6,1
+same topic,0.5,meaning,800166,15,9,1
+same topic,0.5,meaning,800167,10,10,1
+same topic,0.5,meaning,800168,10,5,0
+same topic,0.5,meaning,800169,14,13,2
+same topic,0.5,meaning,800170,19,12,4
+same topic,0.5,meaning,800171,12,13,2
+same topic,0.5,meaning,800172,16,12,1
+same topic,0.5,meaning,800173,15,9,3
+same topic,0.5,meaning,800174,13,8,3
+same topic,0.5,meaning,800175,10,5,3
+same topic,0.5,meaning,800176,11,8,2
+same topic,0.5,meaning,800177,14,7,2
+same topic,0.5,meaning,800178,11,13,0
+same topic,0.5,meaning,800179,11,8,1
+same topic,0.5,meaning,800180,11,5,3
+same topic,0.5,meaning,800181,11,10,3
+same topic,0.5,meaning,800182,13,14,2
+same topic,0.5,meaning,800183,14,6,1
+same topic,0.5,meaning,800184,14,17,3
+same topic,0.5,meaning,800185,11,4,2
+same topic,0.5,meaning,800186,11,1,0
+same topic,0.5,meaning,800187,17,12,2
+same topic,0.5,meaning,800188,15,6,0
+same topic,0.5,meaning,800189,13,8,5
+same topic,0.5,meaning,800190,11,4,1
+same topic,0.5,meaning,800191,15,7,2
+same topic,0.5,meaning,800192,16,5,2
+same topic,0.5,meaning,800193,11,9,1
+same topic,0.5,meaning,800194,13,11,0
+same topic,0.5,meaning,800195,11,4,0
+same topic,0.5,meaning,800196,19,8,2
+same topic,0.5,meaning,800197,14,8,5
+same topic,0.5,meaning,800198,11,6,1
+same topic,0.5,meaning,800199,14,10,4
+same topic,0.5,"meaning, spaced",800000,11,1,0
+same topic,0.5,"meaning, spaced",800001,15,1,0
+same topic,0.5,"meaning, spaced",800002,13,0,0
+same topic,0.5,"meaning, spaced",800003,14,1,0
+same topic,0.5,"meaning, spaced",800004,15,0,0
+same topic,0.5,"meaning, spaced",800005,15,0,0
+same topic,0.5,"meaning, spaced",800006,15,2,0
+same topic,0.5,"meaning, spaced",800007,10,0,0
+same topic,0.5,"meaning, spaced",800008,12,0,0
+same topic,0.5,"meaning, spaced",800009,16,1,0
+same topic,0.5,"meaning, spaced",800010,14,1,1
+same topic,0.5,"meaning, spaced",800011,11,1,0
+same topic,0.5,"meaning, spaced",800012,12,0,0
+same topic,0.5,"meaning, spaced",800013,27,1,0
+same topic,0.5,"meaning, spaced",800014,12,1,0
+same topic,0.5,"meaning, spaced",800015,19,2,1
+same topic,0.5,"meaning, spaced",800016,16,0,0
+same topic,0.5,"meaning, spaced",800017,18,1,0
+same topic,0.5,"meaning, spaced",800018,12,1,0
+same topic,0.5,"meaning, spaced",800019,14,1,0
+same topic,0.5,"meaning, spaced",800020,17,0,0
+same topic,0.5,"meaning, spaced",800021,10,0,0
+same topic,0.5,"meaning, spaced",800022,18,0,0
+same topic,0.5,"meaning, spaced",800023,12,0,0
+same topic,0.5,"meaning, spaced",800024,13,1,0
+same topic,0.5,"meaning, spaced",800025,12,0,0
+same topic,0.5,"meaning, spaced",800026,13,0,0
+same topic,0.5,"meaning, spaced",800027,11,1,1
+same topic,0.5,"meaning, spaced",800028,13,0,0
+same topic,0.5,"meaning, spaced",800029,11,1,0
+same topic,0.5,"meaning, spaced",800030,15,1,0
+same topic,0.5,"meaning, spaced",800031,9,2,2
+same topic,0.5,"meaning, spaced",800032,13,1,0
+same topic,0.5,"meaning, spaced",800033,14,2,0
+same topic,0.5,"meaning, spaced",800034,17,1,0
+same topic,0.5,"meaning, spaced",800035,13,2,0
+same topic,0.5,"meaning, spaced",800036,17,0,0
+same topic,0.5,"meaning, spaced",800037,11,0,0
+same topic,0.5,"meaning, spaced",800038,10,1,0
+same topic,0.5,"meaning, spaced",800039,19,1,1
+same topic,0.5,"meaning, spaced",800040,16,0,0
+same topic,0.5,"meaning, spaced",800041,12,0,0
+same topic,0.5,"meaning, spaced",800042,14,1,0
+same topic,0.5,"meaning, spaced",800043,11,2,0
+same topic,0.5,"meaning, spaced",800044,16,0,0
+same topic,0.5,"meaning, spaced",800045,11,1,0
+same topic,0.5,"meaning, spaced",800046,17,0,0
+same topic,0.5,"meaning, spaced",800047,10,0,0
+same topic,0.5,"meaning, spaced",800048,10,1,0
+same topic,0.5,"meaning, spaced",800049,15,0,0
+same topic,0.5,"meaning, spaced",800050,19,1,0
+same topic,0.5,"meaning, spaced",800051,10,0,0
+same topic,0.5,"meaning, spaced",800052,15,0,0
+same topic,0.5,"meaning, spaced",800053,10,1,1
+same topic,0.5,"meaning, spaced",800054,17,3,0
+same topic,0.5,"meaning, spaced",800055,12,1,1
+same topic,0.5,"meaning, spaced",800056,11,0,0
+same topic,0.5,"meaning, spaced",800057,13,1,0
+same topic,0.5,"meaning, spaced",800058,15,1,1
+same topic,0.5,"meaning, spaced",800059,10,1,0
+same topic,0.5,"meaning, spaced",800060,16,0,0
+same topic,0.5,"meaning, spaced",800061,12,0,0
+same topic,0.5,"meaning, spaced",800062,12,1,0
+same topic,0.5,"meaning, spaced",800063,15,0,0
+same topic,0.5,"meaning, spaced",800064,13,2,2
+same topic,0.5,"meaning, spaced",800065,10,1,0
+same topic,0.5,"meaning, spaced",800066,12,0,0
+same topic,0.5,"meaning, spaced",800067,12,0,0
+same topic,0.5,"meaning, spaced",800068,22,1,0
+same topic,0.5,"meaning, spaced",800069,11,1,0
+same topic,0.5,"meaning, spaced",800070,11,0,0
+same topic,0.5,"meaning, spaced",800071,12,0,0
+same topic,0.5,"meaning, spaced",800072,9,1,1
+same topic,0.5,"meaning, spaced",800073,10,0,0
+same topic,0.5,"meaning, spaced",800074,13,1,0
+same topic,0.5,"meaning, spaced",800075,11,2,0
+same topic,0.5,"meaning, spaced",800076,12,0,0
+same topic,0.5,"meaning, spaced",800077,13,1,1
+same topic,0.5,"meaning, spaced",800078,13,1,0
+same topic,0.5,"meaning, spaced",800079,11,1,0
+same topic,0.5,"meaning, spaced",800080,15,1,1
+same topic,0.5,"meaning, spaced",800081,14,1,0
+same topic,0.5,"meaning, spaced",800082,10,0,0
+same topic,0.5,"meaning, spaced",800083,12,3,0
+same topic,0.5,"meaning, spaced",800084,16,1,0
+same topic,0.5,"meaning, spaced",800085,18,0,0
+same topic,0.5,"meaning, spaced",800086,13,2,0
+same topic,0.5,"meaning, spaced",800087,15,0,0
+same topic,0.5,"meaning, spaced",800088,14,0,0
+same topic,0.5,"meaning, spaced",800089,10,1,0
+same topic,0.5,"meaning, spaced",800090,12,0,0
+same topic,0.5,"meaning, spaced",800091,12,1,1
+same topic,0.5,"meaning, spaced",800092,14,2,0
+same topic,0.5,"meaning, spaced",800093,11,2,0
+same topic,0.5,"meaning, spaced",800094,21,0,0
+same topic,0.5,"meaning, spaced",800095,22,0,0
+same topic,0.5,"meaning, spaced",800096,16,0,0
+same topic,0.5,"meaning, spaced",800097,16,0,0
+same topic,0.5,"meaning, spaced",800098,13,1,0
+same topic,0.5,"meaning, spaced",800099,15,0,0
+same topic,0.5,"meaning, spaced",800100,10,0,0
+same topic,0.5,"meaning, spaced",800101,9,0,0
+same topic,0.5,"meaning, spaced",800102,11,1,0
+same topic,0.5,"meaning, spaced",800103,11,0,0
+same topic,0.5,"meaning, spaced",800104,14,0,0
+same topic,0.5,"meaning, spaced",800105,16,1,0
+same topic,0.5,"meaning, spaced",800106,12,1,0
+same topic,0.5,"meaning, spaced",800107,12,1,0
+same topic,0.5,"meaning, spaced",800108,11,1,0
+same topic,0.5,"meaning, spaced",800109,15,1,0
+same topic,0.5,"meaning, spaced",800110,16,1,0
+same topic,0.5,"meaning, spaced",800111,14,0,0
+same topic,0.5,"meaning, spaced",800112,14,0,0
+same topic,0.5,"meaning, spaced",800113,11,0,0
+same topic,0.5,"meaning, spaced",800114,11,0,0
+same topic,0.5,"meaning, spaced",800115,10,0,0
+same topic,0.5,"meaning, spaced",800116,17,0,0
+same topic,0.5,"meaning, spaced",800117,10,1,0
+same topic,0.5,"meaning, spaced",800118,12,1,0
+same topic,0.5,"meaning, spaced",800119,18,0,0
+same topic,0.5,"meaning, spaced",800120,12,0,0
+same topic,0.5,"meaning, spaced",800121,10,2,1
+same topic,0.5,"meaning, spaced",800122,15,0,0
+same topic,0.5,"meaning, spaced",800123,11,0,0
+same topic,0.5,"meaning, spaced",800124,10,0,0
+same topic,0.5,"meaning, spaced",800125,16,1,0
+same topic,0.5,"meaning, spaced",800126,16,1,0
+same topic,0.5,"meaning, spaced",800127,12,0,0
+same topic,0.5,"meaning, spaced",800128,13,1,0
+same topic,0.5,"meaning, spaced",800129,13,0,0
+same topic,0.5,"meaning, spaced",800130,13,0,0
+same topic,0.5,"meaning, spaced",800131,11,3,0
+same topic,0.5,"meaning, spaced",800132,14,1,0
+same topic,0.5,"meaning, spaced",800133,14,1,1
+same topic,0.5,"meaning, spaced",800134,9,0,0
+same topic,0.5,"meaning, spaced",800135,20,3,1
+same topic,0.5,"meaning, spaced",800136,11,0,0
+same topic,0.5,"meaning, spaced",800137,18,3,0
+same topic,0.5,"meaning, spaced",800138,14,0,0
+same topic,0.5,"meaning, spaced",800139,12,0,0
+same topic,0.5,"meaning, spaced",800140,13,0,0
+same topic,0.5,"meaning, spaced",800141,12,0,0
+same topic,0.5,"meaning, spaced",800142,9,1,1
+same topic,0.5,"meaning, spaced",800143,11,0,0
+same topic,0.5,"meaning, spaced",800144,22,0,0
+same topic,0.5,"meaning, spaced",800145,14,0,0
+same topic,0.5,"meaning, spaced",800146,12,0,0
+same topic,0.5,"meaning, spaced",800147,12,0,0
+same topic,0.5,"meaning, spaced",800148,20,2,0
+same topic,0.5,"meaning, spaced",800149,10,1,0
+same topic,0.5,"meaning, spaced",800150,13,0,0
+same topic,0.5,"meaning, spaced",800151,16,0,0
+same topic,0.5,"meaning, spaced",800152,14,0,0
+same topic,0.5,"meaning, spaced",800153,13,0,0
+same topic,0.5,"meaning, spaced",800154,15,2,1
+same topic,0.5,"meaning, spaced",800155,15,0,0
+same topic,0.5,"meaning, spaced",800156,11,1,0
+same topic,0.5,"meaning, spaced",800157,10,0,0
+same topic,0.5,"meaning, spaced",800158,13,1,0
+same topic,0.5,"meaning, spaced",800159,10,0,0
+same topic,0.5,"meaning, spaced",800160,16,3,1
+same topic,0.5,"meaning, spaced",800161,12,0,0
+same topic,0.5,"meaning, spaced",800162,11,0,0
+same topic,0.5,"meaning, spaced",800163,10,1,1
+same topic,0.5,"meaning, spaced",800164,14,1,0
+same topic,0.5,"meaning, spaced",800165,18,0,0
+same topic,0.5,"meaning, spaced",800166,16,2,1
+same topic,0.5,"meaning, spaced",800167,10,0,0
+same topic,0.5,"meaning, spaced",800168,9,1,0
+same topic,0.5,"meaning, spaced",800169,14,1,0
+same topic,0.5,"meaning, spaced",800170,22,1,0
+same topic,0.5,"meaning, spaced",800171,13,0,0
+same topic,0.5,"meaning, spaced",800172,17,0,0
+same topic,0.5,"meaning, spaced",800173,13,1,0
+same topic,0.5,"meaning, spaced",800174,15,0,0
+same topic,0.5,"meaning, spaced",800175,11,0,0
+same topic,0.5,"meaning, spaced",800176,11,1,0
+same topic,0.5,"meaning, spaced",800177,12,1,0
+same topic,0.5,"meaning, spaced",800178,11,0,0
+same topic,0.5,"meaning, spaced",800179,14,0,0
+same topic,0.5,"meaning, spaced",800180,13,1,0
+same topic,0.5,"meaning, spaced",800181,12,2,0
+same topic,0.5,"meaning, spaced",800182,12,1,1
+same topic,0.5,"meaning, spaced",800183,15,1,1
+same topic,0.5,"meaning, spaced",800184,12,3,0
+same topic,0.5,"meaning, spaced",800185,11,2,1
+same topic,0.5,"meaning, spaced",800186,12,0,0
+same topic,0.5,"meaning, spaced",800187,17,1,0
+same topic,0.5,"meaning, spaced",800188,14,1,0
+same topic,0.5,"meaning, spaced",800189,11,1,0
+same topic,0.5,"meaning, spaced",800190,11,0,0
+same topic,0.5,"meaning, spaced",800191,14,0,0
+same topic,0.5,"meaning, spaced",800192,17,1,0
+same topic,0.5,"meaning, spaced",800193,10,1,0
+same topic,0.5,"meaning, spaced",800194,13,0,0
+same topic,0.5,"meaning, spaced",800195,11,1,0
+same topic,0.5,"meaning, spaced",800196,19,1,0
+same topic,0.5,"meaning, spaced",800197,12,1,1
+same topic,0.5,"meaning, spaced",800198,11,0,0
+same topic,0.5,"meaning, spaced",800199,15,1,0
+same topic,0.5,reads everything,800000,12,51,6
+same topic,0.5,reads everything,800001,15,47,5
+same topic,0.5,reads everything,800002,9,36,4
+same topic,0.5,reads everything,800003,14,61,6
+same topic,0.5,reads everything,800004,15,53,7
+same topic,0.5,reads everything,800005,16,80,31
+same topic,0.5,reads everything,800006,11,44,10
+same topic,0.5,reads everything,800007,11,46,6
+same topic,0.5,reads everything,800008,12,47,10
+same topic,0.5,reads everything,800009,16,50,7
+same topic,0.5,reads everything,800010,12,57,7
+same topic,0.5,reads everything,800011,10,42,5
+same topic,0.5,reads everything,800012,10,37,8
+same topic,0.5,reads everything,800013,19,82,5
+same topic,0.5,reads everything,800014,11,46,6
+same topic,0.5,reads everything,800015,13,55,6
+same topic,0.5,reads everything,800016,16,59,5
+same topic,0.5,reads everything,800017,13,44,7
+same topic,0.5,reads everything,800018,11,47,7
+same topic,0.5,reads everything,800019,12,49,13
+same topic,0.5,reads everything,800020,15,63,11
+same topic,0.5,reads everything,800021,11,49,9
+same topic,0.5,reads everything,800022,12,50,13
+same topic,0.5,reads everything,800023,12,43,9
+same topic,0.5,reads everything,800024,9,36,5
+same topic,0.5,reads everything,800025,10,39,5
+same topic,0.5,reads everything,800026,12,44,5
+same topic,0.5,reads everything,800027,14,65,11
+same topic,0.5,reads everything,800028,12,48,10
+same topic,0.5,reads everything,800029,10,37,3
+same topic,0.5,reads everything,800030,13,43,7
+same topic,0.5,reads everything,800031,9,36,6
+same topic,0.5,reads everything,800032,13,62,4
+same topic,0.5,reads everything,800033,10,42,10
+same topic,0.5,reads everything,800034,17,77,17
+same topic,0.5,reads everything,800035,14,54,6
+same topic,0.5,reads everything,800036,11,43,10
+same topic,0.5,reads everything,800037,13,60,5
+same topic,0.5,reads everything,800038,11,47,7
+same topic,0.5,reads everything,800039,20,84,10
+same topic,0.5,reads everything,800040,14,47,8
+same topic,0.5,reads everything,800041,10,41,4
+same topic,0.5,reads everything,800042,11,40,5
+same topic,0.5,reads everything,800043,12,56,7
+same topic,0.5,reads everything,800044,15,64,8
+same topic,0.5,reads everything,800045,11,44,5
+same topic,0.5,reads everything,800046,17,57,11
+same topic,0.5,reads everything,800047,9,36,5
+same topic,0.5,reads everything,800048,11,46,7
+same topic,0.5,reads everything,800049,14,43,4
+same topic,0.5,reads everything,800050,19,91,11
+same topic,0.5,reads everything,800051,11,48,4
+same topic,0.5,reads everything,800052,10,39,4
+same topic,0.5,reads everything,800053,10,44,11
+same topic,0.5,reads everything,800054,13,56,7
+same topic,0.5,reads everything,800055,11,41,8
+same topic,0.5,reads everything,800056,11,43,7
+same topic,0.5,reads everything,800057,13,42,4
+same topic,0.5,reads everything,800058,15,45,6
+same topic,0.5,reads everything,800059,10,39,5
+same topic,0.5,reads everything,800060,11,45,8
+same topic,0.5,reads everything,800061,11,43,5
+same topic,0.5,reads everything,800062,13,46,4
+same topic,0.5,reads everything,800063,15,65,7
+same topic,0.5,reads everything,800064,14,68,30
+same topic,0.5,reads everything,800065,11,48,4
+same topic,0.5,reads everything,800066,11,44,6
+same topic,0.5,reads everything,800067,10,37,5
+same topic,0.5,reads everything,800068,21,78,13
+same topic,0.5,reads everything,800069,11,48,14
+same topic,0.5,reads everything,800070,10,42,9
+same topic,0.5,reads everything,800071,9,36,4
+same topic,0.5,reads everything,800072,10,42,5
+same topic,0.5,reads everything,800073,10,37,3
+same topic,0.5,reads everything,800074,11,46,8
+same topic,0.5,reads everything,800075,11,46,5
+same topic,0.5,reads everything,800076,11,43,5
+same topic,0.5,reads everything,800077,15,51,7
+same topic,0.5,reads everything,800078,11,49,9
+same topic,0.5,reads everything,800079,13,41,3
+same topic,0.5,reads everything,800080,10,39,12
+same topic,0.5,reads everything,800081,11,38,12
+same topic,0.5,reads everything,800082,10,44,5
+same topic,0.5,reads everything,800083,11,47,4
+same topic,0.5,reads everything,800084,16,48,5
+same topic,0.5,reads everything,800085,17,85,17
+same topic,0.5,reads everything,800086,11,41,4
+same topic,0.5,reads everything,800087,14,45,9
+same topic,0.5,reads everything,800088,13,47,9
+same topic,0.5,reads everything,800089,9,36,4
+same topic,0.5,reads everything,800090,12,53,9
+same topic,0.5,reads everything,800091,11,38,6
+same topic,0.5,reads everything,800092,12,50,5
+same topic,0.5,reads everything,800093,9,36,5
+same topic,0.5,reads everything,800094,20,96,9
+same topic,0.5,reads everything,800095,15,67,6
+same topic,0.5,reads everything,800096,16,60,12
+same topic,0.5,reads everything,800097,15,56,12
+same topic,0.5,reads everything,800098,11,46,12
+same topic,0.5,reads everything,800099,12,48,7
+same topic,0.5,reads everything,800100,11,47,16
+same topic,0.5,reads everything,800101,9,36,4
+same topic,0.5,reads everything,800102,11,42,6
+same topic,0.5,reads everything,800103,11,47,9
+same topic,0.5,reads everything,800104,13,49,6
+same topic,0.5,reads everything,800105,19,82,27
+same topic,0.5,reads everything,800106,14,57,9
+same topic,0.5,reads everything,800107,12,51,11
+same topic,0.5,reads everything,800108,12,53,5
+same topic,0.5,reads everything,800109,12,39,5
+same topic,0.5,reads everything,800110,13,55,10
+same topic,0.5,reads everything,800111,12,52,6
+same topic,0.5,reads everything,800112,13,56,7
+same topic,0.5,reads everything,800113,9,36,3
+same topic,0.5,reads everything,800114,11,52,5
+same topic,0.5,reads everything,800115,9,36,7
+same topic,0.5,reads everything,800116,15,55,3
+same topic,0.5,reads everything,800117,10,41,6
+same topic,0.5,reads everything,800118,12,43,5
+same topic,0.5,reads everything,800119,17,48,9
+same topic,0.5,reads everything,800120,15,55,10
+same topic,0.5,reads everything,800121,11,44,5
+same topic,0.5,reads everything,800122,14,60,9
+same topic,0.5,reads everything,800123,11,36,4
+same topic,0.5,reads everything,800124,11,48,8
+same topic,0.5,reads everything,800125,15,42,3
+same topic,0.5,reads everything,800126,15,69,9
+same topic,0.5,reads everything,800127,11,46,9
+same topic,0.5,reads everything,800128,9,36,5
+same topic,0.5,reads everything,800129,12,48,12
+same topic,0.5,reads everything,800130,12,52,6
+same topic,0.5,reads everything,800131,11,43,7
+same topic,0.5,reads everything,800132,12,55,9
+same topic,0.5,reads everything,800133,13,47,4
+same topic,0.5,reads everything,800134,10,43,5
+same topic,0.5,reads everything,800135,13,60,6
+same topic,0.5,reads everything,800136,14,56,6
+same topic,0.5,reads everything,800137,12,52,7
+same topic,0.5,reads everything,800138,14,54,9
+same topic,0.5,reads everything,800139,10,38,3
+same topic,0.5,reads everything,800140,12,42,5
+same topic,0.5,reads everything,800141,11,40,11
+same topic,0.5,reads everything,800142,10,43,5
+same topic,0.5,reads everything,800143,11,44,5
+same topic,0.5,reads everything,800144,22,65,7
+same topic,0.5,reads everything,800145,15,65,11
+same topic,0.5,reads everything,800146,10,37,4
+same topic,0.5,reads everything,800147,10,40,6
+same topic,0.5,reads everything,800148,16,61,10
+same topic,0.5,reads everything,800149,10,41,5
+same topic,0.5,reads everything,800150,15,56,6
+same topic,0.5,reads everything,800151,12,41,5
+same topic,0.5,reads everything,800152,13,60,4
+same topic,0.5,reads everything,800153,12,42,3
+same topic,0.5,reads everything,800154,11,43,9
+same topic,0.5,reads everything,800155,15,47,3
+same topic,0.5,reads everything,800156,12,45,5
+same topic,0.5,reads everything,800157,10,42,8
+same topic,0.5,reads everything,800158,12,45,7
+same topic,0.5,reads everything,800159,11,43,4
+same topic,0.5,reads everything,800160,12,47,4
+same topic,0.5,reads everything,800161,10,38,7
+same topic,0.5,reads everything,800162,10,41,7
+same topic,0.5,reads everything,800163,9,36,5
+same topic,0.5,reads everything,800164,12,41,8
+same topic,0.5,reads everything,800165,13,44,7
+same topic,0.5,reads everything,800166,14,57,8
+same topic,0.5,reads everything,800167,12,47,5
+same topic,0.5,reads everything,800168,9,36,4
+same topic,0.5,reads everything,800169,13,55,5
+same topic,0.5,reads everything,800170,12,50,9
+same topic,0.5,reads everything,800171,12,48,8
+same topic,0.5,reads everything,800172,16,43,9
+same topic,0.5,reads everything,800173,14,53,11
+same topic,0.5,reads everything,800174,13,47,8
+same topic,0.5,reads everything,800175,11,47,7
+same topic,0.5,reads everything,800176,10,40,5
+same topic,0.5,reads everything,800177,12,52,8
+same topic,0.5,reads everything,800178,9,36,4
+same topic,0.5,reads everything,800179,12,40,8
+same topic,0.5,reads everything,800180,11,47,6
+same topic,0.5,reads everything,800181,11,36,8
+same topic,0.5,reads everything,800182,12,51,6
+same topic,0.5,reads everything,800183,15,46,5
+same topic,0.5,reads everything,800184,14,58,10
+same topic,0.5,reads everything,800185,12,53,14
+same topic,0.5,reads everything,800186,11,49,13
+same topic,0.5,reads everything,800187,14,48,5
+same topic,0.5,reads everything,800188,12,45,9
+same topic,0.5,reads everything,800189,10,42,5
+same topic,0.5,reads everything,800190,10,37,8
+same topic,0.5,reads everything,800191,14,42,5
+same topic,0.5,reads everything,800192,12,45,11
+same topic,0.5,reads everything,800193,10,44,12
+same topic,0.5,reads everything,800194,12,57,12
+same topic,0.5,reads everything,800195,11,43,6
+same topic,0.5,reads everything,800196,18,54,4
+same topic,0.5,reads everything,800197,12,52,10
+same topic,0.5,reads everything,800198,12,50,8
+same topic,0.5,reads everything,800199,10,44,8
+same topic,1.0,random,800000,13,8,0
+same topic,1.0,random,800001,15,5,1
+same topic,1.0,random,800002,14,2,1
+same topic,1.0,random,800003,15,7,0
+same topic,1.0,random,800004,15,15,1
+same topic,1.0,random,800005,14,4,3
+same topic,1.0,random,800006,12,2,1
+same topic,1.0,random,800007,11,5,0
+same topic,1.0,random,800008,13,6,1
+same topic,1.0,random,800009,16,4,0
+same topic,1.0,random,800010,13,3,1
+same topic,1.0,random,800011,10,2,1
+same topic,1.0,random,800012,13,2,0
+same topic,1.0,random,800013,27,24,0
+same topic,1.0,random,800014,11,3,0
+same topic,1.0,random,800015,20,13,1
+same topic,1.0,random,800016,16,3,0
+same topic,1.0,random,800017,17,5,0
+same topic,1.0,random,800018,11,3,1
+same topic,1.0,random,800019,10,3,1
+same topic,1.0,random,800020,14,10,1
+same topic,1.0,random,800021,11,6,1
+same topic,1.0,random,800022,12,7,1
+same topic,1.0,random,800023,12,3,1
+same topic,1.0,random,800024,14,8,0
+same topic,1.0,random,800025,12,4,0
+same topic,1.0,random,800026,13,0,0
+same topic,1.0,random,800027,14,2,0
+same topic,1.0,random,800028,9,8,4
+same topic,1.0,random,800029,10,2,2
+same topic,1.0,random,800030,14,1,0
+same topic,1.0,random,800031,9,1,0
+same topic,1.0,random,800032,14,13,0
+same topic,1.0,random,800033,12,3,1
+same topic,1.0,random,800034,17,3,0
+same topic,1.0,random,800035,14,10,0
+same topic,1.0,random,800036,16,5,0
+same topic,1.0,random,800037,13,5,1
+same topic,1.0,random,800038,11,0,0
+same topic,1.0,random,800039,20,2,1
+same topic,1.0,random,800040,16,4,0
+same topic,1.0,random,800041,12,3,0
+same topic,1.0,random,800042,14,3,0
+same topic,1.0,random,800043,12,3,0
+same topic,1.0,random,800044,15,6,1
+same topic,1.0,random,800045,11,3,0
+same topic,1.0,random,800046,19,6,2
+same topic,1.0,random,800047,10,1,0
+same topic,1.0,random,800048,11,4,0
+same topic,1.0,random,800049,15,2,1
+same topic,1.0,random,800050,20,8,1
+same topic,1.0,random,800051,11,7,1
+same topic,1.0,random,800052,14,7,1
+same topic,1.0,random,800053,10,4,0
+same topic,1.0,random,800054,14,5,1
+same topic,1.0,random,800055,11,5,0
+same topic,1.0,random,800056,11,0,0
+same topic,1.0,random,800057,13,5,0
+same topic,1.0,random,800058,15,4,0
+same topic,1.0,random,800059,10,5,1
+same topic,1.0,random,800060,15,6,1
+same topic,1.0,random,800061,11,5,2
+same topic,1.0,random,800062,13,2,0
+same topic,1.0,random,800063,16,7,1
+same topic,1.0,random,800064,14,6,2
+same topic,1.0,random,800065,11,8,1
+same topic,1.0,random,800066,11,5,1
+same topic,1.0,random,800067,11,5,0
+same topic,1.0,random,800068,22,5,1
+same topic,1.0,random,800069,11,5,1
+same topic,1.0,random,800070,11,3,0
+same topic,1.0,random,800071,12,7,0
+same topic,1.0,random,800072,10,6,0
+same topic,1.0,random,800073,10,7,0
+same topic,1.0,random,800074,15,3,0
+same topic,1.0,random,800075,12,3,1
+same topic,1.0,random,800076,11,1,0
+same topic,1.0,random,800077,15,6,0
+same topic,1.0,random,800078,11,3,1
+same topic,1.0,random,800079,13,2,0
+same topic,1.0,random,800080,16,0,0
+same topic,1.0,random,800081,12,3,2
+same topic,1.0,random,800082,10,7,0
+same topic,1.0,random,800083,11,2,0
+same topic,1.0,random,800084,17,3,0
+same topic,1.0,random,800085,18,0,0
+same topic,1.0,random,800086,13,9,1
+same topic,1.0,random,800087,16,3,0
+same topic,1.0,random,800088,14,3,0
+same topic,1.0,random,800089,9,3,0
+same topic,1.0,random,800090,12,4,2
+same topic,1.0,random,800091,15,4,1
+same topic,1.0,random,800092,13,5,2
+same topic,1.0,random,800093,9,4,1
+same topic,1.0,random,800094,21,2,0
+same topic,1.0,random,800095,23,11,1
+same topic,1.0,random,800096,15,5,1
+same topic,1.0,random,800097,16,3,0
+same topic,1.0,random,800098,12,4,1
+same topic,1.0,random,800099,14,3,1
+same topic,1.0,random,800100,11,3,0
+same topic,1.0,random,800101,9,2,1
+same topic,1.0,random,800102,11,6,1
+same topic,1.0,random,800103,11,1,1
+same topic,1.0,random,800104,13,3,0
+same topic,1.0,random,800105,19,8,1
+same topic,1.0,random,800106,14,7,1
+same topic,1.0,random,800107,13,3,0
+same topic,1.0,random,800108,12,8,0
+same topic,1.0,random,800109,14,2,0
+same topic,1.0,random,800110,12,6,1
+same topic,1.0,random,800111,14,15,1
+same topic,1.0,random,800112,13,1,0
+same topic,1.0,random,800113,9,2,0
+same topic,1.0,random,800114,11,4,1
+same topic,1.0,random,800115,9,2,0
+same topic,1.0,random,800116,17,4,0
+same topic,1.0,random,800117,11,2,0
+same topic,1.0,random,800118,12,3,0
+same topic,1.0,random,800119,19,11,2
+same topic,1.0,random,800120,15,4,0
+same topic,1.0,random,800121,11,3,1
+same topic,1.0,random,800122,16,5,1
+same topic,1.0,random,800123,11,3,1
+same topic,1.0,random,800124,11,4,1
+same topic,1.0,random,800125,15,2,0
+same topic,1.0,random,800126,16,5,0
+same topic,1.0,random,800127,12,3,1
+same topic,1.0,random,800128,10,0,0
+same topic,1.0,random,800129,12,7,1
+same topic,1.0,random,800130,13,5,0
+same topic,1.0,random,800131,12,1,0
+same topic,1.0,random,800132,15,12,0
+same topic,1.0,random,800133,14,5,1
+same topic,1.0,random,800134,10,6,1
+same topic,1.0,random,800135,19,4,0
+same topic,1.0,random,800136,14,3,0
+same topic,1.0,random,800137,19,9,0
+same topic,1.0,random,800138,14,4,1
+same topic,1.0,random,800139,12,4,1
+same topic,1.0,random,800140,12,1,0
+same topic,1.0,random,800141,13,4,3
+same topic,1.0,random,800142,10,2,0
+same topic,1.0,random,800143,11,2,0
+same topic,1.0,random,800144,23,2,0
+same topic,1.0,random,800145,15,6,0
+same topic,1.0,random,800146,11,2,1
+same topic,1.0,random,800147,12,5,0
+same topic,1.0,random,800148,21,4,0
+same topic,1.0,random,800149,10,3,1
+same topic,1.0,random,800150,15,4,1
+same topic,1.0,random,800151,16,8,1
+same topic,1.0,random,800152,13,5,0
+same topic,1.0,random,800153,12,8,1
+same topic,1.0,random,800154,15,1,1
+same topic,1.0,random,800155,15,4,1
+same topic,1.0,random,800156,12,4,0
+same topic,1.0,random,800157,10,5,0
+same topic,1.0,random,800158,12,5,1
+same topic,1.0,random,800159,11,6,0
+same topic,1.0,random,800160,15,8,0
+same topic,1.0,random,800161,10,2,0
+same topic,1.0,random,800162,12,5,2
+same topic,1.0,random,800163,11,4,0
+same topic,1.0,random,800164,15,3,0
+same topic,1.0,random,800165,13,3,1
+same topic,1.0,random,800166,15,6,1
+same topic,1.0,random,800167,12,3,0
+same topic,1.0,random,800168,9,3,0
+same topic,1.0,random,800169,13,0,0
+same topic,1.0,random,800170,22,5,1
+same topic,1.0,random,800171,13,2,0
+same topic,1.0,random,800172,16,6,2
+same topic,1.0,random,800173,14,3,1
+same topic,1.0,random,800174,14,9,1
+same topic,1.0,random,800175,10,4,1
+same topic,1.0,random,800176,10,3,0
+same topic,1.0,random,800177,12,6,1
+same topic,1.0,random,800178,11,7,0
+same topic,1.0,random,800179,13,3,2
+same topic,1.0,random,800180,14,12,0
+same topic,1.0,random,800181,11,4,0
+same topic,1.0,random,800182,12,5,0
+same topic,1.0,random,800183,17,3,0
+same topic,1.0,random,800184,13,5,1
+same topic,1.0,random,800185,12,4,1
+same topic,1.0,random,800186,11,3,0
+same topic,1.0,random,800187,15,5,2
+same topic,1.0,random,800188,14,0,0
+same topic,1.0,random,800189,10,5,1
+same topic,1.0,random,800190,11,5,0
+same topic,1.0,random,800191,14,4,0
+same topic,1.0,random,800192,13,7,2
+same topic,1.0,random,800193,10,2,0
+same topic,1.0,random,800194,14,5,2
+same topic,1.0,random,800195,12,4,0
+same topic,1.0,random,800196,19,2,0
+same topic,1.0,random,800197,12,3,1
+same topic,1.0,random,800198,12,4,0
+same topic,1.0,random,800199,13,2,1
+same topic,1.0,meaning,800000,11,5,0
+same topic,1.0,meaning,800001,15,5,0
+same topic,1.0,meaning,800002,15,4,2
+same topic,1.0,meaning,800003,14,7,1
+same topic,1.0,meaning,800004,18,17,2
+same topic,1.0,meaning,800005,15,5,2
+same topic,1.0,meaning,800006,14,13,4
+same topic,1.0,meaning,800007,11,3,1
+same topic,1.0,meaning,800008,13,6,3
+same topic,1.0,meaning,800009,18,7,2
+same topic,1.0,meaning,800010,13,2,1
+same topic,1.0,meaning,800011,11,14,4
+same topic,1.0,meaning,800012,12,3,0
+same topic,1.0,meaning,800013,27,8,0
+same topic,1.0,meaning,800014,16,14,0
+same topic,1.0,meaning,800015,19,11,0
+same topic,1.0,meaning,800016,17,5,0
+same topic,1.0,meaning,800017,19,8,0
+same topic,1.0,meaning,800018,12,4,0
+same topic,1.0,meaning,800019,10,12,5
+same topic,1.0,meaning,800020,16,5,2
+same topic,1.0,meaning,800021,10,9,0
+same topic,1.0,meaning,800022,13,12,2
+same topic,1.0,meaning,800023,11,5,1
+same topic,1.0,meaning,800024,11,4,2
+same topic,1.0,meaning,800025,12,13,1
+same topic,1.0,meaning,800026,14,12,0
+same topic,1.0,meaning,800027,11,9,2
+same topic,1.0,meaning,800028,13,11,1
+same topic,1.0,meaning,800029,12,10,2
+same topic,1.0,meaning,800030,13,5,3
+same topic,1.0,meaning,800031,10,4,0
+same topic,1.0,meaning,800032,12,10,2
+same topic,1.0,meaning,800033,12,6,2
+same topic,1.0,meaning,800034,16,11,2
+same topic,1.0,meaning,800035,13,7,1
+same topic,1.0,meaning,800036,17,9,4
+same topic,1.0,meaning,800037,11,11,0
+same topic,1.0,meaning,800038,11,9,0
+same topic,1.0,meaning,800039,19,9,2
+same topic,1.0,meaning,800040,14,4,3
+same topic,1.0,meaning,800041,14,14,2
+same topic,1.0,meaning,800042,13,4,1
+same topic,1.0,meaning,800043,11,9,0
+same topic,1.0,meaning,800044,15,14,2
+same topic,1.0,meaning,800045,11,10,0
+same topic,1.0,meaning,800046,19,10,1
+same topic,1.0,meaning,800047,10,8,2
+same topic,1.0,meaning,800048,10,10,0
+same topic,1.0,meaning,800049,13,7,2
+same topic,1.0,meaning,800050,19,14,0
+same topic,1.0,meaning,800051,10,5,0
+same topic,1.0,meaning,800052,16,6,1
+same topic,1.0,meaning,800053,10,4,1
+same topic,1.0,meaning,800054,14,10,1
+same topic,1.0,meaning,800055,12,11,3
+same topic,1.0,meaning,800056,12,10,5
+same topic,1.0,meaning,800057,12,8,1
+same topic,1.0,meaning,800058,15,4,2
+same topic,1.0,meaning,800059,11,6,0
+same topic,1.0,meaning,800060,15,18,1
+same topic,1.0,meaning,800061,11,10,0
+same topic,1.0,meaning,800062,13,2,0
+same topic,1.0,meaning,800063,15,6,2
+same topic,1.0,meaning,800064,9,12,5
+same topic,1.0,meaning,800065,10,7,2
+same topic,1.0,meaning,800066,10,11,2
+same topic,1.0,meaning,800067,12,11,1
+same topic,1.0,meaning,800068,21,7,1
+same topic,1.0,meaning,800069,10,5,3
+same topic,1.0,meaning,800070,11,15,3
+same topic,1.0,meaning,800071,14,9,1
+same topic,1.0,meaning,800072,10,5,0
+same topic,1.0,meaning,800073,11,5,0
+same topic,1.0,meaning,800074,13,8,1
+same topic,1.0,meaning,800075,13,14,2
+same topic,1.0,meaning,800076,12,12,0
+same topic,1.0,meaning,800077,14,3,2
+same topic,1.0,meaning,800078,13,11,1
+same topic,1.0,meaning,800079,12,9,0
+same topic,1.0,meaning,800080,14,13,4
+same topic,1.0,meaning,800081,13,4,1
+same topic,1.0,meaning,800082,11,9,1
+same topic,1.0,meaning,800083,11,9,0
+same topic,1.0,meaning,800084,17,13,2
+same topic,1.0,meaning,800085,15,15,1
+same topic,1.0,meaning,800086,13,21,0
+same topic,1.0,meaning,800087,14,6,1
+same topic,1.0,meaning,800088,14,1,0
+same topic,1.0,meaning,800089,10,4,0
+same topic,1.0,meaning,800090,13,5,0
+same topic,1.0,meaning,800091,15,8,0
+same topic,1.0,meaning,800092,13,8,1
+same topic,1.0,meaning,800093,10,10,2
+same topic,1.0,meaning,800094,21,15,1
+same topic,1.0,meaning,800095,16,9,1
+same topic,1.0,meaning,800096,17,13,2
+same topic,1.0,meaning,800097,15,5,0
+same topic,1.0,meaning,800098,13,10,3
+same topic,1.0,meaning,800099,10,3,2
+same topic,1.0,meaning,800100,10,6,3
+same topic,1.0,meaning,800101,10,5,1
+same topic,1.0,meaning,800102,11,7,2
+same topic,1.0,meaning,800103,11,7,0
+same topic,1.0,meaning,800104,13,11,2
+same topic,1.0,meaning,800105,17,5,1
+same topic,1.0,meaning,800106,13,6,3
+same topic,1.0,meaning,800107,11,15,5
+same topic,1.0,meaning,800108,11,16,3
+same topic,1.0,meaning,800109,14,6,1
+same topic,1.0,meaning,800110,15,8,0
+same topic,1.0,meaning,800111,15,13,0
+same topic,1.0,meaning,800112,16,18,1
+same topic,1.0,meaning,800113,12,5,0
+same topic,1.0,meaning,800114,12,30,2
+same topic,1.0,meaning,800115,9,6,1
+same topic,1.0,meaning,800116,19,19,1
+same topic,1.0,meaning,800117,9,8,2
+same topic,1.0,meaning,800118,11,7,1
+same topic,1.0,meaning,800119,19,2,1
+same topic,1.0,meaning,800120,12,19,2
+same topic,1.0,meaning,800121,11,4,1
+same topic,1.0,meaning,800122,18,12,3
+same topic,1.0,meaning,800123,12,7,2
+same topic,1.0,meaning,800124,10,15,2
+same topic,1.0,meaning,800125,14,6,1
+same topic,1.0,meaning,800126,15,9,1
+same topic,1.0,meaning,800127,10,9,7
+same topic,1.0,meaning,800128,9,9,2
+same topic,1.0,meaning,800129,14,18,3
+same topic,1.0,meaning,800130,14,15,1
+same topic,1.0,meaning,800131,11,6,0
+same topic,1.0,meaning,800132,15,8,1
+same topic,1.0,meaning,800133,11,6,1
+same topic,1.0,meaning,800134,9,8,2
+same topic,1.0,meaning,800135,13,8,2
+same topic,1.0,meaning,800136,11,4,0
+same topic,1.0,meaning,800137,18,3,0
+same topic,1.0,meaning,800138,14,9,2
+same topic,1.0,meaning,800139,12,5,0
+same topic,1.0,meaning,800140,11,2,1
+same topic,1.0,meaning,800141,12,0,0
+same topic,1.0,meaning,800142,9,9,2
+same topic,1.0,meaning,800143,13,7,1
+same topic,1.0,meaning,800144,20,5,0
+same topic,1.0,meaning,800145,13,14,0
+same topic,1.0,meaning,800146,10,4,0
+same topic,1.0,meaning,800147,11,13,4
+same topic,1.0,meaning,800148,17,11,3
+same topic,1.0,meaning,800149,10,8,0
+same topic,1.0,meaning,800150,15,6,1
+same topic,1.0,meaning,800151,16,9,1
+same topic,1.0,meaning,800152,15,8,1
+same topic,1.0,meaning,800153,12,13,1
+same topic,1.0,meaning,800154,14,5,0
+same topic,1.0,meaning,800155,16,6,0
+same topic,1.0,meaning,800156,11,7,0
+same topic,1.0,meaning,800157,10,3,2
+same topic,1.0,meaning,800158,14,13,3
+same topic,1.0,meaning,800159,10,6,0
+same topic,1.0,meaning,800160,14,13,1
+same topic,1.0,meaning,800161,11,5,1
+same topic,1.0,meaning,800162,10,1,1
+same topic,1.0,meaning,800163,11,8,1
+same topic,1.0,meaning,800164,11,6,1
+same topic,1.0,meaning,800165,18,6,1
+same topic,1.0,meaning,800166,15,9,1
+same topic,1.0,meaning,800167,10,10,1
+same topic,1.0,meaning,800168,10,5,0
+same topic,1.0,meaning,800169,14,13,2
+same topic,1.0,meaning,800170,19,12,4
+same topic,1.0,meaning,800171,12,13,2
+same topic,1.0,meaning,800172,16,12,1
+same topic,1.0,meaning,800173,14,7,2
+same topic,1.0,meaning,800174,13,8,3
+same topic,1.0,meaning,800175,10,5,3
+same topic,1.0,meaning,800176,10,6,1
+same topic,1.0,meaning,800177,14,7,2
+same topic,1.0,meaning,800178,11,13,0
+same topic,1.0,meaning,800179,11,8,1
+same topic,1.0,meaning,800180,10,6,2
+same topic,1.0,meaning,800181,10,9,2
+same topic,1.0,meaning,800182,13,14,2
+same topic,1.0,meaning,800183,14,6,1
+same topic,1.0,meaning,800184,14,17,3
+same topic,1.0,meaning,800185,11,4,2
+same topic,1.0,meaning,800186,11,1,0
+same topic,1.0,meaning,800187,17,12,2
+same topic,1.0,meaning,800188,15,6,0
+same topic,1.0,meaning,800189,13,8,5
+same topic,1.0,meaning,800190,11,4,1
+same topic,1.0,meaning,800191,15,7,2
+same topic,1.0,meaning,800192,16,5,2
+same topic,1.0,meaning,800193,10,7,1
+same topic,1.0,meaning,800194,13,11,0
+same topic,1.0,meaning,800195,11,4,0
+same topic,1.0,meaning,800196,19,8,2
+same topic,1.0,meaning,800197,11,6,4
+same topic,1.0,meaning,800198,11,6,1
+same topic,1.0,meaning,800199,14,10,4
+same topic,1.0,"meaning, spaced",800000,11,1,0
+same topic,1.0,"meaning, spaced",800001,15,1,0
+same topic,1.0,"meaning, spaced",800002,13,0,0
+same topic,1.0,"meaning, spaced",800003,14,1,0
+same topic,1.0,"meaning, spaced",800004,15,0,0
+same topic,1.0,"meaning, spaced",800005,15,0,0
+same topic,1.0,"meaning, spaced",800006,15,2,0
+same topic,1.0,"meaning, spaced",800007,10,0,0
+same topic,1.0,"meaning, spaced",800008,12,0,0
+same topic,1.0,"meaning, spaced",800009,16,1,0
+same topic,1.0,"meaning, spaced",800010,14,1,1
+same topic,1.0,"meaning, spaced",800011,11,1,0
+same topic,1.0,"meaning, spaced",800012,12,0,0
+same topic,1.0,"meaning, spaced",800013,27,1,0
+same topic,1.0,"meaning, spaced",800014,12,1,0
+same topic,1.0,"meaning, spaced",800015,19,2,1
+same topic,1.0,"meaning, spaced",800016,16,0,0
+same topic,1.0,"meaning, spaced",800017,18,1,0
+same topic,1.0,"meaning, spaced",800018,12,1,0
+same topic,1.0,"meaning, spaced",800019,14,1,0
+same topic,1.0,"meaning, spaced",800020,17,0,0
+same topic,1.0,"meaning, spaced",800021,10,0,0
+same topic,1.0,"meaning, spaced",800022,18,0,0
+same topic,1.0,"meaning, spaced",800023,12,0,0
+same topic,1.0,"meaning, spaced",800024,13,1,0
+same topic,1.0,"meaning, spaced",800025,12,0,0
+same topic,1.0,"meaning, spaced",800026,13,0,0
+same topic,1.0,"meaning, spaced",800027,11,1,1
+same topic,1.0,"meaning, spaced",800028,13,0,0
+same topic,1.0,"meaning, spaced",800029,11,1,0
+same topic,1.0,"meaning, spaced",800030,15,1,0
+same topic,1.0,"meaning, spaced",800031,9,2,2
+same topic,1.0,"meaning, spaced",800032,13,1,0
+same topic,1.0,"meaning, spaced",800033,14,2,0
+same topic,1.0,"meaning, spaced",800034,17,1,0
+same topic,1.0,"meaning, spaced",800035,13,2,0
+same topic,1.0,"meaning, spaced",800036,17,0,0
+same topic,1.0,"meaning, spaced",800037,11,0,0
+same topic,1.0,"meaning, spaced",800038,10,1,0
+same topic,1.0,"meaning, spaced",800039,18,1,1
+same topic,1.0,"meaning, spaced",800040,16,0,0
+same topic,1.0,"meaning, spaced",800041,12,0,0
+same topic,1.0,"meaning, spaced",800042,14,1,0
+same topic,1.0,"meaning, spaced",800043,11,2,0
+same topic,1.0,"meaning, spaced",800044,16,0,0
+same topic,1.0,"meaning, spaced",800045,11,1,0
+same topic,1.0,"meaning, spaced",800046,17,0,0
+same topic,1.0,"meaning, spaced",800047,10,0,0
+same topic,1.0,"meaning, spaced",800048,10,1,0
+same topic,1.0,"meaning, spaced",800049,15,0,0
+same topic,1.0,"meaning, spaced",800050,19,1,0
+same topic,1.0,"meaning, spaced",800051,10,0,0
+same topic,1.0,"meaning, spaced",800052,15,0,0
+same topic,1.0,"meaning, spaced",800053,10,1,1
+same topic,1.0,"meaning, spaced",800054,17,3,0
+same topic,1.0,"meaning, spaced",800055,12,1,1
+same topic,1.0,"meaning, spaced",800056,11,0,0
+same topic,1.0,"meaning, spaced",800057,13,1,0
+same topic,1.0,"meaning, spaced",800058,15,1,1
+same topic,1.0,"meaning, spaced",800059,10,1,0
+same topic,1.0,"meaning, spaced",800060,16,0,0
+same topic,1.0,"meaning, spaced",800061,12,0,0
+same topic,1.0,"meaning, spaced",800062,12,1,0
+same topic,1.0,"meaning, spaced",800063,15,0,0
+same topic,1.0,"meaning, spaced",800064,10,2,2
+same topic,1.0,"meaning, spaced",800065,10,1,0
+same topic,1.0,"meaning, spaced",800066,12,0,0
+same topic,1.0,"meaning, spaced",800067,12,0,0
+same topic,1.0,"meaning, spaced",800068,22,1,0
+same topic,1.0,"meaning, spaced",800069,11,1,0
+same topic,1.0,"meaning, spaced",800070,11,0,0
+same topic,1.0,"meaning, spaced",800071,12,0,0
+same topic,1.0,"meaning, spaced",800072,9,1,1
+same topic,1.0,"meaning, spaced",800073,10,0,0
+same topic,1.0,"meaning, spaced",800074,13,1,0
+same topic,1.0,"meaning, spaced",800075,11,2,0
+same topic,1.0,"meaning, spaced",800076,12,0,0
+same topic,1.0,"meaning, spaced",800077,12,1,1
+same topic,1.0,"meaning, spaced",800078,13,1,0
+same topic,1.0,"meaning, spaced",800079,11,1,0
+same topic,1.0,"meaning, spaced",800080,15,1,1
+same topic,1.0,"meaning, spaced",800081,14,1,0
+same topic,1.0,"meaning, spaced",800082,10,0,0
+same topic,1.0,"meaning, spaced",800083,12,3,0
+same topic,1.0,"meaning, spaced",800084,16,1,0
+same topic,1.0,"meaning, spaced",800085,18,0,0
+same topic,1.0,"meaning, spaced",800086,13,2,0
+same topic,1.0,"meaning, spaced",800087,15,0,0
+same topic,1.0,"meaning, spaced",800088,14,0,0
+same topic,1.0,"meaning, spaced",800089,10,1,0
+same topic,1.0,"meaning, spaced",800090,12,0,0
+same topic,1.0,"meaning, spaced",800091,12,1,1
+same topic,1.0,"meaning, spaced",800092,14,2,0
+same topic,1.0,"meaning, spaced",800093,11,2,0
+same topic,1.0,"meaning, spaced",800094,21,0,0
+same topic,1.0,"meaning, spaced",800095,22,0,0
+same topic,1.0,"meaning, spaced",800096,16,0,0
+same topic,1.0,"meaning, spaced",800097,16,0,0
+same topic,1.0,"meaning, spaced",800098,13,1,0
+same topic,1.0,"meaning, spaced",800099,15,0,0
+same topic,1.0,"meaning, spaced",800100,10,0,0
+same topic,1.0,"meaning, spaced",800101,9,0,0
+same topic,1.0,"meaning, spaced",800102,11,1,0
+same topic,1.0,"meaning, spaced",800103,11,0,0
+same topic,1.0,"meaning, spaced",800104,14,0,0
+same topic,1.0,"meaning, spaced",800105,16,1,0
+same topic,1.0,"meaning, spaced",800106,12,1,0
+same topic,1.0,"meaning, spaced",800107,12,1,0
+same topic,1.0,"meaning, spaced",800108,11,1,0
+same topic,1.0,"meaning, spaced",800109,15,1,0
+same topic,1.0,"meaning, spaced",800110,16,1,0
+same topic,1.0,"meaning, spaced",800111,14,0,0
+same topic,1.0,"meaning, spaced",800112,14,0,0
+same topic,1.0,"meaning, spaced",800113,11,0,0
+same topic,1.0,"meaning, spaced",800114,11,0,0
+same topic,1.0,"meaning, spaced",800115,10,0,0
+same topic,1.0,"meaning, spaced",800116,17,0,0
+same topic,1.0,"meaning, spaced",800117,10,1,0
+same topic,1.0,"meaning, spaced",800118,12,1,0
+same topic,1.0,"meaning, spaced",800119,18,0,0
+same topic,1.0,"meaning, spaced",800120,12,0,0
+same topic,1.0,"meaning, spaced",800121,10,2,1
+same topic,1.0,"meaning, spaced",800122,15,0,0
+same topic,1.0,"meaning, spaced",800123,11,0,0
+same topic,1.0,"meaning, spaced",800124,10,0,0
+same topic,1.0,"meaning, spaced",800125,16,1,0
+same topic,1.0,"meaning, spaced",800126,16,1,0
+same topic,1.0,"meaning, spaced",800127,12,0,0
+same topic,1.0,"meaning, spaced",800128,13,1,0
+same topic,1.0,"meaning, spaced",800129,13,0,0
+same topic,1.0,"meaning, spaced",800130,13,0,0
+same topic,1.0,"meaning, spaced",800131,11,3,0
+same topic,1.0,"meaning, spaced",800132,14,1,0
+same topic,1.0,"meaning, spaced",800133,14,1,1
+same topic,1.0,"meaning, spaced",800134,9,0,0
+same topic,1.0,"meaning, spaced",800135,20,3,1
+same topic,1.0,"meaning, spaced",800136,11,0,0
+same topic,1.0,"meaning, spaced",800137,18,3,0
+same topic,1.0,"meaning, spaced",800138,14,0,0
+same topic,1.0,"meaning, spaced",800139,12,0,0
+same topic,1.0,"meaning, spaced",800140,13,0,0
+same topic,1.0,"meaning, spaced",800141,12,0,0
+same topic,1.0,"meaning, spaced",800142,9,1,1
+same topic,1.0,"meaning, spaced",800143,11,0,0
+same topic,1.0,"meaning, spaced",800144,22,0,0
+same topic,1.0,"meaning, spaced",800145,14,0,0
+same topic,1.0,"meaning, spaced",800146,12,0,0
+same topic,1.0,"meaning, spaced",800147,12,0,0
+same topic,1.0,"meaning, spaced",800148,20,2,0
+same topic,1.0,"meaning, spaced",800149,10,1,0
+same topic,1.0,"meaning, spaced",800150,13,0,0
+same topic,1.0,"meaning, spaced",800151,16,0,0
+same topic,1.0,"meaning, spaced",800152,14,0,0
+same topic,1.0,"meaning, spaced",800153,13,0,0
+same topic,1.0,"meaning, spaced",800154,15,2,1
+same topic,1.0,"meaning, spaced",800155,15,0,0
+same topic,1.0,"meaning, spaced",800156,11,1,0
+same topic,1.0,"meaning, spaced",800157,10,0,0
+same topic,1.0,"meaning, spaced",800158,13,1,0
+same topic,1.0,"meaning, spaced",800159,10,0,0
+same topic,1.0,"meaning, spaced",800160,16,3,1
+same topic,1.0,"meaning, spaced",800161,12,0,0
+same topic,1.0,"meaning, spaced",800162,11,0,0
+same topic,1.0,"meaning, spaced",800163,10,1,1
+same topic,1.0,"meaning, spaced",800164,14,1,0
+same topic,1.0,"meaning, spaced",800165,18,0,0
+same topic,1.0,"meaning, spaced",800166,16,2,1
+same topic,1.0,"meaning, spaced",800167,10,0,0
+same topic,1.0,"meaning, spaced",800168,9,1,0
+same topic,1.0,"meaning, spaced",800169,14,1,0
+same topic,1.0,"meaning, spaced",800170,22,1,0
+same topic,1.0,"meaning, spaced",800171,13,0,0
+same topic,1.0,"meaning, spaced",800172,17,0,0
+same topic,1.0,"meaning, spaced",800173,13,1,0
+same topic,1.0,"meaning, spaced",800174,15,0,0
+same topic,1.0,"meaning, spaced",800175,11,0,0
+same topic,1.0,"meaning, spaced",800176,11,1,0
+same topic,1.0,"meaning, spaced",800177,12,1,0
+same topic,1.0,"meaning, spaced",800178,11,0,0
+same topic,1.0,"meaning, spaced",800179,14,0,0
+same topic,1.0,"meaning, spaced",800180,13,1,0
+same topic,1.0,"meaning, spaced",800181,12,2,0
+same topic,1.0,"meaning, spaced",800182,12,1,1
+same topic,1.0,"meaning, spaced",800183,15,1,1
+same topic,1.0,"meaning, spaced",800184,12,3,0
+same topic,1.0,"meaning, spaced",800185,11,2,1
+same topic,1.0,"meaning, spaced",800186,12,0,0
+same topic,1.0,"meaning, spaced",800187,17,1,0
+same topic,1.0,"meaning, spaced",800188,14,1,0
+same topic,1.0,"meaning, spaced",800189,11,1,0
+same topic,1.0,"meaning, spaced",800190,11,0,0
+same topic,1.0,"meaning, spaced",800191,14,0,0
+same topic,1.0,"meaning, spaced",800192,17,1,0
+same topic,1.0,"meaning, spaced",800193,10,1,0
+same topic,1.0,"meaning, spaced",800194,13,0,0
+same topic,1.0,"meaning, spaced",800195,11,1,0
+same topic,1.0,"meaning, spaced",800196,19,1,0
+same topic,1.0,"meaning, spaced",800197,11,1,1
+same topic,1.0,"meaning, spaced",800198,11,0,0
+same topic,1.0,"meaning, spaced",800199,15,1,0
+same topic,1.0,reads everything,800000,11,45,5
+same topic,1.0,reads everything,800001,14,43,4
+same topic,1.0,reads everything,800002,9,36,4
+same topic,1.0,reads everything,800003,14,61,6
+same topic,1.0,reads everything,800004,15,53,7
+same topic,1.0,reads everything,800005,10,42,15
+same topic,1.0,reads everything,800006,9,36,7
+same topic,1.0,reads everything,800007,10,41,5
+same topic,1.0,reads everything,800008,12,47,10
+same topic,1.0,reads everything,800009,16,50,7
+same topic,1.0,reads everything,800010,12,57,7
+same topic,1.0,reads everything,800011,10,42,5
+same topic,1.0,reads everything,800012,10,37,8
+same topic,1.0,reads everything,800013,19,82,5
+same topic,1.0,reads everything,800014,11,47,7
+same topic,1.0,reads everything,800015,13,55,6
+same topic,1.0,reads everything,800016,16,59,5
+same topic,1.0,reads everything,800017,13,44,7
+same topic,1.0,reads everything,800018,10,39,5
+same topic,1.0,reads everything,800019,10,43,11
+same topic,1.0,reads everything,800020,14,58,11
+same topic,1.0,reads everything,800021,10,41,8
+same topic,1.0,reads everything,800022,10,37,10
+same topic,1.0,reads everything,800023,10,37,7
+same topic,1.0,reads everything,800024,9,36,5
+same topic,1.0,reads everything,800025,10,39,5
+same topic,1.0,reads everything,800026,12,44,5
+same topic,1.0,reads everything,800027,12,50,9
+same topic,1.0,reads everything,800028,9,36,7
+same topic,1.0,reads everything,800029,10,37,3
+same topic,1.0,reads everything,800030,13,43,7
+same topic,1.0,reads everything,800031,9,36,6
+same topic,1.0,reads everything,800032,13,62,4
+same topic,1.0,reads everything,800033,10,42,10
+same topic,1.0,reads everything,800034,12,47,9
+same topic,1.0,reads everything,800035,13,47,5
+same topic,1.0,reads everything,800036,10,40,8
+same topic,1.0,reads everything,800037,12,52,4
+same topic,1.0,reads everything,800038,10,40,6
+same topic,1.0,reads everything,800039,19,76,7
+same topic,1.0,reads everything,800040,14,47,8
+same topic,1.0,reads everything,800041,9,36,3
+same topic,1.0,reads everything,800042,11,40,5
+same topic,1.0,reads everything,800043,11,49,6
+same topic,1.0,reads everything,800044,14,56,8
+same topic,1.0,reads everything,800045,11,44,5
+same topic,1.0,reads everything,800046,14,42,8
+same topic,1.0,reads everything,800047,9,36,5
+same topic,1.0,reads everything,800048,10,42,6
+same topic,1.0,reads everything,800049,13,39,3
+same topic,1.0,reads everything,800050,16,67,5
+same topic,1.0,reads everything,800051,11,48,4
+same topic,1.0,reads everything,800052,10,39,4
+same topic,1.0,reads everything,800053,9,36,8
+same topic,1.0,reads everything,800054,13,56,7
+same topic,1.0,reads everything,800055,10,39,7
+same topic,1.0,reads everything,800056,10,38,6
+same topic,1.0,reads everything,800057,13,42,4
+same topic,1.0,reads everything,800058,14,43,5
+same topic,1.0,reads everything,800059,10,39,5
+same topic,1.0,reads everything,800060,10,44,7
+same topic,1.0,reads everything,800061,11,43,5
+same topic,1.0,reads everything,800062,13,46,4
+same topic,1.0,reads everything,800063,14,58,6
+same topic,1.0,reads everything,800064,11,44,18
+same topic,1.0,reads everything,800065,11,48,4
+same topic,1.0,reads everything,800066,11,44,6
+same topic,1.0,reads everything,800067,10,37,5
+same topic,1.0,reads everything,800068,19,67,10
+same topic,1.0,reads everything,800069,10,43,11
+same topic,1.0,reads everything,800070,10,42,9
+same topic,1.0,reads everything,800071,9,36,4
+same topic,1.0,reads everything,800072,10,42,5
+same topic,1.0,reads everything,800073,10,37,3
+same topic,1.0,reads everything,800074,10,42,7
+same topic,1.0,reads everything,800075,11,46,5
+same topic,1.0,reads everything,800076,10,42,4
+same topic,1.0,reads everything,800077,14,46,6
+same topic,1.0,reads everything,800078,10,41,7
+same topic,1.0,reads everything,800079,13,41,3
+same topic,1.0,reads everything,800080,9,36,11
+same topic,1.0,reads everything,800081,11,38,12
+same topic,1.0,reads everything,800082,9,36,4
+same topic,1.0,reads everything,800083,10,40,3
+same topic,1.0,reads everything,800084,16,48,5
+same topic,1.0,reads everything,800085,10,43,7
+same topic,1.0,reads everything,800086,11,41,4
+same topic,1.0,reads everything,800087,14,45,9
+same topic,1.0,reads everything,800088,12,41,7
+same topic,1.0,reads everything,800089,9,36,4
+same topic,1.0,reads everything,800090,10,44,7
+same topic,1.0,reads everything,800091,11,38,6
+same topic,1.0,reads everything,800092,12,50,5
+same topic,1.0,reads everything,800093,9,36,5
+same topic,1.0,reads everything,800094,20,96,9
+same topic,1.0,reads everything,800095,14,63,5
+same topic,1.0,reads everything,800096,11,44,6
+same topic,1.0,reads everything,800097,9,36,5
+same topic,1.0,reads everything,800098,10,38,9
+same topic,1.0,reads everything,800099,10,38,5
+same topic,1.0,reads everything,800100,10,43,15
+same topic,1.0,reads everything,800101,9,36,4
+same topic,1.0,reads everything,800102,11,42,6
+same topic,1.0,reads everything,800103,9,36,8
+same topic,1.0,reads everything,800104,12,42,5
+same topic,1.0,reads everything,800105,14,58,11
+same topic,1.0,reads everything,800106,14,57,9
+same topic,1.0,reads everything,800107,11,45,9
+same topic,1.0,reads everything,800108,11,45,4
+same topic,1.0,reads everything,800109,12,39,5
+same topic,1.0,reads everything,800110,11,45,7
+same topic,1.0,reads everything,800111,11,45,5
+same topic,1.0,reads everything,800112,11,40,5
+same topic,1.0,reads everything,800113,9,36,3
+same topic,1.0,reads everything,800114,11,52,5
+same topic,1.0,reads everything,800115,9,36,7
+same topic,1.0,reads everything,800116,15,55,3
+same topic,1.0,reads everything,800117,10,41,6
+same topic,1.0,reads everything,800118,12,43,5
+same topic,1.0,reads everything,800119,15,50,8
+same topic,1.0,reads everything,800120,15,55,10
+same topic,1.0,reads everything,800121,11,44,5
+same topic,1.0,reads everything,800122,14,60,9
+same topic,1.0,reads everything,800123,11,36,4
+same topic,1.0,reads everything,800124,9,36,5
+same topic,1.0,reads everything,800125,15,42,3
+same topic,1.0,reads everything,800126,14,62,8
+same topic,1.0,reads everything,800127,9,36,7
+same topic,1.0,reads everything,800128,9,36,5
+same topic,1.0,reads everything,800129,11,44,10
+same topic,1.0,reads everything,800130,12,51,6
+same topic,1.0,reads everything,800131,11,43,7
+same topic,1.0,reads everything,800132,12,55,9
+same topic,1.0,reads everything,800133,13,47,4
+same topic,1.0,reads everything,800134,10,43,5
+same topic,1.0,reads everything,800135,13,60,6
+same topic,1.0,reads everything,800136,13,50,5
+same topic,1.0,reads everything,800137,10,41,5
+same topic,1.0,reads everything,800138,12,48,7
+same topic,1.0,reads everything,800139,10,38,3
+same topic,1.0,reads everything,800140,12,42,5
+same topic,1.0,reads everything,800141,10,39,10
+same topic,1.0,reads everything,800142,10,43,5
+same topic,1.0,reads everything,800143,11,44,5
+same topic,1.0,reads everything,800144,21,58,6
+same topic,1.0,reads everything,800145,12,47,8
+same topic,1.0,reads everything,800146,10,37,4
+same topic,1.0,reads everything,800147,9,36,5
+same topic,1.0,reads everything,800148,15,53,7
+same topic,1.0,reads everything,800149,10,41,5
+same topic,1.0,reads everything,800150,13,49,5
+same topic,1.0,reads everything,800151,12,41,5
+same topic,1.0,reads everything,800152,13,60,4
+same topic,1.0,reads everything,800153,12,42,3
+same topic,1.0,reads everything,800154,11,43,9
+same topic,1.0,reads everything,800155,15,47,3
+same topic,1.0,reads everything,800156,12,45,5
+same topic,1.0,reads everything,800157,10,42,8
+same topic,1.0,reads everything,800158,12,45,7
+same topic,1.0,reads everything,800159,11,43,4
+same topic,1.0,reads everything,800160,12,47,4
+same topic,1.0,reads everything,800161,9,36,6
+same topic,1.0,reads everything,800162,10,41,7
+same topic,1.0,reads everything,800163,9,36,5
+same topic,1.0,reads everything,800164,12,42,6
+same topic,1.0,reads everything,800165,13,44,7
+same topic,1.0,reads everything,800166,13,55,7
+same topic,1.0,reads everything,800167,12,47,5
+same topic,1.0,reads everything,800168,9,36,4
+same topic,1.0,reads everything,800169,12,51,4
+same topic,1.0,reads everything,800170,11,42,8
+same topic,1.0,reads everything,800171,11,46,7
+same topic,1.0,reads everything,800172,16,43,9
+same topic,1.0,reads everything,800173,13,45,9
+same topic,1.0,reads everything,800174,12,44,6
+same topic,1.0,reads everything,800175,10,42,6
+same topic,1.0,reads everything,800176,9,36,4
+same topic,1.0,reads everything,800177,11,45,6
+same topic,1.0,reads everything,800178,9,36,4
+same topic,1.0,reads everything,800179,12,40,8
+same topic,1.0,reads everything,800180,10,43,5
+same topic,1.0,reads everything,800181,11,36,8
+same topic,1.0,reads everything,800182,12,51,6
+same topic,1.0,reads everything,800183,15,46,5
+same topic,1.0,reads everything,800184,14,58,10
+same topic,1.0,reads everything,800185,12,53,14
+same topic,1.0,reads everything,800186,9,36,9
+same topic,1.0,reads everything,800187,13,42,4
+same topic,1.0,reads everything,800188,11,40,8
+same topic,1.0,reads everything,800189,10,42,5
+same topic,1.0,reads everything,800190,9,36,7
+same topic,1.0,reads everything,800191,14,42,5
+same topic,1.0,reads everything,800192,11,40,9
+same topic,1.0,reads everything,800193,9,36,9
+same topic,1.0,reads everything,800194,10,42,9
+same topic,1.0,reads everything,800195,10,40,5
+same topic,1.0,reads everything,800196,18,54,4
+same topic,1.0,reads everything,800197,10,37,7
+same topic,1.0,reads everything,800198,11,45,6
+same topic,1.0,reads everything,800199,9,36,6

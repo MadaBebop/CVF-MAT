@@ -1,0 +1,257 @@
+jobs,mix,project,system,true_waits,missing_waits,useless_waits
+9,0,0,planner,11,0,1
+9,0,0,each reads all,11,0,3
+9,0,0,each reads 8 nearest,11,0,3
+9,0,0,similarity only,11,8,3
+9,1,0,planner,10,4,0
+9,1,0,each reads all,10,2,3
+9,1,0,each reads 8 nearest,10,2,3
+9,1,0,similarity only,10,9,1
+9,2,0,planner,10,2,0
+9,2,0,each reads all,10,2,1
+9,2,0,each reads 8 nearest,10,2,1
+9,2,0,similarity only,10,9,1
+9,3,0,planner,10,2,0
+9,3,0,each reads all,10,0,3
+9,3,0,each reads 8 nearest,10,0,3
+9,3,0,similarity only,10,7,3
+9,4,0,planner,10,1,0
+9,4,0,each reads all,10,1,2
+9,4,0,each reads 8 nearest,10,1,2
+9,4,0,similarity only,10,9,1
+9,5,0,planner,10,1,1
+9,5,0,each reads all,10,0,1
+9,5,0,each reads 8 nearest,10,0,1
+9,5,0,similarity only,10,7,2
+9,6,0,planner,10,1,0
+9,6,0,each reads all,10,0,4
+9,6,0,each reads 8 nearest,10,0,4
+9,6,0,similarity only,10,9,1
+9,7,0,planner,10,2,2
+9,7,0,each reads all,10,1,2
+9,7,0,each reads 8 nearest,10,1,2
+9,7,0,similarity only,10,8,2
+9,8,0,planner,9,1,2
+9,8,0,each reads all,9,1,4
+9,8,0,each reads 8 nearest,9,1,4
+9,8,0,similarity only,9,8,1
+9,9,0,planner,9,3,0
+9,9,0,each reads all,9,1,4
+9,9,0,each reads 8 nearest,9,1,4
+9,9,0,similarity only,9,8,1
+9,10,0,planner,10,2,2
+9,10,0,each reads all,10,2,1
+9,10,0,each reads 8 nearest,10,2,1
+9,10,0,similarity only,10,6,3
+9,11,0,planner,9,0,2
+9,11,0,each reads all,9,0,3
+9,11,0,each reads 8 nearest,9,0,3
+9,11,0,similarity only,9,6,2
+9,12,0,planner,9,0,0
+9,12,0,each reads all,9,3,3
+9,12,0,each reads 8 nearest,9,3,3
+9,12,0,similarity only,9,8,1
+9,13,0,planner,10,5,1
+9,13,0,each reads all,10,0,6
+9,13,0,each reads 8 nearest,10,0,6
+9,13,0,similarity only,10,7,3
+9,14,0,planner,9,2,3
+9,14,0,each reads all,9,0,3
+9,14,0,each reads 8 nearest,9,0,3
+9,14,0,similarity only,9,6,3
+9,15,0,planner,9,0,1
+9,15,0,each reads all,9,0,4
+9,15,0,each reads 8 nearest,9,0,4
+9,15,0,similarity only,9,8,1
+18,0,1,planner,10,4,0
+18,0,0,planner,9,5,0
+18,0,1,each reads all,10,2,1
+18,0,0,each reads all,9,3,4
+18,0,1,each reads 8 nearest,10,1,2
+18,0,0,each reads 8 nearest,9,2,2
+18,0,1,similarity only,10,10,0
+18,0,0,similarity only,9,9,0
+18,1,1,planner,10,1,0
+18,1,0,planner,10,1,0
+18,1,1,each reads all,10,1,3
+18,1,0,each reads all,10,0,1
+18,1,1,each reads 8 nearest,10,1,4
+18,1,0,each reads 8 nearest,10,3,2
+18,1,1,similarity only,10,10,0
+18,1,0,similarity only,10,10,0
+18,2,0,planner,11,4,1
+18,2,1,planner,10,5,2
+18,2,0,each reads all,11,0,3
+18,2,1,each reads all,10,3,5
+18,2,0,each reads 8 nearest,11,1,3
+18,2,1,each reads 8 nearest,10,0,4
+18,2,0,similarity only,11,11,0
+18,2,1,similarity only,10,10,0
+18,3,1,planner,9,3,0
+18,3,0,planner,9,3,0
+18,3,1,each reads all,9,0,5
+18,3,0,each reads all,9,1,1
+18,3,1,each reads 8 nearest,9,0,4
+18,3,0,each reads 8 nearest,9,2,5
+18,3,1,similarity only,9,9,0
+18,3,0,similarity only,9,9,0
+18,4,0,planner,9,2,2
+18,4,1,planner,10,2,0
+18,4,0,each reads all,9,1,3
+18,4,1,each reads all,10,1,4
+18,4,0,each reads 8 nearest,9,1,1
+18,4,1,each reads 8 nearest,10,2,2
+18,4,0,similarity only,9,9,0
+18,4,1,similarity only,10,10,0
+18,5,1,planner,10,4,0
+18,5,0,planner,9,4,0
+18,5,1,each reads all,10,3,1
+18,5,0,each reads all,9,0,2
+18,5,1,each reads 8 nearest,10,1,4
+18,5,0,each reads 8 nearest,9,0,1
+18,5,1,similarity only,10,10,0
+18,5,0,similarity only,9,9,0
+18,6,0,planner,9,0,0
+18,6,1,planner,10,0,1
+18,6,0,each reads all,9,0,3
+18,6,1,each reads all,10,0,3
+18,6,0,each reads 8 nearest,9,0,8
+18,6,1,each reads 8 nearest,10,0,7
+18,6,0,similarity only,9,9,0
+18,6,1,similarity only,10,10,0
+18,7,1,planner,10,0,10
+18,7,0,planner,9,0,9
+18,7,1,each reads all,10,1,5
+18,7,0,each reads all,9,1,4
+18,7,1,each reads 8 nearest,10,2,0
+18,7,0,each reads 8 nearest,9,0,1
+18,7,1,similarity only,10,10,0
+18,7,0,similarity only,9,9,0
+36,0,0,planner,10,3,0
+36,0,3,planner,10,3,0
+36,0,1,planner,10,3,0
+36,0,2,planner,9,3,0
+36,0,0,each reads all,10,0,4
+36,0,3,each reads all,10,0,2
+36,0,1,each reads all,10,0,4
+36,0,2,each reads all,9,0,4
+36,0,0,each reads 8 nearest,10,2,2
+36,0,3,each reads 8 nearest,10,1,3
+36,0,1,each reads 8 nearest,10,1,1
+36,0,2,each reads 8 nearest,9,0,3
+36,0,0,similarity only,10,10,0
+36,0,3,similarity only,10,10,0
+36,0,1,similarity only,10,10,0
+36,0,2,similarity only,9,9,0
+36,1,3,planner,10,1,1
+36,1,0,planner,11,3,1
+36,1,1,planner,9,1,0
+36,1,2,planner,9,1,1
+36,1,3,each reads all,10,1,5
+36,1,0,each reads all,11,0,6
+36,1,1,each reads all,9,1,6
+36,1,2,each reads all,9,0,3
+36,1,3,each reads 8 nearest,10,0,2
+36,1,0,each reads 8 nearest,11,5,4
+36,1,1,each reads 8 nearest,9,2,3
+36,1,2,each reads 8 nearest,9,2,1
+36,1,3,similarity only,10,10,0
+36,1,0,similarity only,11,11,0
+36,1,1,similarity only,9,9,0
+36,1,2,similarity only,9,9,0
+36,2,2,planner,10,1,0
+36,2,3,planner,10,1,0
+36,2,1,planner,10,1,0
+36,2,0,planner,10,2,0
+36,2,2,each reads all,10,0,3
+36,2,3,each reads all,10,1,5
+36,2,1,each reads all,10,0,3
+36,2,0,each reads all,10,1,6
+36,2,2,each reads 8 nearest,10,3,5
+36,2,3,each reads 8 nearest,10,1,4
+36,2,1,each reads 8 nearest,10,2,3
+36,2,0,each reads 8 nearest,10,0,1
+36,2,2,similarity only,10,10,0
+36,2,3,similarity only,10,10,0
+36,2,1,similarity only,10,10,0
+36,2,0,similarity only,10,10,0
+36,3,2,planner,11,2,0
+36,3,0,planner,10,1,0
+36,3,1,planner,9,1,0
+36,3,3,planner,10,2,0
+36,3,2,each reads all,11,1,1
+36,3,0,each reads all,10,2,2
+36,3,1,each reads all,9,0,4
+36,3,3,each reads all,10,2,3
+36,3,2,each reads 8 nearest,11,2,0
+36,3,0,each reads 8 nearest,10,2,4
+36,3,1,each reads 8 nearest,9,3,1
+36,3,3,each reads 8 nearest,10,3,3
+36,3,2,similarity only,11,11,0
+36,3,0,similarity only,10,10,0
+36,3,1,similarity only,9,9,0
+36,3,3,similarity only,10,10,0
+72,0,6,planner,10,4,0
+72,0,7,planner,9,3,0
+72,0,5,planner,10,4,0
+72,0,3,planner,9,3,1
+72,0,0,planner,11,3,1
+72,0,4,planner,10,4,0
+72,0,2,planner,11,3,1
+72,0,1,planner,10,3,2
+72,0,6,each reads all,10,4,2
+72,0,7,each reads all,9,2,3
+72,0,5,each reads all,10,3,3
+72,0,3,each reads all,9,1,2
+72,0,0,each reads all,11,4,2
+72,0,4,each reads all,10,4,0
+72,0,2,each reads all,11,2,1
+72,0,1,each reads all,10,2,3
+72,0,6,each reads 8 nearest,10,7,2
+72,0,7,each reads 8 nearest,9,6,2
+72,0,5,each reads 8 nearest,10,4,1
+72,0,3,each reads 8 nearest,9,6,0
+72,0,0,each reads 8 nearest,11,6,2
+72,0,4,each reads 8 nearest,10,7,1
+72,0,2,each reads 8 nearest,11,7,8
+72,0,1,each reads 8 nearest,10,7,1
+72,0,6,similarity only,10,10,0
+72,0,7,similarity only,9,9,0
+72,0,5,similarity only,10,10,0
+72,0,3,similarity only,9,9,0
+72,0,0,similarity only,11,11,0
+72,0,4,similarity only,10,10,0
+72,0,2,similarity only,11,11,0
+72,0,1,similarity only,10,10,0
+72,1,2,planner,10,1,0
+72,1,3,planner,11,1,0
+72,1,4,planner,10,2,0
+72,1,6,planner,10,2,0
+72,1,7,planner,10,0,0
+72,1,1,planner,10,2,0
+72,1,5,planner,10,0,0
+72,1,0,planner,9,0,0
+72,1,2,each reads all,10,1,2
+72,1,3,each reads all,11,3,9
+72,1,4,each reads all,10,3,3
+72,1,6,each reads all,10,4,3
+72,1,7,each reads all,10,1,18
+72,1,1,each reads all,10,4,3
+72,1,5,each reads all,10,0,2
+72,1,0,each reads all,9,0,2
+72,1,2,each reads 8 nearest,10,6,1
+72,1,3,each reads 8 nearest,11,5,1
+72,1,4,each reads 8 nearest,10,6,1
+72,1,6,each reads 8 nearest,10,6,1
+72,1,7,each reads 8 nearest,10,5,0
+72,1,1,each reads 8 nearest,10,6,0
+72,1,5,each reads 8 nearest,10,7,2
+72,1,0,each reads 8 nearest,9,8,2
+72,1,2,similarity only,10,10,0
+72,1,3,similarity only,11,11,0
+72,1,4,similarity only,10,10,0
+72,1,6,similarity only,10,10,0
+72,1,7,similarity only,10,10,0
+72,1,1,similarity only,10,10,0
+72,1,5,similarity only,10,10,0
+72,1,0,similarity only,9,9,0

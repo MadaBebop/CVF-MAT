@@ -1,0 +1,4001 @@
+system,project,finished,calls,failed,too_early,repeated
+"handwritten graph, 4 tries",0,1,9,0,0,0
+"handwritten graph, 4 tries",1,1,10,1,0,0
+"handwritten graph, 4 tries",2,1,11,2,0,0
+"handwritten graph, 4 tries",3,1,10,1,0,0
+"handwritten graph, 4 tries",4,1,10,1,0,0
+"handwritten graph, 4 tries",5,1,13,4,0,0
+"handwritten graph, 4 tries",6,1,9,0,0,0
+"handwritten graph, 4 tries",7,1,10,1,0,0
+"handwritten graph, 4 tries",8,1,10,1,0,0
+"handwritten graph, 4 tries",9,1,11,2,0,0
+"handwritten graph, 4 tries",10,1,9,0,0,0
+"handwritten graph, 4 tries",11,1,9,0,0,0
+"handwritten graph, 4 tries",12,1,10,1,0,0
+"handwritten graph, 4 tries",13,1,9,0,0,0
+"handwritten graph, 4 tries",14,1,10,1,0,0
+"handwritten graph, 4 tries",15,1,9,0,0,0
+"handwritten graph, 4 tries",16,1,12,3,0,0
+"handwritten graph, 4 tries",17,1,10,1,0,0
+"handwritten graph, 4 tries",18,1,9,0,0,0
+"handwritten graph, 4 tries",19,1,10,1,0,0
+"handwritten graph, 4 tries",20,1,10,1,0,0
+"handwritten graph, 4 tries",21,1,11,2,0,0
+"handwritten graph, 4 tries",22,1,11,2,0,0
+"handwritten graph, 4 tries",23,1,10,1,0,0
+"handwritten graph, 4 tries",24,1,9,0,0,0
+"handwritten graph, 4 tries",25,1,12,3,0,0
+"handwritten graph, 4 tries",26,1,9,0,0,0
+"handwritten graph, 4 tries",27,1,9,0,0,0
+"handwritten graph, 4 tries",28,1,10,1,0,0
+"handwritten graph, 4 tries",29,1,11,2,0,0
+"handwritten graph, 4 tries",30,1,10,1,0,0
+"handwritten graph, 4 tries",31,1,10,1,0,0
+"handwritten graph, 4 tries",32,1,9,0,0,0
+"handwritten graph, 4 tries",33,1,10,1,0,0
+"handwritten graph, 4 tries",34,1,10,1,0,0
+"handwritten graph, 4 tries",35,1,12,3,0,0
+"handwritten graph, 4 tries",36,1,9,0,0,0
+"handwritten graph, 4 tries",37,1,9,0,0,0
+"handwritten graph, 4 tries",38,1,9,0,0,0
+"handwritten graph, 4 tries",39,1,11,2,0,0
+"handwritten graph, 4 tries",40,1,9,0,0,0
+"handwritten graph, 4 tries",41,1,10,1,0,0
+"handwritten graph, 4 tries",42,1,9,0,0,0
+"handwritten graph, 4 tries",43,1,10,1,0,0
+"handwritten graph, 4 tries",44,1,9,0,0,0
+"handwritten graph, 4 tries",45,1,11,2,0,0
+"handwritten graph, 4 tries",46,1,10,1,0,0
+"handwritten graph, 4 tries",47,1,9,0,0,0
+"handwritten graph, 4 tries",48,1,9,0,0,0
+"handwritten graph, 4 tries",49,1,10,1,0,0
+"handwritten graph, 4 tries",50,1,10,1,0,0
+"handwritten graph, 4 tries",51,1,12,3,0,0
+"handwritten graph, 4 tries",52,1,9,0,0,0
+"handwritten graph, 4 tries",53,1,9,0,0,0
+"handwritten graph, 4 tries",54,1,11,2,0,0
+"handwritten graph, 4 tries",55,1,11,2,0,0
+"handwritten graph, 4 tries",56,1,9,0,0,0
+"handwritten graph, 4 tries",57,1,10,1,0,0
+"handwritten graph, 4 tries",58,1,10,1,0,0
+"handwritten graph, 4 tries",59,1,9,0,0,0
+"handwritten graph, 4 tries",60,1,10,1,0,0
+"handwritten graph, 4 tries",61,1,9,0,0,0
+"handwritten graph, 4 tries",62,1,11,2,0,0
+"handwritten graph, 4 tries",63,1,11,2,0,0
+"handwritten graph, 4 tries",64,1,11,2,0,0
+"handwritten graph, 4 tries",65,1,9,0,0,0
+"handwritten graph, 4 tries",66,1,9,0,0,0
+"handwritten graph, 4 tries",67,1,10,1,0,0
+"handwritten graph, 4 tries",68,1,9,0,0,0
+"handwritten graph, 4 tries",69,1,9,0,0,0
+"handwritten graph, 4 tries",70,1,9,0,0,0
+"handwritten graph, 4 tries",71,1,10,1,0,0
+"handwritten graph, 4 tries",72,1,10,1,0,0
+"handwritten graph, 4 tries",73,1,11,2,0,0
+"handwritten graph, 4 tries",74,1,9,0,0,0
+"handwritten graph, 4 tries",75,1,10,1,0,0
+"handwritten graph, 4 tries",76,1,11,2,0,0
+"handwritten graph, 4 tries",77,1,9,0,0,0
+"handwritten graph, 4 tries",78,1,9,0,0,0
+"handwritten graph, 4 tries",79,1,9,0,0,0
+"handwritten graph, 4 tries",80,1,10,1,0,0
+"handwritten graph, 4 tries",81,1,9,0,0,0
+"handwritten graph, 4 tries",82,1,10,1,0,0
+"handwritten graph, 4 tries",83,1,10,1,0,0
+"handwritten graph, 4 tries",84,1,9,0,0,0
+"handwritten graph, 4 tries",85,1,12,3,0,0
+"handwritten graph, 4 tries",86,1,10,1,0,0
+"handwritten graph, 4 tries",87,1,13,4,0,0
+"handwritten graph, 4 tries",88,1,11,2,0,0
+"handwritten graph, 4 tries",89,1,9,0,0,0
+"handwritten graph, 4 tries",90,1,9,0,0,0
+"handwritten graph, 4 tries",91,1,10,1,0,0
+"handwritten graph, 4 tries",92,1,13,4,0,0
+"handwritten graph, 4 tries",93,1,9,0,0,0
+"handwritten graph, 4 tries",94,1,11,2,0,0
+"handwritten graph, 4 tries",95,1,10,1,0,0
+"handwritten graph, 4 tries",96,1,9,0,0,0
+"handwritten graph, 4 tries",97,1,9,0,0,0
+"handwritten graph, 4 tries",98,1,10,1,0,0
+"handwritten graph, 4 tries",99,1,12,3,0,0
+"handwritten graph, 4 tries",100,1,11,2,0,0
+"handwritten graph, 4 tries",101,1,9,0,0,0
+"handwritten graph, 4 tries",102,1,10,1,0,0
+"handwritten graph, 4 tries",103,1,10,1,0,0
+"handwritten graph, 4 tries",104,1,9,0,0,0
+"handwritten graph, 4 tries",105,1,9,0,0,0
+"handwritten graph, 4 tries",106,1,10,1,0,0
+"handwritten graph, 4 tries",107,1,10,1,0,0
+"handwritten graph, 4 tries",108,1,9,0,0,0
+"handwritten graph, 4 tries",109,1,10,1,0,0
+"handwritten graph, 4 tries",110,1,9,0,0,0
+"handwritten graph, 4 tries",111,1,10,1,0,0
+"handwritten graph, 4 tries",112,1,9,0,0,0
+"handwritten graph, 4 tries",113,1,9,0,0,0
+"handwritten graph, 4 tries",114,1,9,0,0,0
+"handwritten graph, 4 tries",115,1,11,2,0,0
+"handwritten graph, 4 tries",116,1,9,0,0,0
+"handwritten graph, 4 tries",117,1,10,1,0,0
+"handwritten graph, 4 tries",118,1,9,0,0,0
+"handwritten graph, 4 tries",119,1,11,2,0,0
+"handwritten graph, 4 tries",120,1,9,0,0,0
+"handwritten graph, 4 tries",121,1,9,0,0,0
+"handwritten graph, 4 tries",122,1,9,0,0,0
+"handwritten graph, 4 tries",123,1,9,0,0,0
+"handwritten graph, 4 tries",124,1,11,2,0,0
+"handwritten graph, 4 tries",125,1,9,0,0,0
+"handwritten graph, 4 tries",126,1,9,0,0,0
+"handwritten graph, 4 tries",127,1,9,0,0,0
+"handwritten graph, 4 tries",128,0,12,5,0,0
+"handwritten graph, 4 tries",129,1,9,0,0,0
+"handwritten graph, 4 tries",130,1,10,1,0,0
+"handwritten graph, 4 tries",131,1,10,1,0,0
+"handwritten graph, 4 tries",132,1,10,1,0,0
+"handwritten graph, 4 tries",133,1,9,0,0,0
+"handwritten graph, 4 tries",134,1,10,1,0,0
+"handwritten graph, 4 tries",135,1,11,2,0,0
+"handwritten graph, 4 tries",136,1,10,1,0,0
+"handwritten graph, 4 tries",137,1,11,2,0,0
+"handwritten graph, 4 tries",138,1,9,0,0,0
+"handwritten graph, 4 tries",139,1,11,2,0,0
+"handwritten graph, 4 tries",140,1,9,0,0,0
+"handwritten graph, 4 tries",141,1,9,0,0,0
+"handwritten graph, 4 tries",142,1,9,0,0,0
+"handwritten graph, 4 tries",143,1,10,1,0,0
+"handwritten graph, 4 tries",144,1,10,1,0,0
+"handwritten graph, 4 tries",145,1,11,2,0,0
+"handwritten graph, 4 tries",146,1,9,0,0,0
+"handwritten graph, 4 tries",147,1,9,0,0,0
+"handwritten graph, 4 tries",148,1,9,0,0,0
+"handwritten graph, 4 tries",149,1,9,0,0,0
+"handwritten graph, 4 tries",150,1,10,1,0,0
+"handwritten graph, 4 tries",151,1,11,2,0,0
+"handwritten graph, 4 tries",152,1,9,0,0,0
+"handwritten graph, 4 tries",153,1,9,0,0,0
+"handwritten graph, 4 tries",154,1,10,1,0,0
+"handwritten graph, 4 tries",155,1,11,2,0,0
+"handwritten graph, 4 tries",156,1,9,0,0,0
+"handwritten graph, 4 tries",157,1,10,1,0,0
+"handwritten graph, 4 tries",158,1,9,0,0,0
+"handwritten graph, 4 tries",159,1,10,1,0,0
+"handwritten graph, 4 tries",160,1,9,0,0,0
+"handwritten graph, 4 tries",161,1,14,5,0,0
+"handwritten graph, 4 tries",162,1,10,1,0,0
+"handwritten graph, 4 tries",163,1,9,0,0,0
+"handwritten graph, 4 tries",164,1,10,1,0,0
+"handwritten graph, 4 tries",165,1,10,1,0,0
+"handwritten graph, 4 tries",166,1,9,0,0,0
+"handwritten graph, 4 tries",167,1,9,0,0,0
+"handwritten graph, 4 tries",168,1,11,2,0,0
+"handwritten graph, 4 tries",169,1,9,0,0,0
+"handwritten graph, 4 tries",170,1,9,0,0,0
+"handwritten graph, 4 tries",171,1,10,1,0,0
+"handwritten graph, 4 tries",172,1,9,0,0,0
+"handwritten graph, 4 tries",173,1,11,2,0,0
+"handwritten graph, 4 tries",174,1,11,2,0,0
+"handwritten graph, 4 tries",175,1,9,0,0,0
+"handwritten graph, 4 tries",176,1,10,1,0,0
+"handwritten graph, 4 tries",177,1,10,1,0,0
+"handwritten graph, 4 tries",178,1,9,0,0,0
+"handwritten graph, 4 tries",179,1,10,1,0,0
+"handwritten graph, 4 tries",180,1,10,1,0,0
+"handwritten graph, 4 tries",181,1,11,2,0,0
+"handwritten graph, 4 tries",182,1,9,0,0,0
+"handwritten graph, 4 tries",183,1,11,2,0,0
+"handwritten graph, 4 tries",184,1,11,2,0,0
+"handwritten graph, 4 tries",185,1,10,1,0,0
+"handwritten graph, 4 tries",186,1,10,1,0,0
+"handwritten graph, 4 tries",187,1,11,2,0,0
+"handwritten graph, 4 tries",188,1,10,1,0,0
+"handwritten graph, 4 tries",189,1,9,0,0,0
+"handwritten graph, 4 tries",190,1,10,1,0,0
+"handwritten graph, 4 tries",191,1,9,0,0,0
+"handwritten graph, 4 tries",192,1,9,0,0,0
+"handwritten graph, 4 tries",193,1,11,2,0,0
+"handwritten graph, 4 tries",194,1,10,1,0,0
+"handwritten graph, 4 tries",195,1,9,0,0,0
+"handwritten graph, 4 tries",196,1,10,1,0,0
+"handwritten graph, 4 tries",197,1,12,3,0,0
+"handwritten graph, 4 tries",198,1,10,1,0,0
+"handwritten graph, 4 tries",199,1,9,0,0,0
+"handwritten graph, 4 tries",200,1,10,1,0,0
+"handwritten graph, 4 tries",201,1,9,0,0,0
+"handwritten graph, 4 tries",202,1,12,3,0,0
+"handwritten graph, 4 tries",203,1,11,2,0,0
+"handwritten graph, 4 tries",204,1,11,2,0,0
+"handwritten graph, 4 tries",205,1,10,1,0,0
+"handwritten graph, 4 tries",206,1,10,1,0,0
+"handwritten graph, 4 tries",207,1,9,0,0,0
+"handwritten graph, 4 tries",208,1,10,1,0,0
+"handwritten graph, 4 tries",209,1,11,2,0,0
+"handwritten graph, 4 tries",210,1,9,0,0,0
+"handwritten graph, 4 tries",211,1,13,4,0,0
+"handwritten graph, 4 tries",212,1,9,0,0,0
+"handwritten graph, 4 tries",213,1,12,3,0,0
+"handwritten graph, 4 tries",214,1,9,0,0,0
+"handwritten graph, 4 tries",215,1,9,0,0,0
+"handwritten graph, 4 tries",216,1,9,0,0,0
+"handwritten graph, 4 tries",217,1,11,2,0,0
+"handwritten graph, 4 tries",218,1,11,2,0,0
+"handwritten graph, 4 tries",219,1,10,1,0,0
+"handwritten graph, 4 tries",220,1,9,0,0,0
+"handwritten graph, 4 tries",221,1,10,1,0,0
+"handwritten graph, 4 tries",222,1,13,4,0,0
+"handwritten graph, 4 tries",223,1,9,0,0,0
+"handwritten graph, 4 tries",224,1,9,0,0,0
+"handwritten graph, 4 tries",225,1,10,1,0,0
+"handwritten graph, 4 tries",226,1,12,3,0,0
+"handwritten graph, 4 tries",227,1,10,1,0,0
+"handwritten graph, 4 tries",228,1,10,1,0,0
+"handwritten graph, 4 tries",229,1,10,1,0,0
+"handwritten graph, 4 tries",230,1,9,0,0,0
+"handwritten graph, 4 tries",231,1,10,1,0,0
+"handwritten graph, 4 tries",232,1,9,0,0,0
+"handwritten graph, 4 tries",233,1,11,2,0,0
+"handwritten graph, 4 tries",234,1,10,1,0,0
+"handwritten graph, 4 tries",235,1,9,0,0,0
+"handwritten graph, 4 tries",236,1,9,0,0,0
+"handwritten graph, 4 tries",237,1,9,0,0,0
+"handwritten graph, 4 tries",238,1,11,2,0,0
+"handwritten graph, 4 tries",239,1,11,2,0,0
+"handwritten graph, 4 tries",240,1,10,1,0,0
+"handwritten graph, 4 tries",241,1,11,2,0,0
+"handwritten graph, 4 tries",242,1,10,1,0,0
+"handwritten graph, 4 tries",243,1,10,1,0,0
+"handwritten graph, 4 tries",244,1,12,3,0,0
+"handwritten graph, 4 tries",245,1,11,2,0,0
+"handwritten graph, 4 tries",246,1,9,0,0,0
+"handwritten graph, 4 tries",247,1,10,1,0,0
+"handwritten graph, 4 tries",248,1,9,0,0,0
+"handwritten graph, 4 tries",249,1,12,3,0,0
+"handwritten graph, 4 tries",250,1,10,1,0,0
+"handwritten graph, 4 tries",251,1,10,1,0,0
+"handwritten graph, 4 tries",252,1,10,1,0,0
+"handwritten graph, 4 tries",253,1,10,1,0,0
+"handwritten graph, 4 tries",254,1,9,0,0,0
+"handwritten graph, 4 tries",255,1,9,0,0,0
+"handwritten graph, 4 tries",256,1,9,0,0,0
+"handwritten graph, 4 tries",257,1,9,0,0,0
+"handwritten graph, 4 tries",258,1,10,1,0,0
+"handwritten graph, 4 tries",259,1,9,0,0,0
+"handwritten graph, 4 tries",260,1,9,0,0,0
+"handwritten graph, 4 tries",261,1,10,1,0,0
+"handwritten graph, 4 tries",262,1,9,0,0,0
+"handwritten graph, 4 tries",263,1,9,0,0,0
+"handwritten graph, 4 tries",264,1,12,3,0,0
+"handwritten graph, 4 tries",265,1,10,1,0,0
+"handwritten graph, 4 tries",266,1,11,2,0,0
+"handwritten graph, 4 tries",267,1,9,0,0,0
+"handwritten graph, 4 tries",268,1,9,0,0,0
+"handwritten graph, 4 tries",269,1,11,2,0,0
+"handwritten graph, 4 tries",270,1,10,1,0,0
+"handwritten graph, 4 tries",271,1,9,0,0,0
+"handwritten graph, 4 tries",272,1,10,1,0,0
+"handwritten graph, 4 tries",273,1,9,0,0,0
+"handwritten graph, 4 tries",274,1,10,1,0,0
+"handwritten graph, 4 tries",275,1,9,0,0,0
+"handwritten graph, 4 tries",276,1,10,1,0,0
+"handwritten graph, 4 tries",277,1,9,0,0,0
+"handwritten graph, 4 tries",278,1,9,0,0,0
+"handwritten graph, 4 tries",279,1,10,1,0,0
+"handwritten graph, 4 tries",280,1,9,0,0,0
+"handwritten graph, 4 tries",281,1,10,1,0,0
+"handwritten graph, 4 tries",282,1,9,0,0,0
+"handwritten graph, 4 tries",283,1,12,3,0,0
+"handwritten graph, 4 tries",284,1,9,0,0,0
+"handwritten graph, 4 tries",285,1,10,1,0,0
+"handwritten graph, 4 tries",286,1,9,0,0,0
+"handwritten graph, 4 tries",287,1,9,0,0,0
+"handwritten graph, 4 tries",288,1,10,1,0,0
+"handwritten graph, 4 tries",289,1,11,2,0,0
+"handwritten graph, 4 tries",290,1,10,1,0,0
+"handwritten graph, 4 tries",291,1,11,2,0,0
+"handwritten graph, 4 tries",292,1,10,1,0,0
+"handwritten graph, 4 tries",293,1,11,2,0,0
+"handwritten graph, 4 tries",294,1,10,1,0,0
+"handwritten graph, 4 tries",295,1,9,0,0,0
+"handwritten graph, 4 tries",296,1,9,0,0,0
+"handwritten graph, 4 tries",297,1,10,1,0,0
+"handwritten graph, 4 tries",298,1,10,1,0,0
+"handwritten graph, 4 tries",299,1,10,1,0,0
+"handwritten graph, 4 tries",300,1,11,2,0,0
+"handwritten graph, 4 tries",301,1,10,1,0,0
+"handwritten graph, 4 tries",302,1,9,0,0,0
+"handwritten graph, 4 tries",303,1,10,1,0,0
+"handwritten graph, 4 tries",304,1,10,1,0,0
+"handwritten graph, 4 tries",305,1,10,1,0,0
+"handwritten graph, 4 tries",306,1,9,0,0,0
+"handwritten graph, 4 tries",307,1,9,0,0,0
+"handwritten graph, 4 tries",308,1,10,1,0,0
+"handwritten graph, 4 tries",309,1,11,2,0,0
+"handwritten graph, 4 tries",310,1,9,0,0,0
+"handwritten graph, 4 tries",311,1,9,0,0,0
+"handwritten graph, 4 tries",312,1,11,2,0,0
+"handwritten graph, 4 tries",313,1,10,1,0,0
+"handwritten graph, 4 tries",314,1,11,2,0,0
+"handwritten graph, 4 tries",315,1,10,1,0,0
+"handwritten graph, 4 tries",316,1,10,1,0,0
+"handwritten graph, 4 tries",317,1,10,1,0,0
+"handwritten graph, 4 tries",318,1,11,2,0,0
+"handwritten graph, 4 tries",319,1,10,1,0,0
+"handwritten graph, 4 tries",320,1,9,0,0,0
+"handwritten graph, 4 tries",321,1,10,1,0,0
+"handwritten graph, 4 tries",322,1,9,0,0,0
+"handwritten graph, 4 tries",323,1,10,1,0,0
+"handwritten graph, 4 tries",324,1,10,1,0,0
+"handwritten graph, 4 tries",325,1,9,0,0,0
+"handwritten graph, 4 tries",326,1,11,2,0,0
+"handwritten graph, 4 tries",327,1,9,0,0,0
+"handwritten graph, 4 tries",328,1,10,1,0,0
+"handwritten graph, 4 tries",329,1,9,0,0,0
+"handwritten graph, 4 tries",330,1,9,0,0,0
+"handwritten graph, 4 tries",331,1,10,1,0,0
+"handwritten graph, 4 tries",332,1,9,0,0,0
+"handwritten graph, 4 tries",333,1,9,0,0,0
+"handwritten graph, 4 tries",334,1,12,3,0,0
+"handwritten graph, 4 tries",335,1,10,1,0,0
+"handwritten graph, 4 tries",336,1,11,2,0,0
+"handwritten graph, 4 tries",337,1,9,0,0,0
+"handwritten graph, 4 tries",338,1,10,1,0,0
+"handwritten graph, 4 tries",339,1,16,7,0,0
+"handwritten graph, 4 tries",340,1,9,0,0,0
+"handwritten graph, 4 tries",341,1,10,1,0,0
+"handwritten graph, 4 tries",342,1,10,1,0,0
+"handwritten graph, 4 tries",343,1,10,1,0,0
+"handwritten graph, 4 tries",344,1,10,1,0,0
+"handwritten graph, 4 tries",345,1,10,1,0,0
+"handwritten graph, 4 tries",346,1,10,1,0,0
+"handwritten graph, 4 tries",347,1,12,3,0,0
+"handwritten graph, 4 tries",348,1,9,0,0,0
+"handwritten graph, 4 tries",349,1,9,0,0,0
+"handwritten graph, 4 tries",350,1,13,4,0,0
+"handwritten graph, 4 tries",351,1,9,0,0,0
+"handwritten graph, 4 tries",352,1,9,0,0,0
+"handwritten graph, 4 tries",353,1,10,1,0,0
+"handwritten graph, 4 tries",354,1,10,1,0,0
+"handwritten graph, 4 tries",355,1,9,0,0,0
+"handwritten graph, 4 tries",356,1,9,0,0,0
+"handwritten graph, 4 tries",357,1,10,1,0,0
+"handwritten graph, 4 tries",358,1,9,0,0,0
+"handwritten graph, 4 tries",359,1,11,2,0,0
+"handwritten graph, 4 tries",360,1,12,3,0,0
+"handwritten graph, 4 tries",361,1,9,0,0,0
+"handwritten graph, 4 tries",362,1,10,1,0,0
+"handwritten graph, 4 tries",363,1,11,2,0,0
+"handwritten graph, 4 tries",364,1,12,3,0,0
+"handwritten graph, 4 tries",365,1,12,3,0,0
+"handwritten graph, 4 tries",366,1,9,0,0,0
+"handwritten graph, 4 tries",367,1,11,2,0,0
+"handwritten graph, 4 tries",368,1,12,3,0,0
+"handwritten graph, 4 tries",369,1,14,5,0,0
+"handwritten graph, 4 tries",370,1,10,1,0,0
+"handwritten graph, 4 tries",371,1,12,3,0,0
+"handwritten graph, 4 tries",372,1,9,0,0,0
+"handwritten graph, 4 tries",373,1,11,2,0,0
+"handwritten graph, 4 tries",374,1,10,1,0,0
+"handwritten graph, 4 tries",375,1,12,3,0,0
+"handwritten graph, 4 tries",376,1,12,3,0,0
+"handwritten graph, 4 tries",377,1,10,1,0,0
+"handwritten graph, 4 tries",378,1,9,0,0,0
+"handwritten graph, 4 tries",379,1,9,0,0,0
+"handwritten graph, 4 tries",380,1,9,0,0,0
+"handwritten graph, 4 tries",381,1,9,0,0,0
+"handwritten graph, 4 tries",382,1,10,1,0,0
+"handwritten graph, 4 tries",383,1,11,2,0,0
+"handwritten graph, 4 tries",384,1,9,0,0,0
+"handwritten graph, 4 tries",385,1,9,0,0,0
+"handwritten graph, 4 tries",386,1,9,0,0,0
+"handwritten graph, 4 tries",387,1,9,0,0,0
+"handwritten graph, 4 tries",388,1,10,1,0,0
+"handwritten graph, 4 tries",389,1,9,0,0,0
+"handwritten graph, 4 tries",390,1,10,1,0,0
+"handwritten graph, 4 tries",391,1,11,2,0,0
+"handwritten graph, 4 tries",392,1,10,1,0,0
+"handwritten graph, 4 tries",393,1,10,1,0,0
+"handwritten graph, 4 tries",394,1,9,0,0,0
+"handwritten graph, 4 tries",395,1,10,1,0,0
+"handwritten graph, 4 tries",396,1,9,0,0,0
+"handwritten graph, 4 tries",397,1,11,2,0,0
+"handwritten graph, 4 tries",398,1,10,1,0,0
+"handwritten graph, 4 tries",399,1,10,1,0,0
+random,0,1,27,3,15,0
+random,1,1,42,3,30,0
+random,2,1,40,11,20,0
+random,3,1,42,6,27,0
+random,4,1,39,9,21,0
+random,5,1,69,18,42,0
+random,6,1,48,15,24,0
+random,7,1,38,9,20,0
+random,8,1,31,8,14,0
+random,9,1,47,7,31,0
+random,10,1,82,11,62,0
+random,11,1,42,9,24,0
+random,12,1,38,3,26,0
+random,13,1,29,7,13,0
+random,14,1,37,11,17,0
+random,15,1,32,8,15,0
+random,16,1,35,13,13,0
+random,17,1,40,12,19,0
+random,18,1,21,3,9,0
+random,19,1,30,4,17,0
+random,20,1,49,16,24,0
+random,21,1,29,2,18,0
+random,22,1,22,7,6,0
+random,23,1,45,10,26,0
+random,24,1,44,9,26,0
+random,25,1,65,13,43,0
+random,26,1,28,2,17,0
+random,27,1,43,7,27,0
+random,28,1,35,9,17,0
+random,29,1,36,11,16,0
+random,30,1,35,15,11,0
+random,31,1,34,6,19,0
+random,32,1,30,2,19,0
+random,33,1,59,7,43,0
+random,34,1,29,8,12,0
+random,35,1,47,11,27,0
+random,36,1,30,7,14,0
+random,37,1,35,8,18,0
+random,38,1,38,12,17,0
+random,39,1,30,5,16,0
+random,40,1,21,3,9,0
+random,41,1,46,8,29,0
+random,42,1,44,8,27,0
+random,43,1,16,1,6,0
+random,44,1,19,1,9,0
+random,45,1,47,15,23,0
+random,46,1,58,0,49,0
+random,47,1,47,6,32,0
+random,48,1,29,9,11,0
+random,49,1,45,10,26,0
+random,50,1,31,9,13,0
+random,51,1,37,13,15,0
+random,52,1,38,5,24,0
+random,53,1,50,7,34,0
+random,54,1,44,12,23,0
+random,55,1,45,13,23,0
+random,56,1,46,11,26,0
+random,57,1,25,6,10,0
+random,58,1,34,5,20,0
+random,59,1,36,16,11,0
+random,60,1,36,13,14,0
+random,61,1,18,1,8,0
+random,62,1,39,9,21,0
+random,63,1,42,9,24,0
+random,64,1,40,9,22,0
+random,65,1,39,6,24,0
+random,66,1,32,5,18,0
+random,67,1,26,5,12,0
+random,68,1,22,4,9,0
+random,69,1,50,7,34,0
+random,70,1,31,7,15,0
+random,71,1,44,11,24,0
+random,72,1,23,2,12,0
+random,73,1,34,4,21,0
+random,74,1,21,5,7,0
+random,75,1,44,11,24,0
+random,76,1,26,4,13,0
+random,77,1,32,4,19,0
+random,78,1,41,9,23,0
+random,79,1,32,7,16,0
+random,80,1,65,10,46,0
+random,81,1,28,10,9,0
+random,82,1,57,13,35,0
+random,83,1,42,13,20,0
+random,84,1,27,3,15,0
+random,85,1,64,10,45,0
+random,86,1,32,8,15,0
+random,87,1,55,15,31,0
+random,88,1,35,6,20,0
+random,89,1,57,16,32,0
+random,90,1,59,12,38,0
+random,91,1,60,15,36,0
+random,92,1,92,11,72,0
+random,93,1,33,7,17,0
+random,94,1,29,5,15,0
+random,95,1,72,15,48,0
+random,96,1,59,8,42,0
+random,97,1,31,5,17,0
+random,98,1,61,11,41,0
+random,99,1,27,7,11,0
+random,100,1,22,2,11,0
+random,101,1,59,11,39,0
+random,102,1,52,9,34,0
+random,103,1,33,6,18,0
+random,104,1,40,12,19,0
+random,105,1,48,4,35,0
+random,106,1,53,9,35,0
+random,107,1,36,11,16,0
+random,108,1,24,6,9,0
+random,109,1,42,10,23,0
+random,110,1,46,14,23,0
+random,111,1,40,8,23,0
+random,112,1,25,6,10,0
+random,113,1,25,2,14,0
+random,114,1,74,14,51,0
+random,115,1,50,16,25,0
+random,116,1,28,3,16,0
+random,117,1,34,13,12,0
+random,118,1,32,8,15,0
+random,119,1,62,11,42,0
+random,120,1,46,16,21,0
+random,121,1,26,4,13,0
+random,122,1,39,8,22,0
+random,123,1,37,8,20,0
+random,124,1,47,7,31,0
+random,125,1,20,3,8,0
+random,126,1,47,8,30,0
+random,127,1,30,7,14,0
+random,128,1,42,12,21,0
+random,129,1,21,7,5,0
+random,130,1,21,5,7,0
+random,131,1,25,5,11,0
+random,132,1,39,7,23,0
+random,133,1,29,12,8,0
+random,134,1,36,7,20,0
+random,135,1,57,23,25,0
+random,136,1,56,13,34,0
+random,137,1,58,13,36,0
+random,138,1,29,3,17,0
+random,139,1,33,8,16,0
+random,140,1,31,5,17,0
+random,141,1,56,13,34,0
+random,142,1,22,5,8,0
+random,143,1,66,13,44,0
+random,144,1,30,7,14,0
+random,145,1,26,4,13,0
+random,146,1,33,7,17,0
+random,147,1,27,7,11,0
+random,148,1,44,8,27,0
+random,149,1,52,8,35,0
+random,150,1,28,7,12,0
+random,151,1,59,16,34,0
+random,152,1,40,3,28,0
+random,153,1,37,8,20,0
+random,154,1,33,11,13,0
+random,155,1,60,12,39,0
+random,156,1,41,5,27,0
+random,157,1,27,8,10,0
+random,158,1,41,6,26,0
+random,159,1,19,2,8,0
+random,160,1,24,7,8,0
+random,161,1,34,8,17,0
+random,162,1,45,12,24,0
+random,163,1,49,15,25,0
+random,164,1,72,20,43,0
+random,165,1,34,3,22,0
+random,166,1,19,6,4,0
+random,167,1,39,6,24,0
+random,168,1,29,10,10,0
+random,169,1,62,12,41,0
+random,170,1,44,9,26,0
+random,171,1,38,6,23,0
+random,172,1,24,7,8,0
+random,173,1,27,3,15,0
+random,174,1,32,8,15,0
+random,175,1,29,4,16,0
+random,176,1,49,14,26,0
+random,177,1,57,7,41,0
+random,178,1,27,8,10,0
+random,179,1,43,12,22,0
+random,180,1,22,6,7,0
+random,181,1,30,8,13,0
+random,182,1,39,7,23,0
+random,183,1,34,12,13,0
+random,184,1,39,7,23,0
+random,185,1,50,10,31,0
+random,186,1,62,13,40,0
+random,187,1,38,11,18,0
+random,188,1,25,8,8,0
+random,189,1,32,5,18,0
+random,190,1,26,11,6,0
+random,191,1,23,5,9,0
+random,192,1,28,3,16,0
+random,193,1,36,9,18,0
+random,194,1,26,7,10,0
+random,195,1,56,5,42,0
+random,196,1,23,6,8,0
+random,197,1,33,12,12,0
+random,198,1,28,7,12,0
+random,199,1,24,2,13,0
+random,200,1,60,16,35,0
+random,201,1,44,7,28,0
+random,202,1,57,14,34,0
+random,203,1,40,12,19,0
+random,204,1,48,8,31,0
+random,205,1,36,10,17,0
+random,206,1,34,8,17,0
+random,207,1,46,7,30,0
+random,208,1,52,10,33,0
+random,209,1,63,8,46,0
+random,210,1,42,5,28,0
+random,211,1,88,15,64,0
+random,212,1,17,4,4,0
+random,213,1,46,12,25,0
+random,214,1,52,8,35,0
+random,215,1,30,6,15,0
+random,216,1,125,17,99,0
+random,217,1,76,16,51,0
+random,218,1,37,8,20,0
+random,219,1,37,9,19,0
+random,220,1,43,10,24,0
+random,221,1,51,8,34,0
+random,222,1,31,11,11,0
+random,223,1,45,9,27,0
+random,224,1,44,8,27,0
+random,225,1,47,13,25,0
+random,226,1,27,6,12,0
+random,227,1,24,4,11,0
+random,228,1,49,16,24,0
+random,229,1,61,7,45,0
+random,230,1,30,8,13,0
+random,231,1,30,8,13,0
+random,232,1,72,8,55,0
+random,233,1,30,8,13,0
+random,234,1,56,15,32,0
+random,235,1,18,3,6,0
+random,236,1,50,10,31,0
+random,237,1,28,10,9,0
+random,238,1,32,12,11,0
+random,239,1,27,9,9,0
+random,240,1,24,10,5,0
+random,241,1,27,7,11,0
+random,242,1,23,9,5,0
+random,243,1,66,19,38,0
+random,244,1,56,17,30,0
+random,245,1,64,13,42,0
+random,246,1,27,2,16,0
+random,247,1,60,11,40,0
+random,248,1,31,8,14,0
+random,249,1,22,7,6,0
+random,250,1,50,7,34,0
+random,251,1,39,7,23,0
+random,252,1,25,6,10,0
+random,253,1,24,3,12,0
+random,254,1,49,6,34,0
+random,255,1,43,5,29,0
+random,256,1,32,5,18,0
+random,257,1,46,11,26,0
+random,258,1,31,8,14,0
+random,259,1,50,9,32,0
+random,260,1,41,12,20,0
+random,261,1,42,9,24,0
+random,262,1,25,4,12,0
+random,263,1,57,7,41,0
+random,264,1,57,10,38,0
+random,265,1,23,7,7,0
+random,266,1,31,4,18,0
+random,267,1,33,12,12,0
+random,268,1,37,5,23,0
+random,269,1,39,9,21,0
+random,270,1,26,2,15,0
+random,271,1,35,2,24,0
+random,272,1,40,16,15,0
+random,273,1,33,10,14,0
+random,274,1,49,22,18,0
+random,275,1,39,12,18,0
+random,276,1,60,11,40,0
+random,277,1,59,8,42,0
+random,278,1,29,7,13,0
+random,279,1,47,8,30,0
+random,280,1,22,7,6,0
+random,281,1,41,6,26,0
+random,282,1,53,9,35,0
+random,283,1,38,6,23,0
+random,284,1,20,4,7,0
+random,285,1,34,8,17,0
+random,286,1,28,8,11,0
+random,287,1,33,5,19,0
+random,288,1,95,10,76,0
+random,289,1,44,7,28,0
+random,290,1,53,12,32,0
+random,291,1,70,15,46,0
+random,292,1,42,12,21,0
+random,293,1,43,12,22,0
+random,294,1,35,5,21,0
+random,295,1,21,3,9,0
+random,296,1,65,11,45,0
+random,297,1,41,9,23,0
+random,298,1,31,5,17,0
+random,299,1,38,5,24,0
+random,300,1,31,5,17,0
+random,301,1,57,10,38,0
+random,302,1,35,6,20,0
+random,303,1,36,7,20,0
+random,304,1,31,7,15,0
+random,305,1,50,11,30,0
+random,306,1,50,17,24,0
+random,307,1,25,2,14,0
+random,308,1,56,10,37,0
+random,309,1,48,10,29,0
+random,310,1,57,10,38,0
+random,311,1,25,2,14,0
+random,312,1,34,4,21,0
+random,313,1,26,3,14,0
+random,314,1,79,10,60,0
+random,315,1,48,11,28,0
+random,316,1,92,14,69,0
+random,317,1,50,14,27,0
+random,318,1,59,10,40,0
+random,319,1,52,17,26,0
+random,320,1,37,6,22,0
+random,321,1,43,7,27,0
+random,322,1,37,5,23,0
+random,323,1,31,9,13,0
+random,324,1,48,16,23,0
+random,325,1,51,11,31,0
+random,326,1,48,9,30,0
+random,327,1,20,8,3,0
+random,328,1,63,10,44,0
+random,329,1,40,7,24,0
+random,330,1,33,10,14,0
+random,331,1,83,9,65,0
+random,332,1,23,3,11,0
+random,333,1,32,12,11,0
+random,334,1,37,14,14,0
+random,335,1,75,16,50,0
+random,336,1,34,8,17,0
+random,337,1,24,7,8,0
+random,338,1,30,6,15,0
+random,339,1,43,10,24,0
+random,340,1,25,3,13,0
+random,341,1,31,8,14,0
+random,342,1,52,8,35,0
+random,343,1,29,7,13,0
+random,344,1,38,9,20,0
+random,345,1,56,16,31,0
+random,346,1,25,6,10,0
+random,347,1,40,10,21,0
+random,348,1,55,12,34,0
+random,349,1,46,11,26,0
+random,350,1,69,8,52,0
+random,351,1,49,3,37,0
+random,352,1,18,5,4,0
+random,353,1,60,25,26,0
+random,354,1,51,3,39,0
+random,355,1,55,5,41,0
+random,356,1,22,6,7,0
+random,357,1,72,11,52,0
+random,358,1,39,8,22,0
+random,359,1,41,11,21,0
+random,360,1,21,5,7,0
+random,361,1,29,8,12,0
+random,362,1,30,11,10,0
+random,363,1,86,13,64,0
+random,364,1,40,6,25,0
+random,365,1,36,6,21,0
+random,366,1,47,12,26,0
+random,367,1,45,18,18,0
+random,368,1,23,5,9,0
+random,369,1,55,13,33,0
+random,370,1,34,7,18,0
+random,371,1,35,7,19,0
+random,372,1,48,9,30,0
+random,373,1,29,4,16,0
+random,374,1,38,16,13,0
+random,375,1,34,6,19,0
+random,376,1,34,13,12,0
+random,377,1,18,3,6,0
+random,378,1,25,7,9,0
+random,379,1,48,11,28,0
+random,380,1,21,6,6,0
+random,381,1,77,10,58,0
+random,382,1,70,17,44,0
+random,383,1,32,5,18,0
+random,384,1,24,4,11,0
+random,385,1,25,5,11,0
+random,386,1,29,2,18,0
+random,387,1,38,4,25,0
+random,388,1,40,8,23,0
+random,389,1,33,9,15,0
+random,390,1,27,3,15,0
+random,391,1,35,7,19,0
+random,392,1,46,5,32,0
+random,393,1,39,7,23,0
+random,394,1,36,14,13,0
+random,395,1,26,7,10,0
+random,396,1,24,7,8,0
+random,397,1,49,9,31,0
+random,398,1,33,6,18,0
+random,399,1,25,6,10,0
+"random, knows the order",0,1,12,3,0,0
+"random, knows the order",1,1,15,6,0,0
+"random, knows the order",2,1,18,9,0,0
+"random, knows the order",3,1,15,6,0,0
+"random, knows the order",4,1,22,13,0,0
+"random, knows the order",5,1,21,12,0,0
+"random, knows the order",6,1,25,16,0,0
+"random, knows the order",7,1,17,8,0,0
+"random, knows the order",8,1,20,11,0,0
+"random, knows the order",9,1,16,7,0,0
+"random, knows the order",10,1,19,10,0,0
+"random, knows the order",11,1,14,5,0,0
+"random, knows the order",12,1,13,4,0,0
+"random, knows the order",13,1,16,7,0,0
+"random, knows the order",14,1,19,10,0,0
+"random, knows the order",15,1,19,10,0,0
+"random, knows the order",16,1,14,5,0,0
+"random, knows the order",17,1,14,5,0,0
+"random, knows the order",18,1,16,7,0,0
+"random, knows the order",19,1,13,4,0,0
+"random, knows the order",20,1,13,4,0,0
+"random, knows the order",21,1,16,7,0,0
+"random, knows the order",22,1,26,17,0,0
+"random, knows the order",23,1,15,6,0,0
+"random, knows the order",24,1,12,3,0,0
+"random, knows the order",25,1,24,15,0,0
+"random, knows the order",26,1,21,12,0,0
+"random, knows the order",27,1,17,8,0,0
+"random, knows the order",28,1,18,9,0,0
+"random, knows the order",29,1,21,12,0,0
+"random, knows the order",30,1,16,7,0,0
+"random, knows the order",31,1,14,5,0,0
+"random, knows the order",32,1,12,3,0,0
+"random, knows the order",33,1,17,8,0,0
+"random, knows the order",34,1,16,7,0,0
+"random, knows the order",35,1,13,4,0,0
+"random, knows the order",36,1,18,9,0,0
+"random, knows the order",37,1,12,3,0,0
+"random, knows the order",38,1,18,9,0,0
+"random, knows the order",39,1,30,21,0,0
+"random, knows the order",40,1,16,7,0,0
+"random, knows the order",41,1,16,7,0,0
+"random, knows the order",42,1,17,8,0,0
+"random, knows the order",43,1,12,3,0,0
+"random, knows the order",44,1,20,11,0,0
+"random, knows the order",45,1,21,12,0,0
+"random, knows the order",46,1,14,5,0,0
+"random, knows the order",47,1,16,7,0,0
+"random, knows the order",48,1,20,11,0,0
+"random, knows the order",49,1,17,8,0,0
+"random, knows the order",50,1,20,11,0,0
+"random, knows the order",51,1,23,14,0,0
+"random, knows the order",52,1,26,17,0,0
+"random, knows the order",53,1,19,10,0,0
+"random, knows the order",54,1,16,7,0,0
+"random, knows the order",55,1,16,7,0,0
+"random, knows the order",56,1,18,9,0,0
+"random, knows the order",57,1,23,14,0,0
+"random, knows the order",58,1,18,9,0,0
+"random, knows the order",59,1,16,7,0,0
+"random, knows the order",60,1,24,15,0,0
+"random, knows the order",61,1,15,6,0,0
+"random, knows the order",62,1,11,2,0,0
+"random, knows the order",63,1,23,14,0,0
+"random, knows the order",64,1,20,11,0,0
+"random, knows the order",65,1,14,5,0,0
+"random, knows the order",66,1,18,9,0,0
+"random, knows the order",67,1,14,5,0,0
+"random, knows the order",68,1,14,5,0,0
+"random, knows the order",69,1,21,12,0,0
+"random, knows the order",70,1,12,3,0,0
+"random, knows the order",71,1,17,8,0,0
+"random, knows the order",72,1,14,5,0,0
+"random, knows the order",73,1,17,8,0,0
+"random, knows the order",74,1,13,4,0,0
+"random, knows the order",75,1,18,9,0,0
+"random, knows the order",76,1,13,4,0,0
+"random, knows the order",77,1,12,3,0,0
+"random, knows the order",78,1,18,9,0,0
+"random, knows the order",79,1,21,12,0,0
+"random, knows the order",80,1,20,11,0,0
+"random, knows the order",81,1,14,5,0,0
+"random, knows the order",82,1,21,12,0,0
+"random, knows the order",83,1,21,12,0,0
+"random, knows the order",84,1,16,7,0,0
+"random, knows the order",85,1,19,10,0,0
+"random, knows the order",86,1,25,16,0,0
+"random, knows the order",87,1,21,12,0,0
+"random, knows the order",88,1,19,10,0,0
+"random, knows the order",89,1,20,11,0,0
+"random, knows the order",90,1,17,8,0,0
+"random, knows the order",91,1,24,15,0,0
+"random, knows the order",92,1,19,10,0,0
+"random, knows the order",93,1,25,16,0,0
+"random, knows the order",94,1,22,13,0,0
+"random, knows the order",95,1,26,17,0,0
+"random, knows the order",96,1,18,9,0,0
+"random, knows the order",97,1,13,4,0,0
+"random, knows the order",98,1,26,17,0,0
+"random, knows the order",99,1,22,13,0,0
+"random, knows the order",100,1,16,7,0,0
+"random, knows the order",101,1,16,7,0,0
+"random, knows the order",102,1,22,13,0,0
+"random, knows the order",103,1,21,12,0,0
+"random, knows the order",104,1,26,17,0,0
+"random, knows the order",105,1,13,4,0,0
+"random, knows the order",106,1,14,5,0,0
+"random, knows the order",107,1,26,17,0,0
+"random, knows the order",108,1,14,5,0,0
+"random, knows the order",109,1,14,5,0,0
+"random, knows the order",110,1,18,9,0,0
+"random, knows the order",111,1,32,23,0,0
+"random, knows the order",112,1,13,4,0,0
+"random, knows the order",113,1,12,3,0,0
+"random, knows the order",114,1,12,3,0,0
+"random, knows the order",115,1,18,9,0,0
+"random, knows the order",116,1,17,8,0,0
+"random, knows the order",117,1,20,11,0,0
+"random, knows the order",118,1,20,11,0,0
+"random, knows the order",119,1,23,14,0,0
+"random, knows the order",120,1,19,10,0,0
+"random, knows the order",121,1,14,5,0,0
+"random, knows the order",122,1,17,8,0,0
+"random, knows the order",123,1,19,10,0,0
+"random, knows the order",124,1,15,6,0,0
+"random, knows the order",125,1,13,4,0,0
+"random, knows the order",126,1,22,13,0,0
+"random, knows the order",127,1,15,6,0,0
+"random, knows the order",128,1,25,16,0,0
+"random, knows the order",129,1,12,3,0,0
+"random, knows the order",130,1,17,8,0,0
+"random, knows the order",131,1,12,3,0,0
+"random, knows the order",132,1,16,7,0,0
+"random, knows the order",133,1,15,6,0,0
+"random, knows the order",134,1,13,4,0,0
+"random, knows the order",135,1,20,11,0,0
+"random, knows the order",136,1,25,16,0,0
+"random, knows the order",137,1,19,10,0,0
+"random, knows the order",138,1,18,9,0,0
+"random, knows the order",139,1,19,10,0,0
+"random, knows the order",140,1,13,4,0,0
+"random, knows the order",141,1,14,5,0,0
+"random, knows the order",142,1,15,6,0,0
+"random, knows the order",143,1,14,5,0,0
+"random, knows the order",144,1,19,10,0,0
+"random, knows the order",145,1,12,3,0,0
+"random, knows the order",146,1,12,3,0,0
+"random, knows the order",147,1,16,7,0,0
+"random, knows the order",148,1,19,10,0,0
+"random, knows the order",149,1,20,11,0,0
+"random, knows the order",150,1,20,11,0,0
+"random, knows the order",151,1,26,17,0,0
+"random, knows the order",152,1,23,14,0,0
+"random, knows the order",153,1,18,9,0,0
+"random, knows the order",154,1,26,17,0,0
+"random, knows the order",155,1,19,10,0,0
+"random, knows the order",156,1,18,9,0,0
+"random, knows the order",157,1,16,7,0,0
+"random, knows the order",158,1,16,7,0,0
+"random, knows the order",159,1,16,7,0,0
+"random, knows the order",160,1,18,9,0,0
+"random, knows the order",161,1,21,12,0,0
+"random, knows the order",162,1,20,11,0,0
+"random, knows the order",163,1,15,6,0,0
+"random, knows the order",164,1,25,16,0,0
+"random, knows the order",165,1,16,7,0,0
+"random, knows the order",166,1,16,7,0,0
+"random, knows the order",167,1,18,9,0,0
+"random, knows the order",168,1,17,8,0,0
+"random, knows the order",169,1,16,7,0,0
+"random, knows the order",170,1,14,5,0,0
+"random, knows the order",171,1,24,15,0,0
+"random, knows the order",172,1,11,2,0,0
+"random, knows the order",173,1,21,12,0,0
+"random, knows the order",174,1,21,12,0,0
+"random, knows the order",175,1,11,2,0,0
+"random, knows the order",176,1,16,7,0,0
+"random, knows the order",177,1,12,3,0,0
+"random, knows the order",178,1,14,5,0,0
+"random, knows the order",179,1,20,11,0,0
+"random, knows the order",180,1,17,8,0,0
+"random, knows the order",181,1,21,12,0,0
+"random, knows the order",182,1,17,8,0,0
+"random, knows the order",183,1,27,18,0,0
+"random, knows the order",184,1,18,9,0,0
+"random, knows the order",185,1,21,12,0,0
+"random, knows the order",186,1,18,9,0,0
+"random, knows the order",187,1,21,12,0,0
+"random, knows the order",188,1,18,9,0,0
+"random, knows the order",189,1,12,3,0,0
+"random, knows the order",190,1,18,9,0,0
+"random, knows the order",191,1,16,7,0,0
+"random, knows the order",192,1,12,3,0,0
+"random, knows the order",193,1,17,8,0,0
+"random, knows the order",194,1,17,8,0,0
+"random, knows the order",195,1,19,10,0,0
+"random, knows the order",196,1,20,11,0,0
+"random, knows the order",197,1,30,21,0,0
+"random, knows the order",198,1,23,14,0,0
+"random, knows the order",199,1,12,3,0,0
+"random, knows the order",200,1,23,14,0,0
+"random, knows the order",201,1,19,10,0,0
+"random, knows the order",202,1,19,10,0,0
+"random, knows the order",203,1,17,8,0,0
+"random, knows the order",204,1,12,3,0,0
+"random, knows the order",205,1,24,15,0,0
+"random, knows the order",206,1,19,10,0,0
+"random, knows the order",207,1,18,9,0,0
+"random, knows the order",208,1,13,4,0,0
+"random, knows the order",209,1,17,8,0,0
+"random, knows the order",210,1,30,21,0,0
+"random, knows the order",211,1,29,20,0,0
+"random, knows the order",212,1,15,6,0,0
+"random, knows the order",213,1,14,5,0,0
+"random, knows the order",214,1,19,10,0,0
+"random, knows the order",215,1,17,8,0,0
+"random, knows the order",216,1,13,4,0,0
+"random, knows the order",217,1,18,9,0,0
+"random, knows the order",218,1,19,10,0,0
+"random, knows the order",219,1,14,5,0,0
+"random, knows the order",220,1,22,13,0,0
+"random, knows the order",221,1,14,5,0,0
+"random, knows the order",222,1,20,11,0,0
+"random, knows the order",223,1,15,6,0,0
+"random, knows the order",224,1,18,9,0,0
+"random, knows the order",225,1,23,14,0,0
+"random, knows the order",226,1,21,12,0,0
+"random, knows the order",227,1,15,6,0,0
+"random, knows the order",228,1,20,11,0,0
+"random, knows the order",229,1,25,16,0,0
+"random, knows the order",230,1,14,5,0,0
+"random, knows the order",231,1,22,13,0,0
+"random, knows the order",232,1,20,11,0,0
+"random, knows the order",233,1,21,12,0,0
+"random, knows the order",234,1,24,15,0,0
+"random, knows the order",235,1,18,9,0,0
+"random, knows the order",236,1,16,7,0,0
+"random, knows the order",237,1,25,16,0,0
+"random, knows the order",238,1,19,10,0,0
+"random, knows the order",239,1,14,5,0,0
+"random, knows the order",240,1,12,3,0,0
+"random, knows the order",241,1,19,10,0,0
+"random, knows the order",242,1,20,11,0,0
+"random, knows the order",243,1,28,19,0,0
+"random, knows the order",244,1,17,8,0,0
+"random, knows the order",245,1,18,9,0,0
+"random, knows the order",246,1,16,7,0,0
+"random, knows the order",247,1,16,7,0,0
+"random, knows the order",248,1,16,7,0,0
+"random, knows the order",249,1,13,4,0,0
+"random, knows the order",250,1,14,5,0,0
+"random, knows the order",251,1,15,6,0,0
+"random, knows the order",252,1,12,3,0,0
+"random, knows the order",253,1,12,3,0,0
+"random, knows the order",254,1,14,5,0,0
+"random, knows the order",255,1,20,11,0,0
+"random, knows the order",256,1,16,7,0,0
+"random, knows the order",257,1,15,6,0,0
+"random, knows the order",258,1,19,10,0,0
+"random, knows the order",259,1,22,13,0,0
+"random, knows the order",260,1,17,8,0,0
+"random, knows the order",261,1,23,14,0,0
+"random, knows the order",262,1,16,7,0,0
+"random, knows the order",263,1,21,12,0,0
+"random, knows the order",264,1,17,8,0,0
+"random, knows the order",265,1,14,5,0,0
+"random, knows the order",266,1,13,4,0,0
+"random, knows the order",267,1,17,8,0,0
+"random, knows the order",268,1,13,4,0,0
+"random, knows the order",269,1,24,15,0,0
+"random, knows the order",270,1,20,11,0,0
+"random, knows the order",271,1,14,5,0,0
+"random, knows the order",272,1,31,22,0,0
+"random, knows the order",273,1,19,10,0,0
+"random, knows the order",274,1,25,16,0,0
+"random, knows the order",275,1,20,11,0,0
+"random, knows the order",276,1,12,3,0,0
+"random, knows the order",277,1,18,9,0,0
+"random, knows the order",278,1,17,8,0,0
+"random, knows the order",279,1,15,6,0,0
+"random, knows the order",280,1,12,3,0,0
+"random, knows the order",281,1,15,6,0,0
+"random, knows the order",282,1,23,14,0,0
+"random, knows the order",283,1,16,7,0,0
+"random, knows the order",284,1,17,8,0,0
+"random, knows the order",285,1,14,5,0,0
+"random, knows the order",286,1,16,7,0,0
+"random, knows the order",287,1,14,5,0,0
+"random, knows the order",288,1,23,14,0,0
+"random, knows the order",289,1,14,5,0,0
+"random, knows the order",290,1,38,29,0,0
+"random, knows the order",291,1,21,12,0,0
+"random, knows the order",292,1,19,10,0,0
+"random, knows the order",293,1,18,9,0,0
+"random, knows the order",294,1,15,6,0,0
+"random, knows the order",295,1,18,9,0,0
+"random, knows the order",296,1,25,16,0,0
+"random, knows the order",297,1,18,9,0,0
+"random, knows the order",298,1,13,4,0,0
+"random, knows the order",299,1,12,3,0,0
+"random, knows the order",300,1,18,9,0,0
+"random, knows the order",301,1,16,7,0,0
+"random, knows the order",302,1,20,11,0,0
+"random, knows the order",303,1,19,10,0,0
+"random, knows the order",304,1,22,13,0,0
+"random, knows the order",305,1,15,6,0,0
+"random, knows the order",306,1,22,13,0,0
+"random, knows the order",307,1,20,11,0,0
+"random, knows the order",308,1,17,8,0,0
+"random, knows the order",309,1,31,22,0,0
+"random, knows the order",310,1,14,5,0,0
+"random, knows the order",311,1,14,5,0,0
+"random, knows the order",312,1,14,5,0,0
+"random, knows the order",313,1,17,8,0,0
+"random, knows the order",314,1,15,6,0,0
+"random, knows the order",315,1,19,10,0,0
+"random, knows the order",316,1,21,12,0,0
+"random, knows the order",317,1,22,13,0,0
+"random, knows the order",318,1,19,10,0,0
+"random, knows the order",319,1,19,10,0,0
+"random, knows the order",320,1,25,16,0,0
+"random, knows the order",321,1,15,6,0,0
+"random, knows the order",322,1,14,5,0,0
+"random, knows the order",323,1,26,17,0,0
+"random, knows the order",324,1,18,9,0,0
+"random, knows the order",325,1,15,6,0,0
+"random, knows the order",326,1,24,15,0,0
+"random, knows the order",327,1,17,8,0,0
+"random, knows the order",328,1,18,9,0,0
+"random, knows the order",329,1,16,7,0,0
+"random, knows the order",330,1,21,12,0,0
+"random, knows the order",331,1,17,8,0,0
+"random, knows the order",332,1,20,11,0,0
+"random, knows the order",333,1,20,11,0,0
+"random, knows the order",334,1,19,10,0,0
+"random, knows the order",335,1,22,13,0,0
+"random, knows the order",336,1,17,8,0,0
+"random, knows the order",337,1,16,7,0,0
+"random, knows the order",338,1,21,12,0,0
+"random, knows the order",339,1,24,15,0,0
+"random, knows the order",340,1,22,13,0,0
+"random, knows the order",341,1,21,12,0,0
+"random, knows the order",342,1,25,16,0,0
+"random, knows the order",343,1,15,6,0,0
+"random, knows the order",344,1,21,12,0,0
+"random, knows the order",345,1,14,5,0,0
+"random, knows the order",346,1,16,7,0,0
+"random, knows the order",347,1,17,8,0,0
+"random, knows the order",348,1,16,7,0,0
+"random, knows the order",349,1,16,7,0,0
+"random, knows the order",350,1,18,9,0,0
+"random, knows the order",351,1,13,4,0,0
+"random, knows the order",352,1,17,8,0,0
+"random, knows the order",353,1,27,18,0,0
+"random, knows the order",354,1,15,6,0,0
+"random, knows the order",355,1,15,6,0,0
+"random, knows the order",356,1,22,13,0,0
+"random, knows the order",357,1,19,10,0,0
+"random, knows the order",358,1,16,7,0,0
+"random, knows the order",359,1,17,8,0,0
+"random, knows the order",360,1,18,9,0,0
+"random, knows the order",361,1,14,5,0,0
+"random, knows the order",362,1,20,11,0,0
+"random, knows the order",363,1,24,15,0,0
+"random, knows the order",364,1,23,14,0,0
+"random, knows the order",365,1,20,11,0,0
+"random, knows the order",366,1,22,13,0,0
+"random, knows the order",367,1,30,21,0,0
+"random, knows the order",368,1,10,1,0,0
+"random, knows the order",369,1,18,9,0,0
+"random, knows the order",370,1,22,13,0,0
+"random, knows the order",371,1,15,6,0,0
+"random, knows the order",372,1,15,6,0,0
+"random, knows the order",373,1,12,3,0,0
+"random, knows the order",374,1,11,2,0,0
+"random, knows the order",375,1,14,5,0,0
+"random, knows the order",376,1,19,10,0,0
+"random, knows the order",377,1,16,7,0,0
+"random, knows the order",378,1,18,9,0,0
+"random, knows the order",379,1,22,13,0,0
+"random, knows the order",380,1,13,4,0,0
+"random, knows the order",381,1,25,16,0,0
+"random, knows the order",382,1,32,23,0,0
+"random, knows the order",383,1,23,14,0,0
+"random, knows the order",384,1,12,3,0,0
+"random, knows the order",385,1,17,8,0,0
+"random, knows the order",386,1,13,4,0,0
+"random, knows the order",387,1,15,6,0,0
+"random, knows the order",388,1,17,8,0,0
+"random, knows the order",389,1,13,4,0,0
+"random, knows the order",390,1,12,3,0,0
+"random, knows the order",391,1,20,11,0,0
+"random, knows the order",392,1,22,13,0,0
+"random, knows the order",393,1,17,8,0,0
+"random, knows the order",394,1,25,16,0,0
+"random, knows the order",395,1,17,8,0,0
+"random, knows the order",396,1,16,7,0,0
+"random, knows the order",397,1,15,6,0,0
+"random, knows the order",398,1,16,7,0,0
+"random, knows the order",399,1,15,6,0,0
+"field, order given",0,1,9,0,0,0
+"field, order given",1,1,10,1,0,0
+"field, order given",2,1,11,2,0,0
+"field, order given",3,1,10,1,0,0
+"field, order given",4,1,10,1,0,0
+"field, order given",5,1,13,4,0,0
+"field, order given",6,1,9,0,0,0
+"field, order given",7,1,10,1,0,0
+"field, order given",8,1,10,1,0,0
+"field, order given",9,1,12,2,0,1
+"field, order given",10,1,9,0,0,0
+"field, order given",11,1,10,0,0,1
+"field, order given",12,1,10,1,0,0
+"field, order given",13,1,9,0,0,0
+"field, order given",14,1,10,1,0,0
+"field, order given",15,1,9,0,0,0
+"field, order given",16,1,12,3,0,0
+"field, order given",17,1,10,1,0,0
+"field, order given",18,1,9,0,0,0
+"field, order given",19,1,10,1,0,0
+"field, order given",20,1,10,1,0,0
+"field, order given",21,1,11,2,0,0
+"field, order given",22,1,11,2,0,0
+"field, order given",23,1,10,1,0,0
+"field, order given",24,1,9,0,0,0
+"field, order given",25,1,12,3,0,0
+"field, order given",26,1,9,0,0,0
+"field, order given",27,1,9,0,0,0
+"field, order given",28,1,10,1,0,0
+"field, order given",29,1,11,2,0,0
+"field, order given",30,1,10,1,0,0
+"field, order given",31,1,10,1,0,0
+"field, order given",32,1,9,0,0,0
+"field, order given",33,1,10,1,0,0
+"field, order given",34,1,10,1,0,0
+"field, order given",35,1,12,3,0,0
+"field, order given",36,1,9,0,0,0
+"field, order given",37,1,9,0,0,0
+"field, order given",38,1,9,0,0,0
+"field, order given",39,1,11,2,0,0
+"field, order given",40,1,9,0,0,0
+"field, order given",41,1,10,1,0,0
+"field, order given",42,1,9,0,0,0
+"field, order given",43,1,10,1,0,0
+"field, order given",44,1,9,0,0,0
+"field, order given",45,1,11,2,0,0
+"field, order given",46,1,10,1,0,0
+"field, order given",47,1,9,0,0,0
+"field, order given",48,1,9,0,0,0
+"field, order given",49,1,10,1,0,0
+"field, order given",50,1,10,1,0,0
+"field, order given",51,1,12,3,0,0
+"field, order given",52,1,9,0,0,0
+"field, order given",53,1,9,0,0,0
+"field, order given",54,1,11,2,0,0
+"field, order given",55,1,11,2,0,0
+"field, order given",56,1,9,0,0,0
+"field, order given",57,1,10,1,0,0
+"field, order given",58,1,10,1,0,0
+"field, order given",59,1,9,0,0,0
+"field, order given",60,1,10,1,0,0
+"field, order given",61,1,9,0,0,0
+"field, order given",62,1,11,2,0,0
+"field, order given",63,1,11,2,0,0
+"field, order given",64,1,13,4,0,0
+"field, order given",65,1,9,0,0,0
+"field, order given",66,1,9,0,0,0
+"field, order given",67,1,10,1,0,0
+"field, order given",68,1,9,0,0,0
+"field, order given",69,1,9,0,0,0
+"field, order given",70,1,9,0,0,0
+"field, order given",71,1,10,1,0,0
+"field, order given",72,1,10,1,0,0
+"field, order given",73,1,11,2,0,0
+"field, order given",74,1,9,0,0,0
+"field, order given",75,1,10,1,0,0
+"field, order given",76,1,11,2,0,0
+"field, order given",77,1,9,0,0,0
+"field, order given",78,1,9,0,0,0
+"field, order given",79,1,9,0,0,0
+"field, order given",80,1,11,2,0,0
+"field, order given",81,1,9,0,0,0
+"field, order given",82,1,10,1,0,0
+"field, order given",83,1,10,1,0,0
+"field, order given",84,1,9,0,0,0
+"field, order given",85,1,12,3,0,0
+"field, order given",86,1,10,1,0,0
+"field, order given",87,1,13,4,0,0
+"field, order given",88,1,11,2,0,0
+"field, order given",89,1,9,0,0,0
+"field, order given",90,1,9,0,0,0
+"field, order given",91,1,10,1,0,0
+"field, order given",92,1,13,4,0,0
+"field, order given",93,1,9,0,0,0
+"field, order given",94,1,12,2,0,1
+"field, order given",95,1,11,2,0,0
+"field, order given",96,1,9,0,0,0
+"field, order given",97,1,9,0,0,0
+"field, order given",98,1,10,1,0,0
+"field, order given",99,1,12,3,0,0
+"field, order given",100,1,11,2,0,0
+"field, order given",101,1,9,0,0,0
+"field, order given",102,1,10,1,0,0
+"field, order given",103,1,10,1,0,0
+"field, order given",104,1,9,0,0,0
+"field, order given",105,1,9,0,0,0
+"field, order given",106,1,10,1,0,0
+"field, order given",107,1,10,1,0,0
+"field, order given",108,1,9,0,0,0
+"field, order given",109,1,10,1,0,0
+"field, order given",110,1,9,0,0,0
+"field, order given",111,1,10,1,0,0
+"field, order given",112,1,9,0,0,0
+"field, order given",113,1,9,0,0,0
+"field, order given",114,1,9,0,0,0
+"field, order given",115,1,11,2,0,0
+"field, order given",116,1,9,0,0,0
+"field, order given",117,1,10,1,0,0
+"field, order given",118,1,9,0,0,0
+"field, order given",119,1,11,2,0,0
+"field, order given",120,1,9,0,0,0
+"field, order given",121,1,9,0,0,0
+"field, order given",122,1,9,0,0,0
+"field, order given",123,1,9,0,0,0
+"field, order given",124,1,11,2,0,0
+"field, order given",125,1,9,0,0,0
+"field, order given",126,1,9,0,0,0
+"field, order given",127,1,9,0,0,0
+"field, order given",128,1,14,5,0,0
+"field, order given",129,1,9,0,0,0
+"field, order given",130,1,10,1,0,0
+"field, order given",131,1,10,1,0,0
+"field, order given",132,1,10,1,0,0
+"field, order given",133,1,9,0,0,0
+"field, order given",134,1,10,1,0,0
+"field, order given",135,1,12,2,0,1
+"field, order given",136,1,10,1,0,0
+"field, order given",137,1,13,3,0,1
+"field, order given",138,1,9,0,0,0
+"field, order given",139,1,11,2,0,0
+"field, order given",140,1,9,0,0,0
+"field, order given",141,1,9,0,0,0
+"field, order given",142,1,9,0,0,0
+"field, order given",143,1,10,1,0,0
+"field, order given",144,1,10,1,0,0
+"field, order given",145,1,11,2,0,0
+"field, order given",146,1,9,0,0,0
+"field, order given",147,1,9,0,0,0
+"field, order given",148,1,9,0,0,0
+"field, order given",149,1,9,0,0,0
+"field, order given",150,1,10,1,0,0
+"field, order given",151,1,11,2,0,0
+"field, order given",152,1,9,0,0,0
+"field, order given",153,1,9,0,0,0
+"field, order given",154,1,10,1,0,0
+"field, order given",155,1,12,2,0,1
+"field, order given",156,1,9,0,0,0
+"field, order given",157,1,10,1,0,0
+"field, order given",158,1,9,0,0,0
+"field, order given",159,1,10,1,0,0
+"field, order given",160,1,9,0,0,0
+"field, order given",161,1,15,5,0,1
+"field, order given",162,1,10,1,0,0
+"field, order given",163,1,9,0,0,0
+"field, order given",164,1,10,1,0,0
+"field, order given",165,1,10,1,0,0
+"field, order given",166,1,9,0,0,0
+"field, order given",167,1,9,0,0,0
+"field, order given",168,1,11,2,0,0
+"field, order given",169,1,9,0,0,0
+"field, order given",170,1,9,0,0,0
+"field, order given",171,1,11,2,0,0
+"field, order given",172,1,9,0,0,0
+"field, order given",173,1,11,2,0,0
+"field, order given",174,1,11,2,0,0
+"field, order given",175,1,9,0,0,0
+"field, order given",176,1,10,1,0,0
+"field, order given",177,1,10,1,0,0
+"field, order given",178,1,9,0,0,0
+"field, order given",179,1,11,1,0,1
+"field, order given",180,1,10,1,0,0
+"field, order given",181,1,11,2,0,0
+"field, order given",182,1,9,0,0,0
+"field, order given",183,1,11,2,0,0
+"field, order given",184,1,11,2,0,0
+"field, order given",185,1,10,1,0,0
+"field, order given",186,1,10,1,0,0
+"field, order given",187,1,11,2,0,0
+"field, order given",188,1,10,1,0,0
+"field, order given",189,1,9,0,0,0
+"field, order given",190,1,10,1,0,0
+"field, order given",191,1,9,0,0,0
+"field, order given",192,1,9,0,0,0
+"field, order given",193,1,11,2,0,0
+"field, order given",194,1,10,1,0,0
+"field, order given",195,1,9,0,0,0
+"field, order given",196,1,10,1,0,0
+"field, order given",197,1,13,3,0,1
+"field, order given",198,1,10,1,0,0
+"field, order given",199,1,9,0,0,0
+"field, order given",200,1,10,1,0,0
+"field, order given",201,1,9,0,0,0
+"field, order given",202,1,12,3,0,0
+"field, order given",203,1,11,2,0,0
+"field, order given",204,1,11,2,0,0
+"field, order given",205,1,10,1,0,0
+"field, order given",206,1,10,1,0,0
+"field, order given",207,1,9,0,0,0
+"field, order given",208,1,10,1,0,0
+"field, order given",209,1,11,2,0,0
+"field, order given",210,1,9,0,0,0
+"field, order given",211,1,13,4,0,0
+"field, order given",212,1,9,0,0,0
+"field, order given",213,1,12,3,0,0
+"field, order given",214,1,9,0,0,0
+"field, order given",215,1,9,0,0,0
+"field, order given",216,1,9,0,0,0
+"field, order given",217,1,11,2,0,0
+"field, order given",218,1,11,2,0,0
+"field, order given",219,1,10,1,0,0
+"field, order given",220,1,9,0,0,0
+"field, order given",221,1,10,1,0,0
+"field, order given",222,1,13,4,0,0
+"field, order given",223,1,9,0,0,0
+"field, order given",224,1,9,0,0,0
+"field, order given",225,1,10,1,0,0
+"field, order given",226,1,12,3,0,0
+"field, order given",227,1,10,1,0,0
+"field, order given",228,1,10,1,0,0
+"field, order given",229,1,11,1,0,1
+"field, order given",230,1,9,0,0,0
+"field, order given",231,1,10,1,0,0
+"field, order given",232,1,9,0,0,0
+"field, order given",233,1,11,2,0,0
+"field, order given",234,1,10,1,0,0
+"field, order given",235,1,9,0,0,0
+"field, order given",236,1,9,0,0,0
+"field, order given",237,1,9,0,0,0
+"field, order given",238,1,12,3,0,0
+"field, order given",239,1,11,2,0,0
+"field, order given",240,1,10,1,0,0
+"field, order given",241,1,11,2,0,0
+"field, order given",242,1,10,1,0,0
+"field, order given",243,1,10,1,0,0
+"field, order given",244,1,13,4,0,0
+"field, order given",245,1,12,2,0,1
+"field, order given",246,1,9,0,0,0
+"field, order given",247,1,10,1,0,0
+"field, order given",248,1,9,0,0,0
+"field, order given",249,1,12,3,0,0
+"field, order given",250,1,10,1,0,0
+"field, order given",251,1,10,1,0,0
+"field, order given",252,1,10,1,0,0
+"field, order given",253,1,10,1,0,0
+"field, order given",254,1,9,0,0,0
+"field, order given",255,1,9,0,0,0
+"field, order given",256,1,9,0,0,0
+"field, order given",257,1,9,0,0,0
+"field, order given",258,1,10,1,0,0
+"field, order given",259,1,9,0,0,0
+"field, order given",260,1,9,0,0,0
+"field, order given",261,1,10,1,0,0
+"field, order given",262,1,9,0,0,0
+"field, order given",263,1,9,0,0,0
+"field, order given",264,1,12,3,0,0
+"field, order given",265,1,10,1,0,0
+"field, order given",266,1,11,2,0,0
+"field, order given",267,1,9,0,0,0
+"field, order given",268,1,9,0,0,0
+"field, order given",269,1,10,1,0,0
+"field, order given",270,1,10,1,0,0
+"field, order given",271,1,9,0,0,0
+"field, order given",272,1,10,1,0,0
+"field, order given",273,1,9,0,0,0
+"field, order given",274,1,10,1,0,0
+"field, order given",275,1,9,0,0,0
+"field, order given",276,1,10,1,0,0
+"field, order given",277,1,9,0,0,0
+"field, order given",278,1,9,0,0,0
+"field, order given",279,1,10,1,0,0
+"field, order given",280,1,9,0,0,0
+"field, order given",281,1,10,1,0,0
+"field, order given",282,1,9,0,0,0
+"field, order given",283,1,12,3,0,0
+"field, order given",284,1,9,0,0,0
+"field, order given",285,1,10,1,0,0
+"field, order given",286,1,9,0,0,0
+"field, order given",287,1,9,0,0,0
+"field, order given",288,1,10,1,0,0
+"field, order given",289,1,11,2,0,0
+"field, order given",290,1,10,1,0,0
+"field, order given",291,1,11,2,0,0
+"field, order given",292,1,10,1,0,0
+"field, order given",293,1,12,2,0,1
+"field, order given",294,1,10,1,0,0
+"field, order given",295,1,9,0,0,0
+"field, order given",296,1,9,0,0,0
+"field, order given",297,1,10,1,0,0
+"field, order given",298,1,10,1,0,0
+"field, order given",299,1,10,1,0,0
+"field, order given",300,1,11,2,0,0
+"field, order given",301,1,10,1,0,0
+"field, order given",302,1,9,0,0,0
+"field, order given",303,1,11,2,0,0
+"field, order given",304,1,10,1,0,0
+"field, order given",305,1,10,1,0,0
+"field, order given",306,1,9,0,0,0
+"field, order given",307,1,9,0,0,0
+"field, order given",308,1,10,1,0,0
+"field, order given",309,1,11,2,0,0
+"field, order given",310,1,9,0,0,0
+"field, order given",311,1,9,0,0,0
+"field, order given",312,1,11,2,0,0
+"field, order given",313,1,10,1,0,0
+"field, order given",314,1,11,2,0,0
+"field, order given",315,1,10,1,0,0
+"field, order given",316,1,10,1,0,0
+"field, order given",317,1,10,1,0,0
+"field, order given",318,1,11,2,0,0
+"field, order given",319,1,10,1,0,0
+"field, order given",320,1,9,0,0,0
+"field, order given",321,1,10,1,0,0
+"field, order given",322,1,9,0,0,0
+"field, order given",323,1,10,1,0,0
+"field, order given",324,1,10,1,0,0
+"field, order given",325,1,9,0,0,0
+"field, order given",326,1,11,2,0,0
+"field, order given",327,1,10,1,0,0
+"field, order given",328,1,10,1,0,0
+"field, order given",329,1,9,0,0,0
+"field, order given",330,1,9,0,0,0
+"field, order given",331,1,10,1,0,0
+"field, order given",332,1,9,0,0,0
+"field, order given",333,1,9,0,0,0
+"field, order given",334,1,13,3,0,1
+"field, order given",335,1,10,1,0,0
+"field, order given",336,1,12,3,0,0
+"field, order given",337,1,9,0,0,0
+"field, order given",338,1,10,1,0,0
+"field, order given",339,1,17,7,0,1
+"field, order given",340,1,9,0,0,0
+"field, order given",341,1,10,1,0,0
+"field, order given",342,1,10,1,0,0
+"field, order given",343,1,10,1,0,0
+"field, order given",344,1,10,1,0,0
+"field, order given",345,1,10,1,0,0
+"field, order given",346,1,10,1,0,0
+"field, order given",347,1,12,3,0,0
+"field, order given",348,1,9,0,0,0
+"field, order given",349,1,9,0,0,0
+"field, order given",350,1,14,4,0,1
+"field, order given",351,1,9,0,0,0
+"field, order given",352,1,9,0,0,0
+"field, order given",353,1,10,1,0,0
+"field, order given",354,1,10,1,0,0
+"field, order given",355,1,9,0,0,0
+"field, order given",356,1,9,0,0,0
+"field, order given",357,1,10,1,0,0
+"field, order given",358,1,9,0,0,0
+"field, order given",359,1,11,2,0,0
+"field, order given",360,1,12,3,0,0
+"field, order given",361,1,9,0,0,0
+"field, order given",362,1,10,1,0,0
+"field, order given",363,1,11,2,0,0
+"field, order given",364,1,13,3,0,1
+"field, order given",365,1,12,3,0,0
+"field, order given",366,1,9,0,0,0
+"field, order given",367,1,11,2,0,0
+"field, order given",368,1,12,3,0,0
+"field, order given",369,1,15,5,0,1
+"field, order given",370,1,10,1,0,0
+"field, order given",371,1,12,3,0,0
+"field, order given",372,1,9,0,0,0
+"field, order given",373,1,11,2,0,0
+"field, order given",374,1,10,1,0,0
+"field, order given",375,1,12,3,0,0
+"field, order given",376,1,12,3,0,0
+"field, order given",377,1,10,1,0,0
+"field, order given",378,1,9,0,0,0
+"field, order given",379,1,9,0,0,0
+"field, order given",380,1,9,0,0,0
+"field, order given",381,1,10,0,0,1
+"field, order given",382,1,11,1,0,1
+"field, order given",383,1,11,2,0,0
+"field, order given",384,1,9,0,0,0
+"field, order given",385,1,9,0,0,0
+"field, order given",386,1,9,0,0,0
+"field, order given",387,1,9,0,0,0
+"field, order given",388,1,10,1,0,0
+"field, order given",389,1,9,0,0,0
+"field, order given",390,1,10,1,0,0
+"field, order given",391,1,11,2,0,0
+"field, order given",392,1,10,1,0,0
+"field, order given",393,1,10,1,0,0
+"field, order given",394,1,9,0,0,0
+"field, order given",395,1,10,1,0,0
+"field, order given",396,1,9,0,0,0
+"field, order given",397,1,11,2,0,0
+"field, order given",398,1,10,1,0,0
+"field, order given",399,1,10,1,0,0
+"field, no error signal",0,1,10,0,0,1
+"field, no error signal",1,1,11,1,0,1
+"field, no error signal",2,1,11,2,0,0
+"field, no error signal",3,1,11,1,0,1
+"field, no error signal",4,1,10,1,0,0
+"field, no error signal",5,1,14,4,0,1
+"field, no error signal",6,1,10,0,0,1
+"field, no error signal",7,1,10,1,0,0
+"field, no error signal",8,1,12,1,0,2
+"field, no error signal",9,1,12,2,0,1
+"field, no error signal",10,1,11,0,0,2
+"field, no error signal",11,1,9,0,0,0
+"field, no error signal",12,1,10,1,0,0
+"field, no error signal",13,1,10,0,0,1
+"field, no error signal",14,1,11,1,0,1
+"field, no error signal",15,1,9,0,0,0
+"field, no error signal",16,1,12,3,0,0
+"field, no error signal",17,1,10,1,0,0
+"field, no error signal",18,1,9,0,0,0
+"field, no error signal",19,1,10,1,0,0
+"field, no error signal",20,1,10,1,0,0
+"field, no error signal",21,1,11,2,0,0
+"field, no error signal",22,1,11,2,0,0
+"field, no error signal",23,1,11,1,0,1
+"field, no error signal",24,1,10,0,0,1
+"field, no error signal",25,1,12,3,0,0
+"field, no error signal",26,1,9,0,0,0
+"field, no error signal",27,1,10,0,0,1
+"field, no error signal",28,1,10,1,0,0
+"field, no error signal",29,1,11,2,0,0
+"field, no error signal",30,1,10,1,0,0
+"field, no error signal",31,1,11,1,0,1
+"field, no error signal",32,1,9,0,0,0
+"field, no error signal",33,1,10,1,0,0
+"field, no error signal",34,1,10,1,0,0
+"field, no error signal",35,1,12,3,0,0
+"field, no error signal",36,1,11,0,0,2
+"field, no error signal",37,1,11,0,0,2
+"field, no error signal",38,1,9,0,0,0
+"field, no error signal",39,1,13,2,0,2
+"field, no error signal",40,1,9,0,0,0
+"field, no error signal",41,1,10,1,0,0
+"field, no error signal",42,1,9,0,0,0
+"field, no error signal",43,1,13,1,0,3
+"field, no error signal",44,1,9,0,0,0
+"field, no error signal",45,1,12,2,0,1
+"field, no error signal",46,1,11,1,0,1
+"field, no error signal",47,1,9,0,0,0
+"field, no error signal",48,1,10,0,0,1
+"field, no error signal",49,1,11,1,0,1
+"field, no error signal",50,1,10,1,0,0
+"field, no error signal",51,1,12,3,0,0
+"field, no error signal",52,1,9,0,0,0
+"field, no error signal",53,1,10,0,0,1
+"field, no error signal",54,1,12,2,0,1
+"field, no error signal",55,1,11,2,0,0
+"field, no error signal",56,1,10,0,0,1
+"field, no error signal",57,1,11,1,0,1
+"field, no error signal",58,1,11,1,0,1
+"field, no error signal",59,1,10,0,0,1
+"field, no error signal",60,1,10,1,0,0
+"field, no error signal",61,1,9,0,0,0
+"field, no error signal",62,1,12,2,0,1
+"field, no error signal",63,1,11,2,0,0
+"field, no error signal",64,1,14,2,0,3
+"field, no error signal",65,1,11,0,0,2
+"field, no error signal",66,1,9,0,0,0
+"field, no error signal",67,1,10,1,0,0
+"field, no error signal",68,1,9,0,0,0
+"field, no error signal",69,1,9,0,0,0
+"field, no error signal",70,1,10,0,0,1
+"field, no error signal",71,1,12,1,0,2
+"field, no error signal",72,1,11,1,0,1
+"field, no error signal",73,1,11,2,0,0
+"field, no error signal",74,1,9,0,0,0
+"field, no error signal",75,1,10,1,0,0
+"field, no error signal",76,1,12,2,0,1
+"field, no error signal",77,1,9,0,0,0
+"field, no error signal",78,1,10,0,0,1
+"field, no error signal",79,1,9,0,0,0
+"field, no error signal",80,1,10,1,0,0
+"field, no error signal",81,1,9,0,0,0
+"field, no error signal",82,1,12,1,0,2
+"field, no error signal",83,1,10,1,0,0
+"field, no error signal",84,1,9,0,0,0
+"field, no error signal",85,1,12,3,0,0
+"field, no error signal",86,1,10,1,0,0
+"field, no error signal",87,1,14,4,0,1
+"field, no error signal",88,1,14,2,0,3
+"field, no error signal",89,1,10,0,0,1
+"field, no error signal",90,1,9,0,0,0
+"field, no error signal",91,1,10,1,0,0
+"field, no error signal",92,1,13,4,0,0
+"field, no error signal",93,1,9,0,0,0
+"field, no error signal",94,1,15,2,0,4
+"field, no error signal",95,1,11,1,0,1
+"field, no error signal",96,1,11,0,0,2
+"field, no error signal",97,1,12,0,0,3
+"field, no error signal",98,1,10,1,0,0
+"field, no error signal",99,1,14,3,0,2
+"field, no error signal",100,1,11,2,0,0
+"field, no error signal",101,1,11,0,0,2
+"field, no error signal",102,1,10,1,0,0
+"field, no error signal",103,1,12,1,0,2
+"field, no error signal",104,1,10,0,0,1
+"field, no error signal",105,1,9,0,0,0
+"field, no error signal",106,1,10,1,0,0
+"field, no error signal",107,1,12,1,0,2
+"field, no error signal",108,1,10,0,0,1
+"field, no error signal",109,1,10,1,0,0
+"field, no error signal",110,1,10,0,0,1
+"field, no error signal",111,1,11,1,0,1
+"field, no error signal",112,1,10,0,0,1
+"field, no error signal",113,1,10,1,0,0
+"field, no error signal",114,1,10,0,0,1
+"field, no error signal",115,1,12,2,0,1
+"field, no error signal",116,1,9,0,0,0
+"field, no error signal",117,1,11,1,0,1
+"field, no error signal",118,1,9,0,0,0
+"field, no error signal",119,1,11,2,0,0
+"field, no error signal",120,1,10,0,0,1
+"field, no error signal",121,1,9,0,0,0
+"field, no error signal",122,1,10,0,0,1
+"field, no error signal",123,1,9,0,0,0
+"field, no error signal",124,1,11,2,0,0
+"field, no error signal",125,1,9,0,0,0
+"field, no error signal",126,1,9,0,0,0
+"field, no error signal",127,1,9,0,0,0
+"field, no error signal",128,1,15,5,0,1
+"field, no error signal",129,1,10,0,0,1
+"field, no error signal",130,1,12,1,0,2
+"field, no error signal",131,1,10,1,0,0
+"field, no error signal",132,1,10,1,0,0
+"field, no error signal",133,1,11,0,0,2
+"field, no error signal",134,1,13,1,0,3
+"field, no error signal",135,1,11,2,0,0
+"field, no error signal",136,1,10,1,0,0
+"field, no error signal",137,1,12,2,0,1
+"field, no error signal",138,1,9,0,0,0
+"field, no error signal",139,1,11,2,0,0
+"field, no error signal",140,1,9,0,0,0
+"field, no error signal",141,1,9,0,0,0
+"field, no error signal",142,1,9,0,0,0
+"field, no error signal",143,1,10,1,0,0
+"field, no error signal",144,1,10,1,0,0
+"field, no error signal",145,1,12,2,0,1
+"field, no error signal",146,1,9,0,0,0
+"field, no error signal",147,1,9,0,0,0
+"field, no error signal",148,1,10,0,0,1
+"field, no error signal",149,1,9,0,0,0
+"field, no error signal",150,1,11,1,0,1
+"field, no error signal",151,1,11,2,0,0
+"field, no error signal",152,1,10,0,0,1
+"field, no error signal",153,1,10,0,0,1
+"field, no error signal",154,1,10,1,0,0
+"field, no error signal",155,1,12,2,0,1
+"field, no error signal",156,1,9,0,0,0
+"field, no error signal",157,1,10,1,0,0
+"field, no error signal",158,1,10,0,0,1
+"field, no error signal",159,1,10,1,0,0
+"field, no error signal",160,1,10,0,0,1
+"field, no error signal",161,1,14,5,0,0
+"field, no error signal",162,1,11,1,0,1
+"field, no error signal",163,1,9,0,0,0
+"field, no error signal",164,1,10,1,0,0
+"field, no error signal",165,1,10,1,0,0
+"field, no error signal",166,1,10,0,0,1
+"field, no error signal",167,1,9,0,0,0
+"field, no error signal",168,1,11,2,0,0
+"field, no error signal",169,1,9,0,0,0
+"field, no error signal",170,1,10,0,0,1
+"field, no error signal",171,1,10,1,0,0
+"field, no error signal",172,1,10,0,0,1
+"field, no error signal",173,1,14,3,0,2
+"field, no error signal",174,1,11,2,0,0
+"field, no error signal",175,1,11,0,0,2
+"field, no error signal",176,1,10,1,0,0
+"field, no error signal",177,1,11,1,0,1
+"field, no error signal",178,1,9,0,0,0
+"field, no error signal",179,1,10,1,0,0
+"field, no error signal",180,1,10,1,0,0
+"field, no error signal",181,1,12,2,0,1
+"field, no error signal",182,1,10,0,0,1
+"field, no error signal",183,1,12,2,0,1
+"field, no error signal",184,1,11,2,0,0
+"field, no error signal",185,1,10,1,0,0
+"field, no error signal",186,1,10,1,0,0
+"field, no error signal",187,1,12,2,0,1
+"field, no error signal",188,1,10,1,0,0
+"field, no error signal",189,1,9,0,0,0
+"field, no error signal",190,1,10,1,0,0
+"field, no error signal",191,1,9,0,0,0
+"field, no error signal",192,1,9,0,0,0
+"field, no error signal",193,1,12,2,0,1
+"field, no error signal",194,1,10,1,0,0
+"field, no error signal",195,1,10,0,0,1
+"field, no error signal",196,1,10,1,0,0
+"field, no error signal",197,1,12,3,0,0
+"field, no error signal",198,1,10,1,0,0
+"field, no error signal",199,1,10,0,0,1
+"field, no error signal",200,1,10,1,0,0
+"field, no error signal",201,1,9,0,0,0
+"field, no error signal",202,1,12,3,0,0
+"field, no error signal",203,1,14,2,0,3
+"field, no error signal",204,1,13,2,0,2
+"field, no error signal",205,1,11,1,0,1
+"field, no error signal",206,1,11,1,0,1
+"field, no error signal",207,1,9,0,0,0
+"field, no error signal",208,1,10,1,0,0
+"field, no error signal",209,1,11,2,0,0
+"field, no error signal",210,1,9,0,0,0
+"field, no error signal",211,1,14,4,0,1
+"field, no error signal",212,1,10,0,0,1
+"field, no error signal",213,1,12,3,0,0
+"field, no error signal",214,1,9,0,0,0
+"field, no error signal",215,1,9,0,0,0
+"field, no error signal",216,1,10,0,0,1
+"field, no error signal",217,1,11,2,0,0
+"field, no error signal",218,1,11,2,0,0
+"field, no error signal",219,1,11,1,0,1
+"field, no error signal",220,1,9,0,0,0
+"field, no error signal",221,1,10,1,0,0
+"field, no error signal",222,1,13,4,0,0
+"field, no error signal",223,1,10,0,0,1
+"field, no error signal",224,1,9,0,0,0
+"field, no error signal",225,1,11,1,0,1
+"field, no error signal",226,1,13,3,0,1
+"field, no error signal",227,1,11,1,0,1
+"field, no error signal",228,1,10,1,0,0
+"field, no error signal",229,1,12,1,0,2
+"field, no error signal",230,1,9,0,0,0
+"field, no error signal",231,1,10,1,0,0
+"field, no error signal",232,1,9,0,0,0
+"field, no error signal",233,1,12,2,0,1
+"field, no error signal",234,1,10,1,0,0
+"field, no error signal",235,1,10,0,0,1
+"field, no error signal",236,1,9,0,0,0
+"field, no error signal",237,1,10,0,0,1
+"field, no error signal",238,1,11,2,0,0
+"field, no error signal",239,1,11,2,0,0
+"field, no error signal",240,1,10,1,0,0
+"field, no error signal",241,1,11,2,0,0
+"field, no error signal",242,1,11,1,0,1
+"field, no error signal",243,1,10,1,0,0
+"field, no error signal",244,1,12,3,0,0
+"field, no error signal",245,1,15,2,0,4
+"field, no error signal",246,1,10,0,0,1
+"field, no error signal",247,1,10,1,0,0
+"field, no error signal",248,1,10,0,0,1
+"field, no error signal",249,1,12,3,0,0
+"field, no error signal",250,1,13,1,0,3
+"field, no error signal",251,1,10,1,0,0
+"field, no error signal",252,1,14,1,0,4
+"field, no error signal",253,1,13,1,0,3
+"field, no error signal",254,1,9,0,0,0
+"field, no error signal",255,1,9,0,0,0
+"field, no error signal",256,1,10,0,0,1
+"field, no error signal",257,1,10,0,0,1
+"field, no error signal",258,1,13,1,0,3
+"field, no error signal",259,1,9,0,0,0
+"field, no error signal",260,1,9,0,0,0
+"field, no error signal",261,1,11,1,0,1
+"field, no error signal",262,1,9,0,0,0
+"field, no error signal",263,1,10,0,0,1
+"field, no error signal",264,1,14,3,0,2
+"field, no error signal",265,1,11,1,0,1
+"field, no error signal",266,1,11,2,0,0
+"field, no error signal",267,1,10,0,0,1
+"field, no error signal",268,1,10,0,0,1
+"field, no error signal",269,1,13,2,0,2
+"field, no error signal",270,1,10,1,0,0
+"field, no error signal",271,1,9,0,0,0
+"field, no error signal",272,1,10,1,0,0
+"field, no error signal",273,1,9,0,0,0
+"field, no error signal",274,1,10,1,0,0
+"field, no error signal",275,1,10,0,0,1
+"field, no error signal",276,1,11,1,0,1
+"field, no error signal",277,1,10,0,0,1
+"field, no error signal",278,1,10,0,0,1
+"field, no error signal",279,1,10,1,0,0
+"field, no error signal",280,1,10,0,0,1
+"field, no error signal",281,1,11,1,0,1
+"field, no error signal",282,1,9,0,0,0
+"field, no error signal",283,1,13,3,0,1
+"field, no error signal",284,1,9,0,0,0
+"field, no error signal",285,1,13,1,0,3
+"field, no error signal",286,1,10,0,0,1
+"field, no error signal",287,1,9,0,0,0
+"field, no error signal",288,1,10,1,0,0
+"field, no error signal",289,1,11,2,0,0
+"field, no error signal",290,1,10,1,0,0
+"field, no error signal",291,1,12,2,0,1
+"field, no error signal",292,1,10,1,0,0
+"field, no error signal",293,1,11,2,0,0
+"field, no error signal",294,1,10,1,0,0
+"field, no error signal",295,1,10,0,0,1
+"field, no error signal",296,1,10,0,0,1
+"field, no error signal",297,1,11,1,0,1
+"field, no error signal",298,1,10,1,0,0
+"field, no error signal",299,1,11,1,0,1
+"field, no error signal",300,1,11,2,0,0
+"field, no error signal",301,1,10,1,0,0
+"field, no error signal",302,1,11,0,0,2
+"field, no error signal",303,1,10,1,0,0
+"field, no error signal",304,1,12,1,0,2
+"field, no error signal",305,1,11,1,0,1
+"field, no error signal",306,1,9,0,0,0
+"field, no error signal",307,1,10,0,0,1
+"field, no error signal",308,1,12,1,0,2
+"field, no error signal",309,1,11,2,0,0
+"field, no error signal",310,1,10,0,0,1
+"field, no error signal",311,1,9,0,0,0
+"field, no error signal",312,1,11,2,0,0
+"field, no error signal",313,1,10,1,0,0
+"field, no error signal",314,1,11,2,0,0
+"field, no error signal",315,1,10,1,0,0
+"field, no error signal",316,1,11,1,0,1
+"field, no error signal",317,1,11,1,0,1
+"field, no error signal",318,1,11,2,0,0
+"field, no error signal",319,1,11,1,0,1
+"field, no error signal",320,1,9,0,0,0
+"field, no error signal",321,1,11,1,0,1
+"field, no error signal",322,1,10,0,0,1
+"field, no error signal",323,1,10,1,0,0
+"field, no error signal",324,1,10,1,0,0
+"field, no error signal",325,1,9,0,0,0
+"field, no error signal",326,1,12,2,0,1
+"field, no error signal",327,1,9,0,0,0
+"field, no error signal",328,1,11,1,0,1
+"field, no error signal",329,1,9,0,0,0
+"field, no error signal",330,1,9,0,0,0
+"field, no error signal",331,1,11,1,0,1
+"field, no error signal",332,1,10,0,0,1
+"field, no error signal",333,1,9,0,0,0
+"field, no error signal",334,1,12,3,0,0
+"field, no error signal",335,1,11,1,0,1
+"field, no error signal",336,1,11,2,0,0
+"field, no error signal",337,1,9,0,0,0
+"field, no error signal",338,1,10,1,0,0
+"field, no error signal",339,1,16,7,0,0
+"field, no error signal",340,1,10,0,0,1
+"field, no error signal",341,1,10,1,0,0
+"field, no error signal",342,1,11,1,0,1
+"field, no error signal",343,1,10,1,0,0
+"field, no error signal",344,1,11,1,0,1
+"field, no error signal",345,1,10,1,0,0
+"field, no error signal",346,1,11,1,0,1
+"field, no error signal",347,1,12,3,0,0
+"field, no error signal",348,1,9,0,0,0
+"field, no error signal",349,1,9,0,0,0
+"field, no error signal",350,1,13,4,0,0
+"field, no error signal",351,1,10,0,0,1
+"field, no error signal",352,1,10,0,0,1
+"field, no error signal",353,1,10,1,0,0
+"field, no error signal",354,1,10,1,0,0
+"field, no error signal",355,1,11,0,0,2
+"field, no error signal",356,1,10,0,0,1
+"field, no error signal",357,1,10,1,0,0
+"field, no error signal",358,1,9,0,0,0
+"field, no error signal",359,1,11,2,0,0
+"field, no error signal",360,1,12,3,0,0
+"field, no error signal",361,1,10,0,0,1
+"field, no error signal",362,1,10,1,0,0
+"field, no error signal",363,1,14,2,0,3
+"field, no error signal",364,1,12,3,0,0
+"field, no error signal",365,1,13,3,0,1
+"field, no error signal",366,1,9,0,0,0
+"field, no error signal",367,1,11,2,0,0
+"field, no error signal",368,1,12,3,0,0
+"field, no error signal",369,1,18,5,0,4
+"field, no error signal",370,1,12,1,0,2
+"field, no error signal",371,1,14,3,0,2
+"field, no error signal",372,1,9,0,0,0
+"field, no error signal",373,1,11,2,0,0
+"field, no error signal",374,1,10,1,0,0
+"field, no error signal",375,1,12,3,0,0
+"field, no error signal",376,1,12,3,0,0
+"field, no error signal",377,1,11,1,0,1
+"field, no error signal",378,1,9,0,0,0
+"field, no error signal",379,1,10,0,0,1
+"field, no error signal",380,1,9,0,0,0
+"field, no error signal",381,1,10,0,0,1
+"field, no error signal",382,1,11,1,0,1
+"field, no error signal",383,1,11,2,0,0
+"field, no error signal",384,1,9,0,0,0
+"field, no error signal",385,1,9,0,0,0
+"field, no error signal",386,1,9,0,0,0
+"field, no error signal",387,1,10,0,0,1
+"field, no error signal",388,1,10,1,0,0
+"field, no error signal",389,1,9,0,0,0
+"field, no error signal",390,1,11,1,0,1
+"field, no error signal",391,1,11,2,0,0
+"field, no error signal",392,1,10,1,0,0
+"field, no error signal",393,1,10,1,0,0
+"field, no error signal",394,1,9,0,0,0
+"field, no error signal",395,1,11,1,0,1
+"field, no error signal",396,1,10,0,0,1
+"field, no error signal",397,1,11,2,0,0
+"field, no error signal",398,1,12,1,0,2
+"field, no error signal",399,1,10,1,0,0
+field,0,1,10,0,0,1
+field,1,1,11,1,0,1
+field,2,1,11,2,0,0
+field,3,1,11,1,0,1
+field,4,1,10,1,0,0
+field,5,1,14,4,0,1
+field,6,1,10,0,0,1
+field,7,1,10,1,0,0
+field,8,1,12,1,0,2
+field,9,1,12,2,0,1
+field,10,1,11,0,0,2
+field,11,1,9,0,0,0
+field,12,1,10,1,0,0
+field,13,1,10,0,0,1
+field,14,1,11,1,0,1
+field,15,1,9,0,0,0
+field,16,1,12,3,0,0
+field,17,1,10,1,0,0
+field,18,1,9,0,0,0
+field,19,1,10,1,0,0
+field,20,1,10,1,0,0
+field,21,1,12,2,0,1
+field,22,1,11,2,0,0
+field,23,1,11,1,0,1
+field,24,1,10,0,0,1
+field,25,1,13,3,0,1
+field,26,1,9,0,0,0
+field,27,1,10,0,0,1
+field,28,1,10,1,0,0
+field,29,1,11,2,0,0
+field,30,1,10,1,0,0
+field,31,1,11,1,0,1
+field,32,1,9,0,0,0
+field,33,1,11,1,0,1
+field,34,1,11,1,0,1
+field,35,1,12,3,0,0
+field,36,1,11,0,0,2
+field,37,1,11,0,0,2
+field,38,1,9,0,0,0
+field,39,1,13,2,0,2
+field,40,1,9,0,0,0
+field,41,1,10,1,0,0
+field,42,1,9,0,0,0
+field,43,1,10,1,0,0
+field,44,1,9,0,0,0
+field,45,1,12,2,0,1
+field,46,1,10,1,0,0
+field,47,1,9,0,0,0
+field,48,1,10,0,0,1
+field,49,1,11,1,0,1
+field,50,1,10,1,0,0
+field,51,1,12,3,0,0
+field,52,1,9,0,0,0
+field,53,1,10,0,0,1
+field,54,1,12,2,0,1
+field,55,1,11,2,0,0
+field,56,1,10,0,0,1
+field,57,1,11,1,0,1
+field,58,1,11,1,0,1
+field,59,1,10,0,0,1
+field,60,1,10,1,0,0
+field,61,1,9,0,0,0
+field,62,1,12,2,0,1
+field,63,1,11,2,0,0
+field,64,1,14,2,0,3
+field,65,1,11,0,0,2
+field,66,1,9,0,0,0
+field,67,1,10,1,0,0
+field,68,1,9,0,0,0
+field,69,1,9,0,0,0
+field,70,1,10,0,0,1
+field,71,1,10,1,0,0
+field,72,1,11,1,0,1
+field,73,1,11,2,0,0
+field,74,1,9,0,0,0
+field,75,1,11,1,0,1
+field,76,1,12,2,0,1
+field,77,1,9,0,0,0
+field,78,1,10,0,0,1
+field,79,1,9,0,0,0
+field,80,1,11,1,0,1
+field,81,1,9,0,0,0
+field,82,1,12,1,0,2
+field,83,1,10,1,0,0
+field,84,1,9,0,0,0
+field,85,1,12,3,0,0
+field,86,1,10,1,0,0
+field,87,1,13,4,0,0
+field,88,1,13,2,0,2
+field,89,1,10,0,0,1
+field,90,1,9,0,0,0
+field,91,1,10,1,0,0
+field,92,1,13,4,0,0
+field,93,1,9,0,0,0
+field,94,1,16,2,0,5
+field,95,1,11,1,0,1
+field,96,1,11,0,0,2
+field,97,1,12,0,0,3
+field,98,1,10,1,0,0
+field,99,1,14,3,0,2
+field,100,1,12,2,0,1
+field,101,1,11,0,0,2
+field,102,1,10,1,0,0
+field,103,1,12,1,0,2
+field,104,1,10,0,0,1
+field,105,1,9,0,0,0
+field,106,1,10,1,0,0
+field,107,1,12,1,0,2
+field,108,1,10,0,0,1
+field,109,1,10,1,0,0
+field,110,1,10,0,0,1
+field,111,1,11,1,0,1
+field,112,1,10,0,0,1
+field,113,1,10,1,0,0
+field,114,1,10,0,0,1
+field,115,1,11,2,0,0
+field,116,1,9,0,0,0
+field,117,1,12,1,0,2
+field,118,1,9,0,0,0
+field,119,1,11,2,0,0
+field,120,1,10,0,0,1
+field,121,1,9,0,0,0
+field,122,1,10,0,0,1
+field,123,1,9,0,0,0
+field,124,1,12,2,0,1
+field,125,1,9,0,0,0
+field,126,1,9,0,0,0
+field,127,1,9,0,0,0
+field,128,1,15,5,0,1
+field,129,1,10,0,0,1
+field,130,1,12,1,0,2
+field,131,1,10,1,0,0
+field,132,1,10,1,0,0
+field,133,1,11,0,0,2
+field,134,1,12,1,0,2
+field,135,1,11,2,0,0
+field,136,1,10,1,0,0
+field,137,1,12,2,0,1
+field,138,1,9,0,0,0
+field,139,1,13,2,0,2
+field,140,1,9,0,0,0
+field,141,1,9,0,0,0
+field,142,1,9,0,0,0
+field,143,1,10,1,0,0
+field,144,1,10,1,0,0
+field,145,1,12,2,0,1
+field,146,1,9,0,0,0
+field,147,1,9,0,0,0
+field,148,1,10,0,0,1
+field,149,1,9,0,0,0
+field,150,1,11,1,0,1
+field,151,1,11,2,0,0
+field,152,1,10,0,0,1
+field,153,1,10,0,0,1
+field,154,1,10,1,0,0
+field,155,1,16,2,0,5
+field,156,1,9,0,0,0
+field,157,1,10,1,0,0
+field,158,1,10,0,0,1
+field,159,1,10,1,0,0
+field,160,1,10,0,0,1
+field,161,1,14,5,0,0
+field,162,1,11,1,0,1
+field,163,1,9,0,0,0
+field,164,1,10,1,0,0
+field,165,1,10,1,0,0
+field,166,1,10,0,0,1
+field,167,1,9,0,0,0
+field,168,1,12,2,0,1
+field,169,1,9,0,0,0
+field,170,1,10,0,0,1
+field,171,1,10,1,0,0
+field,172,1,10,0,0,1
+field,173,1,11,2,0,0
+field,174,1,11,2,0,0
+field,175,1,11,0,0,2
+field,176,1,10,1,0,0
+field,177,1,10,1,0,0
+field,178,1,9,0,0,0
+field,179,1,10,1,0,0
+field,180,1,10,1,0,0
+field,181,1,12,2,0,1
+field,182,1,10,0,0,1
+field,183,1,12,2,0,1
+field,184,1,11,2,0,0
+field,185,1,10,1,0,0
+field,186,1,10,1,0,0
+field,187,1,12,2,0,1
+field,188,1,10,1,0,0
+field,189,1,9,0,0,0
+field,190,1,10,1,0,0
+field,191,1,9,0,0,0
+field,192,1,9,0,0,0
+field,193,1,14,2,0,3
+field,194,1,11,1,0,1
+field,195,1,10,0,0,1
+field,196,1,10,1,0,0
+field,197,1,13,3,0,1
+field,198,1,10,1,0,0
+field,199,1,10,0,0,1
+field,200,1,10,1,0,0
+field,201,1,9,0,0,0
+field,202,1,12,3,0,0
+field,203,1,14,2,0,3
+field,204,1,13,2,0,2
+field,205,1,10,1,0,0
+field,206,1,11,1,0,1
+field,207,1,9,0,0,0
+field,208,1,10,1,0,0
+field,209,1,11,2,0,0
+field,210,1,9,0,0,0
+field,211,1,14,4,0,1
+field,212,1,10,0,0,1
+field,213,1,12,3,0,0
+field,214,1,9,0,0,0
+field,215,1,9,0,0,0
+field,216,1,10,0,0,1
+field,217,1,11,2,0,0
+field,218,1,11,2,0,0
+field,219,1,10,1,0,0
+field,220,1,9,0,0,0
+field,221,1,10,1,0,0
+field,222,1,13,4,0,0
+field,223,1,10,0,0,1
+field,224,1,9,0,0,0
+field,225,1,11,1,0,1
+field,226,1,13,3,0,1
+field,227,1,12,1,0,2
+field,228,1,10,1,0,0
+field,229,1,10,1,0,0
+field,230,1,9,0,0,0
+field,231,1,10,1,0,0
+field,232,1,9,0,0,0
+field,233,1,12,2,0,1
+field,234,1,10,1,0,0
+field,235,1,10,0,0,1
+field,236,1,9,0,0,0
+field,237,1,10,0,0,1
+field,238,1,12,2,0,1
+field,239,1,11,2,0,0
+field,240,1,10,1,0,0
+field,241,1,11,2,0,0
+field,242,1,11,1,0,1
+field,243,1,10,1,0,0
+field,244,1,13,3,0,1
+field,245,1,15,2,0,4
+field,246,1,10,0,0,1
+field,247,1,10,1,0,0
+field,248,1,10,0,0,1
+field,249,1,12,3,0,0
+field,250,1,12,1,0,2
+field,251,1,10,1,0,0
+field,252,1,12,1,0,2
+field,253,1,13,1,0,3
+field,254,1,9,0,0,0
+field,255,1,9,0,0,0
+field,256,1,10,0,0,1
+field,257,1,10,0,0,1
+field,258,1,13,1,0,3
+field,259,1,9,0,0,0
+field,260,1,9,0,0,0
+field,261,1,11,1,0,1
+field,262,1,9,0,0,0
+field,263,1,10,0,0,1
+field,264,1,13,3,0,1
+field,265,1,11,1,0,1
+field,266,1,11,2,0,0
+field,267,1,10,0,0,1
+field,268,1,10,0,0,1
+field,269,1,11,2,0,0
+field,270,1,10,1,0,0
+field,271,1,9,0,0,0
+field,272,1,11,1,0,1
+field,273,1,9,0,0,0
+field,274,1,10,1,0,0
+field,275,1,10,0,0,1
+field,276,1,11,1,0,1
+field,277,1,10,0,0,1
+field,278,1,10,0,0,1
+field,279,1,10,1,0,0
+field,280,1,10,0,0,1
+field,281,1,11,1,0,1
+field,282,1,9,0,0,0
+field,283,1,13,3,0,1
+field,284,1,9,0,0,0
+field,285,1,12,1,0,2
+field,286,1,10,0,0,1
+field,287,1,9,0,0,0
+field,288,1,11,1,0,1
+field,289,1,11,2,0,0
+field,290,1,10,1,0,0
+field,291,1,12,2,0,1
+field,292,1,10,1,0,0
+field,293,1,11,2,0,0
+field,294,1,10,1,0,0
+field,295,1,10,0,0,1
+field,296,1,10,0,0,1
+field,297,1,11,1,0,1
+field,298,1,11,1,0,1
+field,299,1,11,1,0,1
+field,300,1,11,2,0,0
+field,301,1,10,1,0,0
+field,302,1,11,0,0,2
+field,303,1,10,1,0,0
+field,304,1,12,1,0,2
+field,305,1,11,1,0,1
+field,306,1,9,0,0,0
+field,307,1,10,0,0,1
+field,308,1,12,1,0,2
+field,309,1,11,2,0,0
+field,310,1,10,0,0,1
+field,311,1,9,0,0,0
+field,312,1,11,2,0,0
+field,313,1,10,1,0,0
+field,314,1,11,2,0,0
+field,315,1,10,1,0,0
+field,316,1,10,1,0,0
+field,317,1,10,1,0,0
+field,318,1,11,2,0,0
+field,319,1,11,1,0,1
+field,320,1,9,0,0,0
+field,321,1,10,1,0,0
+field,322,1,10,0,0,1
+field,323,1,10,1,0,0
+field,324,1,10,1,0,0
+field,325,1,9,0,0,0
+field,326,1,12,2,0,1
+field,327,1,9,0,0,0
+field,328,1,11,1,0,1
+field,329,1,9,0,0,0
+field,330,1,9,0,0,0
+field,331,1,11,1,0,1
+field,332,1,10,0,0,1
+field,333,1,9,0,0,0
+field,334,1,12,3,0,0
+field,335,1,11,1,0,1
+field,336,1,11,2,0,0
+field,337,1,9,0,0,0
+field,338,1,10,1,0,0
+field,339,1,18,7,0,2
+field,340,1,10,0,0,1
+field,341,1,10,1,0,0
+field,342,1,12,1,0,2
+field,343,1,10,1,0,0
+field,344,1,10,1,0,0
+field,345,1,11,1,0,1
+field,346,1,11,1,0,1
+field,347,1,12,3,0,0
+field,348,1,9,0,0,0
+field,349,1,9,0,0,0
+field,350,1,14,4,0,1
+field,351,1,10,0,0,1
+field,352,1,10,0,0,1
+field,353,1,10,1,0,0
+field,354,1,10,1,0,0
+field,355,1,11,0,0,2
+field,356,1,10,0,0,1
+field,357,1,10,1,0,0
+field,358,1,9,0,0,0
+field,359,1,12,2,0,1
+field,360,1,13,3,0,1
+field,361,1,10,0,0,1
+field,362,1,10,1,0,0
+field,363,1,11,2,0,0
+field,364,1,12,3,0,0
+field,365,1,12,3,0,0
+field,366,1,9,0,0,0
+field,367,1,11,2,0,0
+field,368,1,12,3,0,0
+field,369,1,16,5,0,2
+field,370,1,11,1,0,1
+field,371,1,13,3,0,1
+field,372,1,9,0,0,0
+field,373,1,11,2,0,0
+field,374,1,10,1,0,0
+field,375,1,12,3,0,0
+field,376,1,12,3,0,0
+field,377,1,11,1,0,1
+field,378,1,9,0,0,0
+field,379,1,10,0,0,1
+field,380,1,9,0,0,0
+field,381,1,10,0,0,1
+field,382,1,11,1,0,1
+field,383,1,11,2,0,0
+field,384,1,9,0,0,0
+field,385,1,9,0,0,0
+field,386,1,9,0,0,0
+field,387,1,10,0,0,1
+field,388,1,10,1,0,0
+field,389,1,9,0,0,0
+field,390,1,11,1,0,1
+field,391,1,11,2,0,0
+field,392,1,10,1,0,0
+field,393,1,10,1,0,0
+field,394,1,9,0,0,0
+field,395,1,11,1,0,1
+field,396,1,10,0,0,1
+field,397,1,11,2,0,0
+field,398,1,12,1,0,2
+field,399,1,10,1,0,0
+"field, learned rule",0,1,9,0,0,0
+"field, learned rule",1,1,11,1,0,1
+"field, learned rule",2,1,11,2,0,0
+"field, learned rule",3,1,10,1,0,0
+"field, learned rule",4,1,10,1,0,0
+"field, learned rule",5,1,13,4,0,0
+"field, learned rule",6,1,9,0,0,0
+"field, learned rule",7,1,10,1,0,0
+"field, learned rule",8,1,10,1,0,0
+"field, learned rule",9,1,12,2,0,1
+"field, learned rule",10,1,9,0,0,0
+"field, learned rule",11,1,9,0,0,0
+"field, learned rule",12,1,10,1,0,0
+"field, learned rule",13,1,9,0,0,0
+"field, learned rule",14,1,11,1,0,1
+"field, learned rule",15,1,9,0,0,0
+"field, learned rule",16,1,12,3,0,0
+"field, learned rule",17,1,10,1,0,0
+"field, learned rule",18,1,9,0,0,0
+"field, learned rule",19,1,10,1,0,0
+"field, learned rule",20,1,10,1,0,0
+"field, learned rule",21,1,12,2,0,1
+"field, learned rule",22,1,11,2,0,0
+"field, learned rule",23,1,10,1,0,0
+"field, learned rule",24,1,9,0,0,0
+"field, learned rule",25,1,13,3,0,1
+"field, learned rule",26,1,10,0,0,1
+"field, learned rule",27,1,9,0,0,0
+"field, learned rule",28,1,10,1,0,0
+"field, learned rule",29,1,12,2,0,1
+"field, learned rule",30,1,10,1,0,0
+"field, learned rule",31,1,10,1,0,0
+"field, learned rule",32,1,9,0,0,0
+"field, learned rule",33,1,10,1,0,0
+"field, learned rule",34,1,10,1,0,0
+"field, learned rule",35,1,12,3,0,0
+"field, learned rule",36,1,9,0,0,0
+"field, learned rule",37,1,9,0,0,0
+"field, learned rule",38,1,10,0,0,1
+"field, learned rule",39,1,11,2,0,0
+"field, learned rule",40,1,9,0,0,0
+"field, learned rule",41,1,10,1,0,0
+"field, learned rule",42,1,9,0,0,0
+"field, learned rule",43,1,10,1,0,0
+"field, learned rule",44,1,9,0,0,0
+"field, learned rule",45,1,11,2,0,0
+"field, learned rule",46,1,10,1,0,0
+"field, learned rule",47,1,9,0,0,0
+"field, learned rule",48,1,9,0,0,0
+"field, learned rule",49,1,11,1,0,1
+"field, learned rule",50,1,10,1,0,0
+"field, learned rule",51,1,12,3,0,0
+"field, learned rule",52,1,9,0,0,0
+"field, learned rule",53,1,9,0,0,0
+"field, learned rule",54,1,11,2,0,0
+"field, learned rule",55,1,11,2,0,0
+"field, learned rule",56,1,9,0,0,0
+"field, learned rule",57,1,11,1,0,1
+"field, learned rule",58,1,11,1,0,1
+"field, learned rule",59,1,9,0,0,0
+"field, learned rule",60,1,10,1,0,0
+"field, learned rule",61,1,9,0,0,0
+"field, learned rule",62,1,11,2,0,0
+"field, learned rule",63,1,11,2,0,0
+"field, learned rule",64,1,12,2,0,1
+"field, learned rule",65,1,9,0,0,0
+"field, learned rule",66,1,9,0,0,0
+"field, learned rule",67,1,10,1,0,0
+"field, learned rule",68,1,9,0,0,0
+"field, learned rule",69,1,9,0,0,0
+"field, learned rule",70,1,9,0,0,0
+"field, learned rule",71,1,10,1,0,0
+"field, learned rule",72,1,10,1,0,0
+"field, learned rule",73,1,11,2,0,0
+"field, learned rule",74,1,9,0,0,0
+"field, learned rule",75,1,11,1,0,1
+"field, learned rule",76,1,12,2,0,1
+"field, learned rule",77,1,9,0,0,0
+"field, learned rule",78,1,9,0,0,0
+"field, learned rule",79,1,9,0,0,0
+"field, learned rule",80,1,10,1,0,0
+"field, learned rule",81,1,9,0,0,0
+"field, learned rule",82,1,10,1,0,0
+"field, learned rule",83,1,10,1,0,0
+"field, learned rule",84,1,9,0,0,0
+"field, learned rule",85,1,12,3,0,0
+"field, learned rule",86,1,10,1,0,0
+"field, learned rule",87,1,13,4,0,0
+"field, learned rule",88,1,11,2,0,0
+"field, learned rule",89,1,9,0,0,0
+"field, learned rule",90,1,9,0,0,0
+"field, learned rule",91,1,10,1,0,0
+"field, learned rule",92,1,13,4,0,0
+"field, learned rule",93,1,9,0,0,0
+"field, learned rule",94,1,12,2,0,1
+"field, learned rule",95,1,10,1,0,0
+"field, learned rule",96,1,9,0,0,0
+"field, learned rule",97,1,10,0,0,1
+"field, learned rule",98,1,10,1,0,0
+"field, learned rule",99,1,13,3,0,1
+"field, learned rule",100,1,11,2,0,0
+"field, learned rule",101,1,9,0,0,0
+"field, learned rule",102,1,10,1,0,0
+"field, learned rule",103,1,10,1,0,0
+"field, learned rule",104,1,10,0,0,1
+"field, learned rule",105,1,9,0,0,0
+"field, learned rule",106,1,10,1,0,0
+"field, learned rule",107,1,10,1,0,0
+"field, learned rule",108,1,9,0,0,0
+"field, learned rule",109,1,10,1,0,0
+"field, learned rule",110,1,9,0,0,0
+"field, learned rule",111,1,10,1,0,0
+"field, learned rule",112,1,10,0,0,1
+"field, learned rule",113,1,9,0,0,0
+"field, learned rule",114,1,9,0,0,0
+"field, learned rule",115,1,11,2,0,0
+"field, learned rule",116,1,9,0,0,0
+"field, learned rule",117,1,12,1,0,2
+"field, learned rule",118,1,9,0,0,0
+"field, learned rule",119,1,11,2,0,0
+"field, learned rule",120,1,9,0,0,0
+"field, learned rule",121,1,9,0,0,0
+"field, learned rule",122,1,9,0,0,0
+"field, learned rule",123,1,9,0,0,0
+"field, learned rule",124,1,12,2,0,1
+"field, learned rule",125,1,9,0,0,0
+"field, learned rule",126,1,9,0,0,0
+"field, learned rule",127,1,9,0,0,0
+"field, learned rule",128,1,14,5,0,0
+"field, learned rule",129,1,9,0,0,0
+"field, learned rule",130,1,10,1,0,0
+"field, learned rule",131,1,10,1,0,0
+"field, learned rule",132,1,10,1,0,0
+"field, learned rule",133,1,9,0,0,0
+"field, learned rule",134,1,10,1,0,0
+"field, learned rule",135,1,11,2,0,0
+"field, learned rule",136,1,10,1,0,0
+"field, learned rule",137,1,12,2,0,1
+"field, learned rule",138,1,9,0,0,0
+"field, learned rule",139,1,12,2,0,1
+"field, learned rule",140,1,9,0,0,0
+"field, learned rule",141,1,9,0,0,0
+"field, learned rule",142,1,9,0,0,0
+"field, learned rule",143,1,10,1,0,0
+"field, learned rule",144,1,10,1,0,0
+"field, learned rule",145,1,12,2,0,1
+"field, learned rule",146,1,9,0,0,0
+"field, learned rule",147,1,9,0,0,0
+"field, learned rule",148,1,9,0,0,0
+"field, learned rule",149,1,9,0,0,0
+"field, learned rule",150,1,10,1,0,0
+"field, learned rule",151,1,11,2,0,0
+"field, learned rule",152,1,9,0,0,0
+"field, learned rule",153,1,9,0,0,0
+"field, learned rule",154,1,10,1,0,0
+"field, learned rule",155,1,13,2,0,2
+"field, learned rule",156,1,9,0,0,0
+"field, learned rule",157,1,10,1,0,0
+"field, learned rule",158,1,9,0,0,0
+"field, learned rule",159,1,10,1,0,0
+"field, learned rule",160,1,9,0,0,0
+"field, learned rule",161,1,14,5,0,0
+"field, learned rule",162,1,10,1,0,0
+"field, learned rule",163,1,9,0,0,0
+"field, learned rule",164,1,10,1,0,0
+"field, learned rule",165,1,10,1,0,0
+"field, learned rule",166,1,9,0,0,0
+"field, learned rule",167,1,9,0,0,0
+"field, learned rule",168,1,11,2,0,0
+"field, learned rule",169,1,9,0,0,0
+"field, learned rule",170,1,9,0,0,0
+"field, learned rule",171,1,10,1,0,0
+"field, learned rule",172,1,10,0,0,1
+"field, learned rule",173,1,11,2,0,0
+"field, learned rule",174,1,11,2,0,0
+"field, learned rule",175,1,10,0,0,1
+"field, learned rule",176,1,10,1,0,0
+"field, learned rule",177,1,10,1,0,0
+"field, learned rule",178,1,9,0,0,0
+"field, learned rule",179,1,10,1,0,0
+"field, learned rule",180,1,10,1,0,0
+"field, learned rule",181,1,11,2,0,0
+"field, learned rule",182,1,9,0,0,0
+"field, learned rule",183,1,11,2,0,0
+"field, learned rule",184,1,11,2,0,0
+"field, learned rule",185,1,10,1,0,0
+"field, learned rule",186,1,10,1,0,0
+"field, learned rule",187,1,11,2,0,0
+"field, learned rule",188,1,10,1,0,0
+"field, learned rule",189,1,9,0,0,0
+"field, learned rule",190,1,10,1,0,0
+"field, learned rule",191,1,9,0,0,0
+"field, learned rule",192,1,9,0,0,0
+"field, learned rule",193,1,14,2,0,3
+"field, learned rule",194,1,10,1,0,0
+"field, learned rule",195,1,9,0,0,0
+"field, learned rule",196,1,10,1,0,0
+"field, learned rule",197,1,12,3,0,0
+"field, learned rule",198,1,10,1,0,0
+"field, learned rule",199,1,9,0,0,0
+"field, learned rule",200,1,10,1,0,0
+"field, learned rule",201,1,9,0,0,0
+"field, learned rule",202,1,12,3,0,0
+"field, learned rule",203,1,13,2,0,2
+"field, learned rule",204,1,11,2,0,0
+"field, learned rule",205,1,10,1,0,0
+"field, learned rule",206,1,10,1,0,0
+"field, learned rule",207,1,9,0,0,0
+"field, learned rule",208,1,10,1,0,0
+"field, learned rule",209,1,11,2,0,0
+"field, learned rule",210,1,9,0,0,0
+"field, learned rule",211,1,14,4,0,1
+"field, learned rule",212,1,9,0,0,0
+"field, learned rule",213,1,12,3,0,0
+"field, learned rule",214,1,9,0,0,0
+"field, learned rule",215,1,9,0,0,0
+"field, learned rule",216,1,9,0,0,0
+"field, learned rule",217,1,11,2,0,0
+"field, learned rule",218,1,11,2,0,0
+"field, learned rule",219,1,11,1,0,1
+"field, learned rule",220,1,9,0,0,0
+"field, learned rule",221,1,10,1,0,0
+"field, learned rule",222,1,13,4,0,0
+"field, learned rule",223,1,9,0,0,0
+"field, learned rule",224,1,9,0,0,0
+"field, learned rule",225,1,10,1,0,0
+"field, learned rule",226,1,12,3,0,0
+"field, learned rule",227,1,11,1,0,1
+"field, learned rule",228,1,10,1,0,0
+"field, learned rule",229,1,12,1,0,2
+"field, learned rule",230,1,9,0,0,0
+"field, learned rule",231,1,10,1,0,0
+"field, learned rule",232,1,9,0,0,0
+"field, learned rule",233,1,12,2,0,1
+"field, learned rule",234,1,10,1,0,0
+"field, learned rule",235,1,9,0,0,0
+"field, learned rule",236,1,9,0,0,0
+"field, learned rule",237,1,9,0,0,0
+"field, learned rule",238,1,12,2,0,1
+"field, learned rule",239,1,11,2,0,0
+"field, learned rule",240,1,10,1,0,0
+"field, learned rule",241,1,11,2,0,0
+"field, learned rule",242,1,11,1,0,1
+"field, learned rule",243,1,10,1,0,0
+"field, learned rule",244,1,13,3,0,1
+"field, learned rule",245,1,13,2,0,2
+"field, learned rule",246,1,9,0,0,0
+"field, learned rule",247,1,10,1,0,0
+"field, learned rule",248,1,9,0,0,0
+"field, learned rule",249,1,12,3,0,0
+"field, learned rule",250,1,11,1,0,1
+"field, learned rule",251,1,10,1,0,0
+"field, learned rule",252,1,11,1,0,1
+"field, learned rule",253,1,12,1,0,2
+"field, learned rule",254,1,9,0,0,0
+"field, learned rule",255,1,9,0,0,0
+"field, learned rule",256,1,9,0,0,0
+"field, learned rule",257,1,9,0,0,0
+"field, learned rule",258,1,11,1,0,1
+"field, learned rule",259,1,9,0,0,0
+"field, learned rule",260,1,9,0,0,0
+"field, learned rule",261,1,10,1,0,0
+"field, learned rule",262,1,9,0,0,0
+"field, learned rule",263,1,9,0,0,0
+"field, learned rule",264,1,13,3,0,1
+"field, learned rule",265,1,10,1,0,0
+"field, learned rule",266,1,11,2,0,0
+"field, learned rule",267,1,9,0,0,0
+"field, learned rule",268,1,9,0,0,0
+"field, learned rule",269,1,10,1,0,0
+"field, learned rule",270,1,10,1,0,0
+"field, learned rule",271,1,9,0,0,0
+"field, learned rule",272,1,10,1,0,0
+"field, learned rule",273,1,9,0,0,0
+"field, learned rule",274,1,10,1,0,0
+"field, learned rule",275,1,10,0,0,1
+"field, learned rule",276,1,10,1,0,0
+"field, learned rule",277,1,9,0,0,0
+"field, learned rule",278,1,9,0,0,0
+"field, learned rule",279,1,10,1,0,0
+"field, learned rule",280,1,9,0,0,0
+"field, learned rule",281,1,10,1,0,0
+"field, learned rule",282,1,9,0,0,0
+"field, learned rule",283,1,12,3,0,0
+"field, learned rule",284,1,9,0,0,0
+"field, learned rule",285,1,12,1,0,2
+"field, learned rule",286,1,9,0,0,0
+"field, learned rule",287,1,9,0,0,0
+"field, learned rule",288,1,10,1,0,0
+"field, learned rule",289,1,11,2,0,0
+"field, learned rule",290,1,10,1,0,0
+"field, learned rule",291,1,12,2,0,1
+"field, learned rule",292,1,10,1,0,0
+"field, learned rule",293,1,11,2,0,0
+"field, learned rule",294,1,10,1,0,0
+"field, learned rule",295,1,9,0,0,0
+"field, learned rule",296,1,10,0,0,1
+"field, learned rule",297,1,10,1,0,0
+"field, learned rule",298,1,10,1,0,0
+"field, learned rule",299,1,11,1,0,1
+"field, learned rule",300,1,11,2,0,0
+"field, learned rule",301,1,10,1,0,0
+"field, learned rule",302,1,9,0,0,0
+"field, learned rule",303,1,10,1,0,0
+"field, learned rule",304,1,11,1,0,1
+"field, learned rule",305,1,10,1,0,0
+"field, learned rule",306,1,9,0,0,0
+"field, learned rule",307,1,10,0,0,1
+"field, learned rule",308,1,11,1,0,1
+"field, learned rule",309,1,11,2,0,0
+"field, learned rule",310,1,9,0,0,0
+"field, learned rule",311,1,9,0,0,0
+"field, learned rule",312,1,12,2,0,1
+"field, learned rule",313,1,10,1,0,0
+"field, learned rule",314,1,11,2,0,0
+"field, learned rule",315,1,10,1,0,0
+"field, learned rule",316,1,10,1,0,0
+"field, learned rule",317,1,10,1,0,0
+"field, learned rule",318,1,11,2,0,0
+"field, learned rule",319,1,10,1,0,0
+"field, learned rule",320,1,9,0,0,0
+"field, learned rule",321,1,10,1,0,0
+"field, learned rule",322,1,9,0,0,0
+"field, learned rule",323,1,10,1,0,0
+"field, learned rule",324,1,11,2,0,0
+"field, learned rule",325,1,9,0,0,0
+"field, learned rule",326,1,11,2,0,0
+"field, learned rule",327,1,9,0,0,0
+"field, learned rule",328,1,10,1,0,0
+"field, learned rule",329,1,9,0,0,0
+"field, learned rule",330,1,9,0,0,0
+"field, learned rule",331,1,10,1,0,0
+"field, learned rule",332,1,9,0,0,0
+"field, learned rule",333,1,9,0,0,0
+"field, learned rule",334,1,12,3,0,0
+"field, learned rule",335,1,10,1,0,0
+"field, learned rule",336,1,11,2,0,0
+"field, learned rule",337,1,9,0,0,0
+"field, learned rule",338,1,10,1,0,0
+"field, learned rule",339,1,18,7,0,2
+"field, learned rule",340,1,9,0,0,0
+"field, learned rule",341,1,10,1,0,0
+"field, learned rule",342,1,10,1,0,0
+"field, learned rule",343,1,10,1,0,0
+"field, learned rule",344,1,10,1,0,0
+"field, learned rule",345,1,10,1,0,0
+"field, learned rule",346,1,10,1,0,0
+"field, learned rule",347,1,12,3,0,0
+"field, learned rule",348,1,9,0,0,0
+"field, learned rule",349,1,9,0,0,0
+"field, learned rule",350,1,14,4,0,1
+"field, learned rule",351,1,9,0,0,0
+"field, learned rule",352,1,10,0,0,1
+"field, learned rule",353,1,10,1,0,0
+"field, learned rule",354,1,10,1,0,0
+"field, learned rule",355,1,9,0,0,0
+"field, learned rule",356,1,10,0,0,1
+"field, learned rule",357,1,10,1,0,0
+"field, learned rule",358,1,9,0,0,0
+"field, learned rule",359,1,11,2,0,0
+"field, learned rule",360,1,13,3,0,1
+"field, learned rule",361,1,9,0,0,0
+"field, learned rule",362,1,10,1,0,0
+"field, learned rule",363,1,11,2,0,0
+"field, learned rule",364,1,12,3,0,0
+"field, learned rule",365,1,12,3,0,0
+"field, learned rule",366,1,9,0,0,0
+"field, learned rule",367,1,11,2,0,0
+"field, learned rule",368,1,13,3,0,1
+"field, learned rule",369,1,15,5,0,1
+"field, learned rule",370,1,10,1,0,0
+"field, learned rule",371,1,13,3,0,1
+"field, learned rule",372,1,9,0,0,0
+"field, learned rule",373,1,11,2,0,0
+"field, learned rule",374,1,10,1,0,0
+"field, learned rule",375,1,12,3,0,0
+"field, learned rule",376,1,12,3,0,0
+"field, learned rule",377,1,11,1,0,1
+"field, learned rule",378,1,9,0,0,0
+"field, learned rule",379,1,10,0,0,1
+"field, learned rule",380,1,9,0,0,0
+"field, learned rule",381,1,10,0,0,1
+"field, learned rule",382,1,12,1,0,2
+"field, learned rule",383,1,11,2,0,0
+"field, learned rule",384,1,9,0,0,0
+"field, learned rule",385,1,9,0,0,0
+"field, learned rule",386,1,9,0,0,0
+"field, learned rule",387,1,9,0,0,0
+"field, learned rule",388,1,10,1,0,0
+"field, learned rule",389,1,9,0,0,0
+"field, learned rule",390,1,10,1,0,0
+"field, learned rule",391,1,11,2,0,0
+"field, learned rule",392,1,10,1,0,0
+"field, learned rule",393,1,10,1,0,0
+"field, learned rule",394,1,9,0,0,0
+"field, learned rule",395,1,10,1,0,0
+"field, learned rule",396,1,9,0,0,0
+"field, learned rule",397,1,11,2,0,0
+"field, learned rule",398,1,11,1,0,1
+"field, learned rule",399,1,10,1,0,0
+"text: field, fixed specialist",0,1,10,0,0,1
+"text: field, fixed specialist",1,1,11,1,0,1
+"text: field, fixed specialist",2,1,17,8,0,0
+"text: field, fixed specialist",3,1,16,6,0,1
+"text: field, fixed specialist",4,1,19,9,0,1
+"text: field, fixed specialist",5,1,19,9,0,1
+"text: field, fixed specialist",6,1,10,0,0,1
+"text: field, fixed specialist",7,1,11,2,0,0
+"text: field, fixed specialist",8,1,16,4,0,3
+"text: field, fixed specialist",9,1,11,1,0,1
+"text: field, fixed specialist",10,1,11,1,0,1
+"text: field, fixed specialist",11,1,20,9,0,2
+"text: field, fixed specialist",12,1,13,3,0,1
+"text: field, fixed specialist",13,1,10,1,0,0
+"text: field, fixed specialist",14,1,11,1,0,1
+"text: field, fixed specialist",15,1,16,7,0,0
+"text: field, fixed specialist",16,1,12,3,0,0
+"text: field, fixed specialist",17,1,17,6,0,2
+"text: field, fixed specialist",18,1,11,2,0,0
+"text: field, fixed specialist",19,1,10,1,0,0
+"text: field, fixed specialist",20,1,11,2,0,0
+"text: field, fixed specialist",21,1,23,10,0,4
+"text: field, fixed specialist",22,1,31,22,0,0
+"text: field, fixed specialist",23,1,11,1,0,1
+"text: field, fixed specialist",24,1,10,0,0,1
+"text: field, fixed specialist",25,1,16,6,0,1
+"text: field, fixed specialist",26,1,16,6,0,1
+"text: field, fixed specialist",27,1,14,5,0,0
+"text: field, fixed specialist",28,1,12,3,0,0
+"text: field, fixed specialist",29,1,14,5,0,0
+"text: field, fixed specialist",30,1,21,11,0,1
+"text: field, fixed specialist",31,1,11,1,0,1
+"text: field, fixed specialist",32,1,15,6,0,0
+"text: field, fixed specialist",33,1,15,4,0,2
+"text: field, fixed specialist",34,1,11,1,0,1
+"text: field, fixed specialist",35,1,15,5,0,1
+"text: field, fixed specialist",36,1,20,8,0,3
+"text: field, fixed specialist",37,1,14,3,0,2
+"text: field, fixed specialist",38,1,12,2,0,1
+"text: field, fixed specialist",39,1,33,22,0,2
+"text: field, fixed specialist",40,1,20,10,0,1
+"text: field, fixed specialist",41,1,11,2,0,0
+"text: field, fixed specialist",42,1,14,4,0,1
+"text: field, fixed specialist",43,1,10,1,0,0
+"text: field, fixed specialist",44,1,9,0,0,0
+"text: field, fixed specialist",45,1,16,4,0,3
+"text: field, fixed specialist",46,1,11,2,0,0
+"text: field, fixed specialist",47,1,10,1,0,0
+"text: field, fixed specialist",48,1,14,4,0,1
+"text: field, fixed specialist",49,1,14,3,0,2
+"text: field, fixed specialist",50,1,40,28,0,3
+"text: field, fixed specialist",51,1,19,9,0,1
+"text: field, fixed specialist",52,1,17,5,0,3
+"text: field, fixed specialist",53,1,26,14,0,3
+"text: field, fixed specialist",54,1,23,11,0,3
+"text: field, fixed specialist",55,1,11,2,0,0
+"text: field, fixed specialist",56,1,15,5,0,1
+"text: field, fixed specialist",57,1,12,2,0,1
+"text: field, fixed specialist",58,1,27,17,0,1
+"text: field, fixed specialist",59,1,15,6,0,0
+"text: field, fixed specialist",60,1,14,5,0,0
+"text: field, fixed specialist",61,1,23,13,0,1
+"text: field, fixed specialist",62,1,21,11,0,1
+"text: field, fixed specialist",63,1,17,6,0,2
+"text: field, fixed specialist",64,1,16,4,0,3
+"text: field, fixed specialist",65,1,15,4,0,2
+"text: field, fixed specialist",66,1,14,4,0,1
+"text: field, fixed specialist",67,1,20,9,0,2
+"text: field, fixed specialist",68,1,9,0,0,0
+"text: field, fixed specialist",69,1,17,8,0,0
+"text: field, fixed specialist",70,1,17,7,0,1
+"text: field, fixed specialist",71,1,21,10,0,2
+"text: field, fixed specialist",72,1,17,5,0,3
+"text: field, fixed specialist",73,1,17,7,0,1
+"text: field, fixed specialist",74,1,12,2,0,1
+"text: field, fixed specialist",75,1,16,5,0,2
+"text: field, fixed specialist",76,1,16,5,0,2
+"text: field, fixed specialist",77,1,11,2,0,0
+"text: field, fixed specialist",78,1,30,20,0,1
+"text: field, fixed specialist",79,1,13,4,0,0
+"text: field, fixed specialist",80,1,13,3,0,1
+"text: field, fixed specialist",81,1,15,5,0,1
+"text: field, fixed specialist",82,1,28,16,0,3
+"text: field, fixed specialist",83,1,20,11,0,0
+"text: field, fixed specialist",84,1,11,2,0,0
+"text: field, fixed specialist",85,1,14,5,0,0
+"text: field, fixed specialist",86,1,16,6,0,1
+"text: field, fixed specialist",87,1,13,4,0,0
+"text: field, fixed specialist",88,1,13,2,0,2
+"text: field, fixed specialist",89,1,14,3,0,2
+"text: field, fixed specialist",90,1,16,6,0,1
+"text: field, fixed specialist",91,1,21,11,0,1
+"text: field, fixed specialist",92,1,13,4,0,0
+"text: field, fixed specialist",93,1,18,8,0,1
+"text: field, fixed specialist",94,1,14,2,0,3
+"text: field, fixed specialist",95,1,21,10,0,2
+"text: field, fixed specialist",96,1,18,7,0,2
+"text: field, fixed specialist",97,1,11,0,0,2
+"text: field, fixed specialist",98,1,19,9,0,1
+"text: field, fixed specialist",99,1,23,12,0,2
+"text: field, fixed specialist",100,1,19,8,0,2
+"text: field, fixed specialist",101,1,29,17,0,3
+"text: field, fixed specialist",102,1,22,9,0,4
+"text: field, fixed specialist",103,1,16,4,0,3
+"text: field, fixed specialist",104,1,17,7,0,1
+"text: field, fixed specialist",105,1,17,7,0,1
+"text: field, fixed specialist",106,1,10,1,0,0
+"text: field, fixed specialist",107,1,24,13,0,2
+"text: field, fixed specialist",108,1,19,8,0,2
+"text: field, fixed specialist",109,1,23,12,0,2
+"text: field, fixed specialist",110,1,19,7,0,3
+"text: field, fixed specialist",111,1,11,1,0,1
+"text: field, fixed specialist",112,1,19,6,0,4
+"text: field, fixed specialist",113,1,10,1,0,0
+"text: field, fixed specialist",114,1,22,9,0,4
+"text: field, fixed specialist",115,1,12,3,0,0
+"text: field, fixed specialist",116,1,19,9,0,1
+"text: field, fixed specialist",117,1,22,10,0,3
+"text: field, fixed specialist",118,1,11,2,0,0
+"text: field, fixed specialist",119,1,15,6,0,0
+"text: field, fixed specialist",120,1,10,0,0,1
+"text: field, fixed specialist",121,1,9,0,0,0
+"text: field, fixed specialist",122,1,12,3,0,0
+"text: field, fixed specialist",123,1,10,1,0,0
+"text: field, fixed specialist",124,1,10,0,0,1
+"text: field, fixed specialist",125,1,17,7,0,1
+"text: field, fixed specialist",126,1,17,6,0,2
+"text: field, fixed specialist",127,1,14,5,0,0
+"text: field, fixed specialist",128,1,15,5,0,1
+"text: field, fixed specialist",129,1,12,2,0,1
+"text: field, fixed specialist",130,1,19,7,0,3
+"text: field, fixed specialist",131,1,10,1,0,0
+"text: field, fixed specialist",132,1,12,3,0,0
+"text: field, fixed specialist",133,1,11,0,0,2
+"text: field, fixed specialist",134,1,13,3,0,1
+"text: field, fixed specialist",135,1,24,13,0,2
+"text: field, fixed specialist",136,1,21,12,0,0
+"text: field, fixed specialist",137,1,15,5,0,1
+"text: field, fixed specialist",138,1,17,5,0,3
+"text: field, fixed specialist",139,1,14,4,0,1
+"text: field, fixed specialist",140,1,20,9,0,2
+"text: field, fixed specialist",141,1,15,5,0,1
+"text: field, fixed specialist",142,1,16,6,0,1
+"text: field, fixed specialist",143,1,13,4,0,0
+"text: field, fixed specialist",144,1,18,8,0,1
+"text: field, fixed specialist",145,1,14,4,0,1
+"text: field, fixed specialist",146,1,11,2,0,0
+"text: field, fixed specialist",147,1,13,4,0,0
+"text: field, fixed specialist",148,1,16,5,0,2
+"text: field, fixed specialist",149,1,20,10,0,1
+"text: field, fixed specialist",150,1,15,4,0,2
+"text: field, fixed specialist",151,1,21,10,0,2
+"text: field, fixed specialist",152,1,10,0,0,1
+"text: field, fixed specialist",153,1,16,6,0,1
+"text: field, fixed specialist",154,1,21,9,0,3
+"text: field, fixed specialist",155,1,20,11,0,0
+"text: field, fixed specialist",156,1,13,3,0,1
+"text: field, fixed specialist",157,1,11,2,0,0
+"text: field, fixed specialist",158,1,14,5,0,0
+"text: field, fixed specialist",159,1,16,6,0,1
+"text: field, fixed specialist",160,1,11,1,0,1
+"text: field, fixed specialist",161,1,13,4,0,0
+"text: field, fixed specialist",162,1,25,14,0,2
+"text: field, fixed specialist",163,1,11,2,0,0
+"text: field, fixed specialist",164,1,15,5,0,1
+"text: field, fixed specialist",165,1,13,4,0,0
+"text: field, fixed specialist",166,1,14,2,0,3
+"text: field, fixed specialist",167,1,14,5,0,0
+"text: field, fixed specialist",168,1,13,3,0,1
+"text: field, fixed specialist",169,1,18,8,0,1
+"text: field, fixed specialist",170,1,17,7,0,1
+"text: field, fixed specialist",171,1,10,1,0,0
+"text: field, fixed specialist",172,1,11,1,0,1
+"text: field, fixed specialist",173,1,11,2,0,0
+"text: field, fixed specialist",174,1,17,7,0,1
+"text: field, fixed specialist",175,1,11,0,0,2
+"text: field, fixed specialist",176,1,15,5,0,1
+"text: field, fixed specialist",177,1,15,6,0,0
+"text: field, fixed specialist",178,1,9,0,0,0
+"text: field, fixed specialist",179,1,29,18,0,2
+"text: field, fixed specialist",180,1,18,9,0,0
+"text: field, fixed specialist",181,1,19,9,0,1
+"text: field, fixed specialist",182,1,10,0,0,1
+"text: field, fixed specialist",183,1,17,6,0,2
+"text: field, fixed specialist",184,1,14,5,0,0
+"text: field, fixed specialist",185,1,17,7,0,1
+"text: field, fixed specialist",186,1,11,2,0,0
+"text: field, fixed specialist",187,1,16,5,0,2
+"text: field, fixed specialist",188,1,16,6,0,1
+"text: field, fixed specialist",189,1,10,1,0,0
+"text: field, fixed specialist",190,1,11,2,0,0
+"text: field, fixed specialist",191,1,12,3,0,0
+"text: field, fixed specialist",192,1,16,7,0,0
+"text: field, fixed specialist",193,1,18,7,0,2
+"text: field, fixed specialist",194,1,19,8,0,2
+"text: field, fixed specialist",195,1,13,4,0,0
+"text: field, fixed specialist",196,1,15,5,0,1
+"text: field, fixed specialist",197,1,12,2,0,1
+"text: field, fixed specialist",198,1,18,8,0,1
+"text: field, fixed specialist",199,1,20,7,0,4
+"text: field, fixed specialist",200,1,12,3,0,0
+"text: field, fixed specialist",201,1,13,4,0,0
+"text: field, fixed specialist",202,1,13,4,0,0
+"text: field, fixed specialist",203,1,16,4,0,3
+"text: field, fixed specialist",204,1,14,3,0,2
+"text: field, fixed specialist",205,1,19,9,0,1
+"text: field, fixed specialist",206,1,34,22,0,3
+"text: field, fixed specialist",207,1,14,4,0,1
+"text: field, fixed specialist",208,1,15,6,0,0
+"text: field, fixed specialist",209,1,25,15,0,1
+"text: field, fixed specialist",210,1,17,6,0,2
+"text: field, fixed specialist",211,1,15,5,0,1
+"text: field, fixed specialist",212,1,24,14,0,1
+"text: field, fixed specialist",213,1,22,11,0,2
+"text: field, fixed specialist",214,1,13,4,0,0
+"text: field, fixed specialist",215,1,18,8,0,1
+"text: field, fixed specialist",216,1,27,15,0,3
+"text: field, fixed specialist",217,1,16,7,0,0
+"text: field, fixed specialist",218,1,22,13,0,0
+"text: field, fixed specialist",219,1,24,14,0,1
+"text: field, fixed specialist",220,1,10,1,0,0
+"text: field, fixed specialist",221,1,14,5,0,0
+"text: field, fixed specialist",222,1,20,10,0,1
+"text: field, fixed specialist",223,1,10,0,0,1
+"text: field, fixed specialist",224,1,31,18,0,4
+"text: field, fixed specialist",225,1,16,6,0,1
+"text: field, fixed specialist",226,1,12,2,0,1
+"text: field, fixed specialist",227,1,13,2,0,2
+"text: field, fixed specialist",228,1,23,12,0,2
+"text: field, fixed specialist",229,1,17,6,0,2
+"text: field, fixed specialist",230,1,9,0,0,0
+"text: field, fixed specialist",231,1,10,1,0,0
+"text: field, fixed specialist",232,1,17,8,0,0
+"text: field, fixed specialist",233,1,26,14,0,3
+"text: field, fixed specialist",234,1,21,9,0,3
+"text: field, fixed specialist",235,1,12,2,0,1
+"text: field, fixed specialist",236,1,17,6,0,2
+"text: field, fixed specialist",237,1,14,4,0,1
+"text: field, fixed specialist",238,1,11,2,0,0
+"text: field, fixed specialist",239,1,11,2,0,0
+"text: field, fixed specialist",240,1,14,4,0,1
+"text: field, fixed specialist",241,1,24,13,0,2
+"text: field, fixed specialist",242,1,11,1,0,1
+"text: field, fixed specialist",243,1,21,10,0,2
+"text: field, fixed specialist",244,1,13,3,0,1
+"text: field, fixed specialist",245,1,13,4,0,0
+"text: field, fixed specialist",246,1,26,16,0,1
+"text: field, fixed specialist",247,1,12,3,0,0
+"text: field, fixed specialist",248,1,23,11,0,3
+"text: field, fixed specialist",249,1,16,6,0,1
+"text: field, fixed specialist",250,1,15,3,0,3
+"text: field, fixed specialist",251,1,15,5,0,1
+"text: field, fixed specialist",252,1,10,1,0,0
+"text: field, fixed specialist",253,1,15,3,0,3
+"text: field, fixed specialist",254,1,33,22,0,2
+"text: field, fixed specialist",255,1,18,6,0,3
+"text: field, fixed specialist",256,1,15,5,0,1
+"text: field, fixed specialist",257,1,24,10,0,5
+"text: field, fixed specialist",258,1,20,8,0,3
+"text: field, fixed specialist",259,1,10,1,0,0
+"text: field, fixed specialist",260,1,19,8,0,2
+"text: field, fixed specialist",261,1,12,2,0,1
+"text: field, fixed specialist",262,1,11,2,0,0
+"text: field, fixed specialist",263,1,22,11,0,2
+"text: field, fixed specialist",264,1,17,6,0,2
+"text: field, fixed specialist",265,1,16,6,0,1
+"text: field, fixed specialist",266,1,23,11,0,3
+"text: field, fixed specialist",267,1,18,9,0,0
+"text: field, fixed specialist",268,1,15,6,0,0
+"text: field, fixed specialist",269,1,16,7,0,0
+"text: field, fixed specialist",270,1,12,3,0,0
+"text: field, fixed specialist",271,1,10,1,0,0
+"text: field, fixed specialist",272,1,23,12,0,2
+"text: field, fixed specialist",273,1,20,10,0,1
+"text: field, fixed specialist",274,1,14,5,0,0
+"text: field, fixed specialist",275,1,30,18,0,3
+"text: field, fixed specialist",276,1,13,3,0,1
+"text: field, fixed specialist",277,1,10,1,0,0
+"text: field, fixed specialist",278,1,21,10,0,2
+"text: field, fixed specialist",279,1,12,3,0,0
+"text: field, fixed specialist",280,1,22,10,0,3
+"text: field, fixed specialist",281,1,10,1,0,0
+"text: field, fixed specialist",282,1,22,12,0,1
+"text: field, fixed specialist",283,1,22,12,0,1
+"text: field, fixed specialist",284,1,17,7,0,1
+"text: field, fixed specialist",285,1,15,5,0,1
+"text: field, fixed specialist",286,1,10,0,0,1
+"text: field, fixed specialist",287,1,10,1,0,0
+"text: field, fixed specialist",288,1,19,9,0,1
+"text: field, fixed specialist",289,1,13,4,0,0
+"text: field, fixed specialist",290,1,34,24,0,1
+"text: field, fixed specialist",291,1,23,10,0,4
+"text: field, fixed specialist",292,1,10,1,0,0
+"text: field, fixed specialist",293,1,30,18,0,3
+"text: field, fixed specialist",294,1,15,4,0,2
+"text: field, fixed specialist",295,1,13,3,0,1
+"text: field, fixed specialist",296,1,26,14,0,3
+"text: field, fixed specialist",297,1,11,1,0,1
+"text: field, fixed specialist",298,1,33,23,0,1
+"text: field, fixed specialist",299,1,17,6,0,2
+"text: field, fixed specialist",300,1,10,1,0,0
+"text: field, fixed specialist",301,1,25,15,0,1
+"text: field, fixed specialist",302,1,18,7,0,2
+"text: field, fixed specialist",303,1,17,7,0,1
+"text: field, fixed specialist",304,1,17,6,0,2
+"text: field, fixed specialist",305,1,16,5,0,2
+"text: field, fixed specialist",306,1,20,10,0,1
+"text: field, fixed specialist",307,1,12,2,0,1
+"text: field, fixed specialist",308,1,13,2,0,2
+"text: field, fixed specialist",309,1,29,20,0,0
+"text: field, fixed specialist",310,1,12,2,0,1
+"text: field, fixed specialist",311,1,14,5,0,0
+"text: field, fixed specialist",312,1,19,7,0,3
+"text: field, fixed specialist",313,1,13,4,0,0
+"text: field, fixed specialist",314,1,11,2,0,0
+"text: field, fixed specialist",315,1,11,2,0,0
+"text: field, fixed specialist",316,1,11,2,0,0
+"text: field, fixed specialist",317,1,24,13,0,2
+"text: field, fixed specialist",318,1,11,2,0,0
+"text: field, fixed specialist",319,1,12,2,0,1
+"text: field, fixed specialist",320,1,23,10,0,4
+"text: field, fixed specialist",321,1,14,5,0,0
+"text: field, fixed specialist",322,1,24,14,0,1
+"text: field, fixed specialist",323,1,15,5,0,1
+"text: field, fixed specialist",324,1,33,23,0,1
+"text: field, fixed specialist",325,1,13,3,0,1
+"text: field, fixed specialist",326,1,21,11,0,1
+"text: field, fixed specialist",327,1,13,3,0,1
+"text: field, fixed specialist",328,1,15,4,0,2
+"text: field, fixed specialist",329,1,9,0,0,0
+"text: field, fixed specialist",330,1,12,3,0,0
+"text: field, fixed specialist",331,1,17,7,0,1
+"text: field, fixed specialist",332,1,17,7,0,1
+"text: field, fixed specialist",333,1,9,0,0,0
+"text: field, fixed specialist",334,1,15,6,0,0
+"text: field, fixed specialist",335,1,20,10,0,1
+"text: field, fixed specialist",336,1,21,9,0,3
+"text: field, fixed specialist",337,1,9,0,0,0
+"text: field, fixed specialist",338,1,17,8,0,0
+"text: field, fixed specialist",339,1,17,5,0,3
+"text: field, fixed specialist",340,1,14,3,0,2
+"text: field, fixed specialist",341,1,28,16,0,3
+"text: field, fixed specialist",342,1,12,1,0,2
+"text: field, fixed specialist",343,1,19,9,0,1
+"text: field, fixed specialist",344,1,20,8,0,3
+"text: field, fixed specialist",345,1,19,8,0,2
+"text: field, fixed specialist",346,1,14,4,0,1
+"text: field, fixed specialist",347,1,11,2,0,0
+"text: field, fixed specialist",348,1,19,8,0,2
+"text: field, fixed specialist",349,1,13,4,0,0
+"text: field, fixed specialist",350,1,17,6,0,2
+"text: field, fixed specialist",351,1,17,6,0,2
+"text: field, fixed specialist",352,1,12,3,0,0
+"text: field, fixed specialist",353,1,12,3,0,0
+"text: field, fixed specialist",354,1,12,3,0,0
+"text: field, fixed specialist",355,1,19,8,0,2
+"text: field, fixed specialist",356,1,20,10,0,1
+"text: field, fixed specialist",357,1,14,4,0,1
+"text: field, fixed specialist",358,1,19,9,0,1
+"text: field, fixed specialist",359,1,19,8,0,2
+"text: field, fixed specialist",360,1,30,20,0,1
+"text: field, fixed specialist",361,1,15,5,0,1
+"text: field, fixed specialist",362,1,13,4,0,0
+"text: field, fixed specialist",363,1,13,4,0,0
+"text: field, fixed specialist",364,1,12,3,0,0
+"text: field, fixed specialist",365,1,22,9,0,4
+"text: field, fixed specialist",366,1,14,5,0,0
+"text: field, fixed specialist",367,1,14,4,0,1
+"text: field, fixed specialist",368,1,10,1,0,0
+"text: field, fixed specialist",369,1,25,14,0,2
+"text: field, fixed specialist",370,1,26,14,0,3
+"text: field, fixed specialist",371,1,20,8,0,3
+"text: field, fixed specialist",372,1,17,7,0,1
+"text: field, fixed specialist",373,1,15,3,0,3
+"text: field, fixed specialist",374,1,12,3,0,0
+"text: field, fixed specialist",375,1,14,5,0,0
+"text: field, fixed specialist",376,1,15,4,0,2
+"text: field, fixed specialist",377,1,12,2,0,1
+"text: field, fixed specialist",378,1,9,0,0,0
+"text: field, fixed specialist",379,1,17,7,0,1
+"text: field, fixed specialist",380,1,20,10,0,1
+"text: field, fixed specialist",381,1,18,7,0,2
+"text: field, fixed specialist",382,1,33,22,0,2
+"text: field, fixed specialist",383,1,16,6,0,1
+"text: field, fixed specialist",384,1,10,1,0,0
+"text: field, fixed specialist",385,1,10,1,0,0
+"text: field, fixed specialist",386,1,9,0,0,0
+"text: field, fixed specialist",387,1,11,2,0,0
+"text: field, fixed specialist",388,1,24,14,0,1
+"text: field, fixed specialist",389,1,15,4,0,2
+"text: field, fixed specialist",390,1,22,10,0,3
+"text: field, fixed specialist",391,1,11,2,0,0
+"text: field, fixed specialist",392,1,23,12,0,2
+"text: field, fixed specialist",393,1,25,15,0,1
+"text: field, fixed specialist",394,1,24,14,0,1
+"text: field, fixed specialist",395,1,26,14,0,3
+"text: field, fixed specialist",396,1,10,0,0,1
+"text: field, fixed specialist",397,1,13,4,0,0
+"text: field, fixed specialist",398,1,15,3,0,3
+"text: field, fixed specialist",399,1,10,1,0,0
+text: field,0,1,10,0,0,1
+text: field,1,1,11,1,0,1
+text: field,2,1,19,8,0,2
+text: field,3,1,16,6,0,1
+text: field,4,1,13,4,0,0
+text: field,5,1,22,11,0,2
+text: field,6,1,10,0,0,1
+text: field,7,1,15,4,0,2
+text: field,8,1,18,5,0,4
+text: field,9,1,13,3,0,1
+text: field,10,1,11,1,0,1
+text: field,11,1,12,3,0,0
+text: field,12,1,11,2,0,0
+text: field,13,1,10,1,0,0
+text: field,14,1,12,2,0,1
+text: field,15,1,11,2,0,0
+text: field,16,1,14,5,0,0
+text: field,17,1,17,5,0,3
+text: field,18,1,11,1,0,1
+text: field,19,1,12,2,0,1
+text: field,20,1,11,2,0,0
+text: field,21,1,12,3,0,0
+text: field,22,1,17,7,0,1
+text: field,23,1,11,1,0,1
+text: field,24,1,10,0,0,1
+text: field,25,1,23,12,0,2
+text: field,26,1,13,3,0,1
+text: field,27,1,12,3,0,0
+text: field,28,1,13,4,0,0
+text: field,29,1,16,7,0,0
+text: field,30,1,14,5,0,0
+text: field,31,1,11,1,0,1
+text: field,32,1,11,2,0,0
+text: field,33,1,16,5,0,2
+text: field,34,1,12,2,0,1
+text: field,35,1,12,3,0,0
+text: field,36,1,13,2,0,2
+text: field,37,1,13,2,0,2
+text: field,38,1,12,2,0,1
+text: field,39,1,15,6,0,0
+text: field,40,1,13,3,0,1
+text: field,41,1,14,4,0,1
+text: field,42,1,11,1,0,1
+text: field,43,1,10,1,0,0
+text: field,44,1,9,0,0,0
+text: field,45,1,18,7,0,2
+text: field,46,1,11,2,0,0
+text: field,47,1,12,2,0,1
+text: field,48,1,12,2,0,1
+text: field,49,1,12,2,0,1
+text: field,50,1,21,8,0,4
+text: field,51,1,21,12,0,0
+text: field,52,1,10,1,0,0
+text: field,53,1,14,4,0,1
+text: field,54,1,17,7,0,1
+text: field,55,1,13,4,0,0
+text: field,56,1,12,2,0,1
+text: field,57,1,17,5,0,3
+text: field,58,1,14,5,0,0
+text: field,59,1,12,2,0,1
+text: field,60,1,17,6,0,2
+text: field,61,1,11,2,0,0
+text: field,62,1,16,7,0,0
+text: field,63,1,15,4,0,2
+text: field,64,1,19,7,0,3
+text: field,65,1,14,2,0,3
+text: field,66,1,11,2,0,0
+text: field,67,1,14,5,0,0
+text: field,68,1,9,0,0,0
+text: field,69,1,12,3,0,0
+text: field,70,1,12,2,0,1
+text: field,71,1,15,5,0,1
+text: field,72,1,15,4,0,2
+text: field,73,1,11,2,0,0
+text: field,74,1,12,2,0,1
+text: field,75,1,14,4,0,1
+text: field,76,1,14,4,0,1
+text: field,77,1,11,2,0,0
+text: field,78,1,15,5,0,1
+text: field,79,1,11,2,0,0
+text: field,80,1,16,5,0,2
+text: field,81,1,12,3,0,0
+text: field,82,1,16,5,0,2
+text: field,83,1,14,5,0,0
+text: field,84,1,10,1,0,0
+text: field,85,1,16,6,0,1
+text: field,86,1,13,4,0,0
+text: field,87,1,22,11,0,2
+text: field,88,1,13,2,0,2
+text: field,89,1,11,1,0,1
+text: field,90,1,11,2,0,0
+text: field,91,1,15,6,0,0
+text: field,92,1,16,7,0,0
+text: field,93,1,12,3,0,0
+text: field,94,1,15,4,0,2
+text: field,95,1,16,6,0,1
+text: field,96,1,12,1,0,2
+text: field,97,1,11,0,0,2
+text: field,98,1,16,6,0,1
+text: field,99,1,17,6,0,2
+text: field,100,1,16,7,0,0
+text: field,101,1,15,4,0,2
+text: field,102,1,21,8,0,4
+text: field,103,1,14,3,0,2
+text: field,104,1,13,3,0,1
+text: field,105,1,10,1,0,0
+text: field,106,1,11,2,0,0
+text: field,107,1,18,6,0,3
+text: field,108,1,12,3,0,0
+text: field,109,1,17,6,0,2
+text: field,110,1,14,4,0,1
+text: field,111,1,13,3,0,1
+text: field,112,1,16,2,0,5
+text: field,113,1,10,1,0,0
+text: field,114,1,12,3,0,0
+text: field,115,1,13,4,0,0
+text: field,116,1,10,1,0,0
+text: field,117,1,14,3,0,2
+text: field,118,1,11,2,0,0
+text: field,119,1,15,6,0,0
+text: field,120,1,10,0,0,1
+text: field,121,1,9,0,0,0
+text: field,122,1,11,2,0,0
+text: field,123,1,10,1,0,0
+text: field,124,1,10,0,0,1
+text: field,125,1,11,2,0,0
+text: field,126,1,12,3,0,0
+text: field,127,1,11,2,0,0
+text: field,128,1,16,5,0,2
+text: field,129,1,12,2,0,1
+text: field,130,1,13,2,0,2
+text: field,131,1,13,3,0,1
+text: field,132,1,14,5,0,0
+text: field,133,1,11,0,0,2
+text: field,134,1,14,4,0,1
+text: field,135,1,20,9,0,2
+text: field,136,1,13,4,0,0
+text: field,137,1,17,5,0,3
+text: field,138,1,13,3,0,1
+text: field,139,1,18,6,0,3
+text: field,140,1,12,3,0,0
+text: field,141,1,11,2,0,0
+text: field,142,1,10,1,0,0
+text: field,143,1,16,6,0,1
+text: field,144,1,15,5,0,1
+text: field,145,1,13,3,0,1
+text: field,146,1,10,1,0,0
+text: field,147,1,10,1,0,0
+text: field,148,1,12,2,0,1
+text: field,149,1,11,2,0,0
+text: field,150,1,15,5,0,1
+text: field,151,1,19,8,0,2
+text: field,152,1,10,0,0,1
+text: field,153,1,14,5,0,0
+text: field,154,1,18,5,0,4
+text: field,155,1,18,7,0,2
+text: field,156,1,10,1,0,0
+text: field,157,1,13,4,0,0
+text: field,158,1,12,3,0,0
+text: field,159,1,12,3,0,0
+text: field,160,1,11,1,0,1
+text: field,161,1,15,5,0,1
+text: field,162,1,13,3,0,1
+text: field,163,1,10,1,0,0
+text: field,164,1,14,5,0,0
+text: field,165,1,14,5,0,0
+text: field,166,1,14,2,0,3
+text: field,167,1,11,2,0,0
+text: field,168,1,14,4,0,1
+text: field,169,1,13,3,0,1
+text: field,170,1,12,2,0,1
+text: field,171,1,13,3,0,1
+text: field,172,1,11,1,0,1
+text: field,173,1,13,4,0,0
+text: field,174,1,12,3,0,0
+text: field,175,1,11,0,0,2
+text: field,176,1,15,5,0,1
+text: field,177,1,15,5,0,1
+text: field,178,1,9,0,0,0
+text: field,179,1,13,4,0,0
+text: field,180,1,13,4,0,0
+text: field,181,1,18,8,0,1
+text: field,182,1,10,0,0,1
+text: field,183,1,18,8,0,1
+text: field,184,1,13,4,0,0
+text: field,185,1,15,5,0,1
+text: field,186,1,15,5,0,1
+text: field,187,1,22,8,0,5
+text: field,188,1,11,2,0,0
+text: field,189,1,10,1,0,0
+text: field,190,1,12,3,0,0
+text: field,191,1,11,2,0,0
+text: field,192,1,11,2,0,0
+text: field,193,1,19,8,0,2
+text: field,194,1,13,4,0,0
+text: field,195,1,11,2,0,0
+text: field,196,1,14,4,0,1
+text: field,197,1,16,6,0,1
+text: field,198,1,16,6,0,1
+text: field,199,1,12,2,0,1
+text: field,200,1,14,4,0,1
+text: field,201,1,11,2,0,0
+text: field,202,1,16,7,0,0
+text: field,203,1,19,7,0,3
+text: field,204,1,13,2,0,2
+text: field,205,1,11,2,0,0
+text: field,206,1,16,7,0,0
+text: field,207,1,11,2,0,0
+text: field,208,1,15,5,0,1
+text: field,209,1,16,6,0,1
+text: field,210,1,12,3,0,0
+text: field,211,1,23,11,0,3
+text: field,212,1,10,1,0,0
+text: field,213,1,17,8,0,0
+text: field,214,1,10,1,0,0
+text: field,215,1,11,2,0,0
+text: field,216,1,12,2,0,1
+text: field,217,1,14,5,0,0
+text: field,218,1,12,3,0,0
+text: field,219,1,15,4,0,2
+text: field,220,1,10,1,0,0
+text: field,221,1,13,4,0,0
+text: field,222,1,18,9,0,0
+text: field,223,1,10,0,0,1
+text: field,224,1,12,2,0,1
+text: field,225,1,17,6,0,2
+text: field,226,1,16,5,0,2
+text: field,227,1,14,3,0,2
+text: field,228,1,18,7,0,2
+text: field,229,1,16,6,0,1
+text: field,230,1,9,0,0,0
+text: field,231,1,10,1,0,0
+text: field,232,1,13,4,0,0
+text: field,233,1,18,8,0,1
+text: field,234,1,17,7,0,1
+text: field,235,1,11,1,0,1
+text: field,236,1,12,3,0,0
+text: field,237,1,12,2,0,1
+text: field,238,1,14,4,0,1
+text: field,239,1,13,4,0,0
+text: field,240,1,11,2,0,0
+text: field,241,1,17,7,0,1
+text: field,242,1,14,3,0,2
+text: field,243,1,14,5,0,0
+text: field,244,1,16,6,0,1
+text: field,245,1,17,7,0,1
+text: field,246,1,11,1,0,1
+text: field,247,1,13,4,0,0
+text: field,248,1,14,3,0,2
+text: field,249,1,17,8,0,0
+text: field,250,1,16,4,0,3
+text: field,251,1,15,6,0,0
+text: field,252,1,10,1,0,0
+text: field,253,1,15,4,0,2
+text: field,254,1,12,3,0,0
+text: field,255,1,12,2,0,1
+text: field,256,1,11,2,0,0
+text: field,257,1,14,2,0,3
+text: field,258,1,16,4,0,3
+text: field,259,1,10,1,0,0
+text: field,260,1,13,3,0,1
+text: field,261,1,13,3,0,1
+text: field,262,1,10,1,0,0
+text: field,263,1,12,3,0,0
+text: field,264,1,18,6,0,3
+text: field,265,1,13,3,0,1
+text: field,266,1,14,5,0,0
+text: field,267,1,13,4,0,0
+text: field,268,1,12,3,0,0
+text: field,269,1,18,7,0,2
+text: field,270,1,11,2,0,0
+text: field,271,1,10,1,0,0
+text: field,272,1,18,8,0,1
+text: field,273,1,13,4,0,0
+text: field,274,1,14,5,0,0
+text: field,275,1,15,5,0,1
+text: field,276,1,15,4,0,2
+text: field,277,1,10,1,0,0
+text: field,278,1,11,2,0,0
+text: field,279,1,12,3,0,0
+text: field,280,1,13,2,0,2
+text: field,281,1,10,1,0,0
+text: field,282,1,13,4,0,0
+text: field,283,1,19,7,0,3
+text: field,284,1,11,1,0,1
+text: field,285,1,14,4,0,1
+text: field,286,1,10,0,0,1
+text: field,287,1,10,1,0,0
+text: field,288,1,12,3,0,0
+text: field,289,1,16,6,0,1
+text: field,290,1,14,5,0,0
+text: field,291,1,17,6,0,2
+text: field,292,1,12,3,0,0
+text: field,293,1,17,7,0,1
+text: field,294,1,12,3,0,0
+text: field,295,1,11,1,0,1
+text: field,296,1,12,2,0,1
+text: field,297,1,12,3,0,0
+text: field,298,1,14,5,0,0
+text: field,299,1,17,6,0,2
+text: field,300,1,10,1,0,0
+text: field,301,1,16,6,0,1
+text: field,302,1,13,1,0,3
+text: field,303,1,15,6,0,0
+text: field,304,1,17,6,0,2
+text: field,305,1,14,4,0,1
+text: field,306,1,12,3,0,0
+text: field,307,1,12,2,0,1
+text: field,308,1,15,4,0,2
+text: field,309,1,18,9,0,0
+text: field,310,1,14,3,0,2
+text: field,311,1,10,1,0,0
+text: field,312,1,15,5,0,1
+text: field,313,1,12,3,0,0
+text: field,314,1,12,3,0,0
+text: field,315,1,14,5,0,0
+text: field,316,1,11,2,0,0
+text: field,317,1,13,4,0,0
+text: field,318,1,13,4,0,0
+text: field,319,1,14,4,0,1
+text: field,320,1,13,3,0,1
+text: field,321,1,14,5,0,0
+text: field,322,1,12,3,0,0
+text: field,323,1,14,5,0,0
+text: field,324,1,11,2,0,0
+text: field,325,1,12,2,0,1
+text: field,326,1,20,8,0,3
+text: field,327,1,11,2,0,0
+text: field,328,1,13,3,0,1
+text: field,329,1,9,0,0,0
+text: field,330,1,11,2,0,0
+text: field,331,1,13,4,0,0
+text: field,332,1,13,3,0,1
+text: field,333,1,9,0,0,0
+text: field,334,1,17,7,0,1
+text: field,335,1,16,6,0,1
+text: field,336,1,16,5,0,2
+text: field,337,1,9,0,0,0
+text: field,338,1,12,3,0,0
+text: field,339,1,18,8,0,1
+text: field,340,1,11,1,0,1
+text: field,341,1,12,3,0,0
+text: field,342,1,15,3,0,3
+text: field,343,1,14,5,0,0
+text: field,344,1,13,3,0,1
+text: field,345,1,14,4,0,1
+text: field,346,1,15,5,0,1
+text: field,347,1,16,5,0,2
+text: field,348,1,13,3,0,1
+text: field,349,1,12,3,0,0
+text: field,350,1,13,4,0,0
+text: field,351,1,13,2,0,2
+text: field,352,1,13,2,0,2
+text: field,353,1,13,4,0,0
+text: field,354,1,11,2,0,0
+text: field,355,1,12,1,0,2
+text: field,356,1,14,5,0,0
+text: field,357,1,11,2,0,0
+text: field,358,1,11,2,0,0
+text: field,359,1,16,6,0,1
+text: field,360,1,17,6,0,2
+text: field,361,1,13,3,0,1
+text: field,362,1,14,4,0,1
+text: field,363,1,13,4,0,0
+text: field,364,1,17,7,0,1
+text: field,365,1,18,6,0,3
+text: field,366,1,11,2,0,0
+text: field,367,1,17,7,0,1
+text: field,368,1,10,1,0,0
+text: field,369,1,22,10,0,3
+text: field,370,1,15,5,0,1
+text: field,371,1,21,10,0,2
+text: field,372,1,11,2,0,0
+text: field,373,1,14,2,0,3
+text: field,374,1,13,3,0,1
+text: field,375,1,19,9,0,1
+text: field,376,1,23,9,0,5
+text: field,377,1,13,3,0,1
+text: field,378,1,9,0,0,0
+text: field,379,1,13,3,0,1
+text: field,380,1,12,2,0,1
+text: field,381,1,11,2,0,0
+text: field,382,1,16,6,0,1
+text: field,383,1,16,5,0,2
+text: field,384,1,10,1,0,0
+text: field,385,1,10,1,0,0
+text: field,386,1,9,0,0,0
+text: field,387,1,10,1,0,0
+text: field,388,1,16,6,0,1
+text: field,389,1,12,2,0,1
+text: field,390,1,12,2,0,1
+text: field,391,1,10,1,0,0
+text: field,392,1,14,5,0,0
+text: field,393,1,16,7,0,0
+text: field,394,1,11,2,0,0
+text: field,395,1,16,6,0,1
+text: field,396,1,10,0,0,1
+text: field,397,1,12,3,0,0
+text: field,398,1,12,1,0,2
+text: field,399,1,13,3,0,1
+"text: handwritten graph, 4 tries",0,1,9,0,0,0
+"text: handwritten graph, 4 tries",1,1,10,1,0,0
+"text: handwritten graph, 4 tries",2,1,17,8,0,0
+"text: handwritten graph, 4 tries",3,0,6,4,0,0
+"text: handwritten graph, 4 tries",4,1,13,4,0,0
+"text: handwritten graph, 4 tries",5,0,19,11,0,0
+"text: handwritten graph, 4 tries",6,1,9,0,0,0
+"text: handwritten graph, 4 tries",7,1,13,4,0,0
+"text: handwritten graph, 4 tries",8,1,14,5,0,0
+"text: handwritten graph, 4 tries",9,1,12,3,0,0
+"text: handwritten graph, 4 tries",10,1,10,1,0,0
+"text: handwritten graph, 4 tries",11,1,12,3,0,0
+"text: handwritten graph, 4 tries",12,1,11,2,0,0
+"text: handwritten graph, 4 tries",13,1,10,1,0,0
+"text: handwritten graph, 4 tries",14,1,11,2,0,0
+"text: handwritten graph, 4 tries",15,1,11,2,0,0
+"text: handwritten graph, 4 tries",16,1,14,5,0,0
+"text: handwritten graph, 4 tries",17,1,14,5,0,0
+"text: handwritten graph, 4 tries",18,1,10,1,0,0
+"text: handwritten graph, 4 tries",19,1,11,2,0,0
+"text: handwritten graph, 4 tries",20,1,11,2,0,0
+"text: handwritten graph, 4 tries",21,1,12,3,0,0
+"text: handwritten graph, 4 tries",22,0,10,5,0,0
+"text: handwritten graph, 4 tries",23,1,10,1,0,0
+"text: handwritten graph, 4 tries",24,1,9,0,0,0
+"text: handwritten graph, 4 tries",25,0,5,4,0,0
+"text: handwritten graph, 4 tries",26,1,12,3,0,0
+"text: handwritten graph, 4 tries",27,1,12,3,0,0
+"text: handwritten graph, 4 tries",28,1,13,4,0,0
+"text: handwritten graph, 4 tries",29,0,14,6,0,0
+"text: handwritten graph, 4 tries",30,1,14,5,0,0
+"text: handwritten graph, 4 tries",31,1,10,1,0,0
+"text: handwritten graph, 4 tries",32,1,11,2,0,0
+"text: handwritten graph, 4 tries",33,1,14,5,0,0
+"text: handwritten graph, 4 tries",34,1,11,2,0,0
+"text: handwritten graph, 4 tries",35,1,12,3,0,0
+"text: handwritten graph, 4 tries",36,1,11,2,0,0
+"text: handwritten graph, 4 tries",37,1,11,2,0,0
+"text: handwritten graph, 4 tries",38,1,11,2,0,0
+"text: handwritten graph, 4 tries",39,1,15,6,0,0
+"text: handwritten graph, 4 tries",40,1,12,3,0,0
+"text: handwritten graph, 4 tries",41,1,13,4,0,0
+"text: handwritten graph, 4 tries",42,1,10,1,0,0
+"text: handwritten graph, 4 tries",43,1,10,1,0,0
+"text: handwritten graph, 4 tries",44,1,9,0,0,0
+"text: handwritten graph, 4 tries",45,1,16,7,0,0
+"text: handwritten graph, 4 tries",46,1,11,2,0,0
+"text: handwritten graph, 4 tries",47,1,11,2,0,0
+"text: handwritten graph, 4 tries",48,1,11,2,0,0
+"text: handwritten graph, 4 tries",49,1,11,2,0,0
+"text: handwritten graph, 4 tries",50,1,17,8,0,0
+"text: handwritten graph, 4 tries",51,0,20,12,0,0
+"text: handwritten graph, 4 tries",52,1,10,1,0,0
+"text: handwritten graph, 4 tries",53,1,13,4,0,0
+"text: handwritten graph, 4 tries",54,0,12,5,0,0
+"text: handwritten graph, 4 tries",55,1,13,4,0,0
+"text: handwritten graph, 4 tries",56,1,11,2,0,0
+"text: handwritten graph, 4 tries",57,1,14,5,0,0
+"text: handwritten graph, 4 tries",58,1,14,5,0,0
+"text: handwritten graph, 4 tries",59,1,11,2,0,0
+"text: handwritten graph, 4 tries",60,0,9,5,0,0
+"text: handwritten graph, 4 tries",61,1,11,2,0,0
+"text: handwritten graph, 4 tries",62,1,16,7,0,0
+"text: handwritten graph, 4 tries",63,1,13,4,0,0
+"text: handwritten graph, 4 tries",64,1,16,7,0,0
+"text: handwritten graph, 4 tries",65,1,11,2,0,0
+"text: handwritten graph, 4 tries",66,1,11,2,0,0
+"text: handwritten graph, 4 tries",67,1,14,5,0,0
+"text: handwritten graph, 4 tries",68,1,9,0,0,0
+"text: handwritten graph, 4 tries",69,1,12,3,0,0
+"text: handwritten graph, 4 tries",70,1,11,2,0,0
+"text: handwritten graph, 4 tries",71,1,14,5,0,0
+"text: handwritten graph, 4 tries",72,1,13,4,0,0
+"text: handwritten graph, 4 tries",73,1,11,2,0,0
+"text: handwritten graph, 4 tries",74,1,11,2,0,0
+"text: handwritten graph, 4 tries",75,1,13,4,0,0
+"text: handwritten graph, 4 tries",76,1,13,4,0,0
+"text: handwritten graph, 4 tries",77,1,11,2,0,0
+"text: handwritten graph, 4 tries",78,1,14,5,0,0
+"text: handwritten graph, 4 tries",79,1,11,2,0,0
+"text: handwritten graph, 4 tries",80,1,14,5,0,0
+"text: handwritten graph, 4 tries",81,1,12,3,0,0
+"text: handwritten graph, 4 tries",82,1,14,5,0,0
+"text: handwritten graph, 4 tries",83,1,14,5,0,0
+"text: handwritten graph, 4 tries",84,1,10,1,0,0
+"text: handwritten graph, 4 tries",85,1,15,6,0,0
+"text: handwritten graph, 4 tries",86,1,13,4,0,0
+"text: handwritten graph, 4 tries",87,0,10,7,0,0
+"text: handwritten graph, 4 tries",88,1,11,2,0,0
+"text: handwritten graph, 4 tries",89,1,10,1,0,0
+"text: handwritten graph, 4 tries",90,1,11,2,0,0
+"text: handwritten graph, 4 tries",91,0,11,5,0,0
+"text: handwritten graph, 4 tries",92,1,16,7,0,0
+"text: handwritten graph, 4 tries",93,1,12,3,0,0
+"text: handwritten graph, 4 tries",94,1,13,4,0,0
+"text: handwritten graph, 4 tries",95,1,15,6,0,0
+"text: handwritten graph, 4 tries",96,1,10,1,0,0
+"text: handwritten graph, 4 tries",97,1,9,0,0,0
+"text: handwritten graph, 4 tries",98,0,13,6,0,0
+"text: handwritten graph, 4 tries",99,1,15,6,0,0
+"text: handwritten graph, 4 tries",100,1,16,7,0,0
+"text: handwritten graph, 4 tries",101,1,13,4,0,0
+"text: handwritten graph, 4 tries",102,1,17,8,0,0
+"text: handwritten graph, 4 tries",103,1,12,3,0,0
+"text: handwritten graph, 4 tries",104,1,12,3,0,0
+"text: handwritten graph, 4 tries",105,1,10,1,0,0
+"text: handwritten graph, 4 tries",106,1,11,2,0,0
+"text: handwritten graph, 4 tries",107,1,15,6,0,0
+"text: handwritten graph, 4 tries",108,1,12,3,0,0
+"text: handwritten graph, 4 tries",109,1,15,6,0,0
+"text: handwritten graph, 4 tries",110,1,13,4,0,0
+"text: handwritten graph, 4 tries",111,1,12,3,0,0
+"text: handwritten graph, 4 tries",112,1,11,2,0,0
+"text: handwritten graph, 4 tries",113,1,10,1,0,0
+"text: handwritten graph, 4 tries",114,1,12,3,0,0
+"text: handwritten graph, 4 tries",115,1,13,4,0,0
+"text: handwritten graph, 4 tries",116,1,10,1,0,0
+"text: handwritten graph, 4 tries",117,1,12,3,0,0
+"text: handwritten graph, 4 tries",118,1,11,2,0,0
+"text: handwritten graph, 4 tries",119,0,13,6,0,0
+"text: handwritten graph, 4 tries",120,1,9,0,0,0
+"text: handwritten graph, 4 tries",121,1,9,0,0,0
+"text: handwritten graph, 4 tries",122,1,11,2,0,0
+"text: handwritten graph, 4 tries",123,1,10,1,0,0
+"text: handwritten graph, 4 tries",124,1,9,0,0,0
+"text: handwritten graph, 4 tries",125,1,11,2,0,0
+"text: handwritten graph, 4 tries",126,1,12,3,0,0
+"text: handwritten graph, 4 tries",127,1,11,2,0,0
+"text: handwritten graph, 4 tries",128,1,14,5,0,0
+"text: handwritten graph, 4 tries",129,1,11,2,0,0
+"text: handwritten graph, 4 tries",130,1,11,2,0,0
+"text: handwritten graph, 4 tries",131,1,12,3,0,0
+"text: handwritten graph, 4 tries",132,0,10,4,0,0
+"text: handwritten graph, 4 tries",133,1,9,0,0,0
+"text: handwritten graph, 4 tries",134,0,10,4,0,0
+"text: handwritten graph, 4 tries",135,0,11,5,0,0
+"text: handwritten graph, 4 tries",136,1,13,4,0,0
+"text: handwritten graph, 4 tries",137,1,14,5,0,0
+"text: handwritten graph, 4 tries",138,1,12,3,0,0
+"text: handwritten graph, 4 tries",139,1,15,6,0,0
+"text: handwritten graph, 4 tries",140,1,12,3,0,0
+"text: handwritten graph, 4 tries",141,1,11,2,0,0
+"text: handwritten graph, 4 tries",142,1,10,1,0,0
+"text: handwritten graph, 4 tries",143,1,15,6,0,0
+"text: handwritten graph, 4 tries",144,1,14,5,0,0
+"text: handwritten graph, 4 tries",145,1,12,3,0,0
+"text: handwritten graph, 4 tries",146,1,10,1,0,0
+"text: handwritten graph, 4 tries",147,1,10,1,0,0
+"text: handwritten graph, 4 tries",148,1,11,2,0,0
+"text: handwritten graph, 4 tries",149,1,11,2,0,0
+"text: handwritten graph, 4 tries",150,1,14,5,0,0
+"text: handwritten graph, 4 tries",151,1,17,8,0,0
+"text: handwritten graph, 4 tries",152,1,9,0,0,0
+"text: handwritten graph, 4 tries",153,1,14,5,0,0
+"text: handwritten graph, 4 tries",154,1,14,5,0,0
+"text: handwritten graph, 4 tries",155,0,8,7,0,0
+"text: handwritten graph, 4 tries",156,1,10,1,0,0
+"text: handwritten graph, 4 tries",157,0,12,4,0,0
+"text: handwritten graph, 4 tries",158,1,12,3,0,0
+"text: handwritten graph, 4 tries",159,1,12,3,0,0
+"text: handwritten graph, 4 tries",160,1,10,1,0,0
+"text: handwritten graph, 4 tries",161,1,14,5,0,0
+"text: handwritten graph, 4 tries",162,1,12,3,0,0
+"text: handwritten graph, 4 tries",163,1,10,1,0,0
+"text: handwritten graph, 4 tries",164,1,14,5,0,0
+"text: handwritten graph, 4 tries",165,1,14,5,0,0
+"text: handwritten graph, 4 tries",166,1,11,2,0,0
+"text: handwritten graph, 4 tries",167,1,11,2,0,0
+"text: handwritten graph, 4 tries",168,1,13,4,0,0
+"text: handwritten graph, 4 tries",169,1,12,3,0,0
+"text: handwritten graph, 4 tries",170,1,11,2,0,0
+"text: handwritten graph, 4 tries",171,1,12,3,0,0
+"text: handwritten graph, 4 tries",172,1,10,1,0,0
+"text: handwritten graph, 4 tries",173,1,13,4,0,0
+"text: handwritten graph, 4 tries",174,1,12,3,0,0
+"text: handwritten graph, 4 tries",175,1,9,0,0,0
+"text: handwritten graph, 4 tries",176,1,14,5,0,0
+"text: handwritten graph, 4 tries",177,1,14,5,0,0
+"text: handwritten graph, 4 tries",178,1,9,0,0,0
+"text: handwritten graph, 4 tries",179,1,13,4,0,0
+"text: handwritten graph, 4 tries",180,1,13,4,0,0
+"text: handwritten graph, 4 tries",181,0,14,7,0,0
+"text: handwritten graph, 4 tries",182,1,9,0,0,0
+"text: handwritten graph, 4 tries",183,0,14,8,0,0
+"text: handwritten graph, 4 tries",184,1,13,4,0,0
+"text: handwritten graph, 4 tries",185,0,11,5,0,0
+"text: handwritten graph, 4 tries",186,1,14,5,0,0
+"text: handwritten graph, 4 tries",187,0,14,6,0,0
+"text: handwritten graph, 4 tries",188,1,11,2,0,0
+"text: handwritten graph, 4 tries",189,1,10,1,0,0
+"text: handwritten graph, 4 tries",190,1,12,3,0,0
+"text: handwritten graph, 4 tries",191,1,11,2,0,0
+"text: handwritten graph, 4 tries",192,1,11,2,0,0
+"text: handwritten graph, 4 tries",193,0,7,5,0,0
+"text: handwritten graph, 4 tries",194,1,13,4,0,0
+"text: handwritten graph, 4 tries",195,1,11,2,0,0
+"text: handwritten graph, 4 tries",196,1,13,4,0,0
+"text: handwritten graph, 4 tries",197,1,15,6,0,0
+"text: handwritten graph, 4 tries",198,1,15,6,0,0
+"text: handwritten graph, 4 tries",199,1,11,2,0,0
+"text: handwritten graph, 4 tries",200,1,13,4,0,0
+"text: handwritten graph, 4 tries",201,1,11,2,0,0
+"text: handwritten graph, 4 tries",202,1,16,7,0,0
+"text: handwritten graph, 4 tries",203,0,14,7,0,0
+"text: handwritten graph, 4 tries",204,1,11,2,0,0
+"text: handwritten graph, 4 tries",205,1,11,2,0,0
+"text: handwritten graph, 4 tries",206,0,9,5,0,0
+"text: handwritten graph, 4 tries",207,1,11,2,0,0
+"text: handwritten graph, 4 tries",208,1,14,5,0,0
+"text: handwritten graph, 4 tries",209,1,15,6,0,0
+"text: handwritten graph, 4 tries",210,1,12,3,0,0
+"text: handwritten graph, 4 tries",211,0,16,10,0,0
+"text: handwritten graph, 4 tries",212,1,10,1,0,0
+"text: handwritten graph, 4 tries",213,1,17,8,0,0
+"text: handwritten graph, 4 tries",214,1,10,1,0,0
+"text: handwritten graph, 4 tries",215,1,11,2,0,0
+"text: handwritten graph, 4 tries",216,1,11,2,0,0
+"text: handwritten graph, 4 tries",217,0,11,5,0,0
+"text: handwritten graph, 4 tries",218,1,12,3,0,0
+"text: handwritten graph, 4 tries",219,1,13,4,0,0
+"text: handwritten graph, 4 tries",220,1,10,1,0,0
+"text: handwritten graph, 4 tries",221,1,13,4,0,0
+"text: handwritten graph, 4 tries",222,1,18,9,0,0
+"text: handwritten graph, 4 tries",223,1,9,0,0,0
+"text: handwritten graph, 4 tries",224,1,11,2,0,0
+"text: handwritten graph, 4 tries",225,0,10,4,0,0
+"text: handwritten graph, 4 tries",226,1,14,5,0,0
+"text: handwritten graph, 4 tries",227,1,12,3,0,0
+"text: handwritten graph, 4 tries",228,1,16,7,0,0
+"text: handwritten graph, 4 tries",229,0,7,5,0,0
+"text: handwritten graph, 4 tries",230,1,9,0,0,0
+"text: handwritten graph, 4 tries",231,1,10,1,0,0
+"text: handwritten graph, 4 tries",232,1,13,4,0,0
+"text: handwritten graph, 4 tries",233,0,14,8,0,0
+"text: handwritten graph, 4 tries",234,0,13,7,0,0
+"text: handwritten graph, 4 tries",235,1,10,1,0,0
+"text: handwritten graph, 4 tries",236,1,12,3,0,0
+"text: handwritten graph, 4 tries",237,1,11,2,0,0
+"text: handwritten graph, 4 tries",238,1,13,4,0,0
+"text: handwritten graph, 4 tries",239,1,13,4,0,0
+"text: handwritten graph, 4 tries",240,1,11,2,0,0
+"text: handwritten graph, 4 tries",241,0,11,6,0,0
+"text: handwritten graph, 4 tries",242,1,12,3,0,0
+"text: handwritten graph, 4 tries",243,1,14,5,0,0
+"text: handwritten graph, 4 tries",244,0,7,5,0,0
+"text: handwritten graph, 4 tries",245,1,16,7,0,0
+"text: handwritten graph, 4 tries",246,1,10,1,0,0
+"text: handwritten graph, 4 tries",247,1,13,4,0,0
+"text: handwritten graph, 4 tries",248,1,12,3,0,0
+"text: handwritten graph, 4 tries",249,0,14,8,0,0
+"text: handwritten graph, 4 tries",250,1,13,4,0,0
+"text: handwritten graph, 4 tries",251,1,15,6,0,0
+"text: handwritten graph, 4 tries",252,1,10,1,0,0
+"text: handwritten graph, 4 tries",253,1,13,4,0,0
+"text: handwritten graph, 4 tries",254,1,12,3,0,0
+"text: handwritten graph, 4 tries",255,1,11,2,0,0
+"text: handwritten graph, 4 tries",256,1,11,2,0,0
+"text: handwritten graph, 4 tries",257,1,11,2,0,0
+"text: handwritten graph, 4 tries",258,1,13,4,0,0
+"text: handwritten graph, 4 tries",259,1,10,1,0,0
+"text: handwritten graph, 4 tries",260,1,12,3,0,0
+"text: handwritten graph, 4 tries",261,1,12,3,0,0
+"text: handwritten graph, 4 tries",262,1,10,1,0,0
+"text: handwritten graph, 4 tries",263,1,12,3,0,0
+"text: handwritten graph, 4 tries",264,1,15,6,0,0
+"text: handwritten graph, 4 tries",265,1,12,3,0,0
+"text: handwritten graph, 4 tries",266,1,14,5,0,0
+"text: handwritten graph, 4 tries",267,1,13,4,0,0
+"text: handwritten graph, 4 tries",268,1,12,3,0,0
+"text: handwritten graph, 4 tries",269,1,16,7,0,0
+"text: handwritten graph, 4 tries",270,1,11,2,0,0
+"text: handwritten graph, 4 tries",271,1,10,1,0,0
+"text: handwritten graph, 4 tries",272,1,17,8,0,0
+"text: handwritten graph, 4 tries",273,1,13,4,0,0
+"text: handwritten graph, 4 tries",274,0,12,5,0,0
+"text: handwritten graph, 4 tries",275,1,14,5,0,0
+"text: handwritten graph, 4 tries",276,1,13,4,0,0
+"text: handwritten graph, 4 tries",277,1,10,1,0,0
+"text: handwritten graph, 4 tries",278,1,11,2,0,0
+"text: handwritten graph, 4 tries",279,1,12,3,0,0
+"text: handwritten graph, 4 tries",280,1,11,2,0,0
+"text: handwritten graph, 4 tries",281,1,10,1,0,0
+"text: handwritten graph, 4 tries",282,1,13,4,0,0
+"text: handwritten graph, 4 tries",283,0,8,4,0,0
+"text: handwritten graph, 4 tries",284,1,10,1,0,0
+"text: handwritten graph, 4 tries",285,1,13,4,0,0
+"text: handwritten graph, 4 tries",286,1,9,0,0,0
+"text: handwritten graph, 4 tries",287,1,10,1,0,0
+"text: handwritten graph, 4 tries",288,1,12,3,0,0
+"text: handwritten graph, 4 tries",289,1,15,6,0,0
+"text: handwritten graph, 4 tries",290,1,14,5,0,0
+"text: handwritten graph, 4 tries",291,0,6,5,0,0
+"text: handwritten graph, 4 tries",292,1,12,3,0,0
+"text: handwritten graph, 4 tries",293,1,16,7,0,0
+"text: handwritten graph, 4 tries",294,1,12,3,0,0
+"text: handwritten graph, 4 tries",295,1,10,1,0,0
+"text: handwritten graph, 4 tries",296,1,11,2,0,0
+"text: handwritten graph, 4 tries",297,1,12,3,0,0
+"text: handwritten graph, 4 tries",298,1,14,5,0,0
+"text: handwritten graph, 4 tries",299,1,15,6,0,0
+"text: handwritten graph, 4 tries",300,1,10,1,0,0
+"text: handwritten graph, 4 tries",301,1,15,6,0,0
+"text: handwritten graph, 4 tries",302,1,10,1,0,0
+"text: handwritten graph, 4 tries",303,1,15,6,0,0
+"text: handwritten graph, 4 tries",304,1,15,6,0,0
+"text: handwritten graph, 4 tries",305,1,13,4,0,0
+"text: handwritten graph, 4 tries",306,1,12,3,0,0
+"text: handwritten graph, 4 tries",307,1,11,2,0,0
+"text: handwritten graph, 4 tries",308,1,13,4,0,0
+"text: handwritten graph, 4 tries",309,0,13,7,0,0
+"text: handwritten graph, 4 tries",310,1,12,3,0,0
+"text: handwritten graph, 4 tries",311,1,10,1,0,0
+"text: handwritten graph, 4 tries",312,1,14,5,0,0
+"text: handwritten graph, 4 tries",313,1,12,3,0,0
+"text: handwritten graph, 4 tries",314,1,12,3,0,0
+"text: handwritten graph, 4 tries",315,1,14,5,0,0
+"text: handwritten graph, 4 tries",316,1,11,2,0,0
+"text: handwritten graph, 4 tries",317,1,13,4,0,0
+"text: handwritten graph, 4 tries",318,1,13,4,0,0
+"text: handwritten graph, 4 tries",319,0,8,4,0,0
+"text: handwritten graph, 4 tries",320,1,12,3,0,0
+"text: handwritten graph, 4 tries",321,1,14,5,0,0
+"text: handwritten graph, 4 tries",322,1,12,3,0,0
+"text: handwritten graph, 4 tries",323,1,14,5,0,0
+"text: handwritten graph, 4 tries",324,1,11,2,0,0
+"text: handwritten graph, 4 tries",325,1,11,2,0,0
+"text: handwritten graph, 4 tries",326,0,12,7,0,0
+"text: handwritten graph, 4 tries",327,1,11,2,0,0
+"text: handwritten graph, 4 tries",328,1,12,3,0,0
+"text: handwritten graph, 4 tries",329,1,9,0,0,0
+"text: handwritten graph, 4 tries",330,1,11,2,0,0
+"text: handwritten graph, 4 tries",331,1,13,4,0,0
+"text: handwritten graph, 4 tries",332,1,12,3,0,0
+"text: handwritten graph, 4 tries",333,1,9,0,0,0
+"text: handwritten graph, 4 tries",334,1,16,7,0,0
+"text: handwritten graph, 4 tries",335,1,15,6,0,0
+"text: handwritten graph, 4 tries",336,1,14,5,0,0
+"text: handwritten graph, 4 tries",337,1,9,0,0,0
+"text: handwritten graph, 4 tries",338,1,12,3,0,0
+"text: handwritten graph, 4 tries",339,0,4,4,0,0
+"text: handwritten graph, 4 tries",340,1,10,1,0,0
+"text: handwritten graph, 4 tries",341,1,12,3,0,0
+"text: handwritten graph, 4 tries",342,1,12,3,0,0
+"text: handwritten graph, 4 tries",343,1,14,5,0,0
+"text: handwritten graph, 4 tries",344,1,12,3,0,0
+"text: handwritten graph, 4 tries",345,1,13,4,0,0
+"text: handwritten graph, 4 tries",346,1,14,5,0,0
+"text: handwritten graph, 4 tries",347,1,14,5,0,0
+"text: handwritten graph, 4 tries",348,1,12,3,0,0
+"text: handwritten graph, 4 tries",349,1,12,3,0,0
+"text: handwritten graph, 4 tries",350,1,13,4,0,0
+"text: handwritten graph, 4 tries",351,1,11,2,0,0
+"text: handwritten graph, 4 tries",352,1,11,2,0,0
+"text: handwritten graph, 4 tries",353,1,13,4,0,0
+"text: handwritten graph, 4 tries",354,1,11,2,0,0
+"text: handwritten graph, 4 tries",355,1,10,1,0,0
+"text: handwritten graph, 4 tries",356,1,14,5,0,0
+"text: handwritten graph, 4 tries",357,1,11,2,0,0
+"text: handwritten graph, 4 tries",358,1,11,2,0,0
+"text: handwritten graph, 4 tries",359,1,15,6,0,0
+"text: handwritten graph, 4 tries",360,1,15,6,0,0
+"text: handwritten graph, 4 tries",361,1,12,3,0,0
+"text: handwritten graph, 4 tries",362,1,13,4,0,0
+"text: handwritten graph, 4 tries",363,1,13,4,0,0
+"text: handwritten graph, 4 tries",364,1,16,7,0,0
+"text: handwritten graph, 4 tries",365,1,15,6,0,0
+"text: handwritten graph, 4 tries",366,1,11,2,0,0
+"text: handwritten graph, 4 tries",367,0,13,7,0,0
+"text: handwritten graph, 4 tries",368,1,10,1,0,0
+"text: handwritten graph, 4 tries",369,0,13,8,0,0
+"text: handwritten graph, 4 tries",370,1,14,5,0,0
+"text: handwritten graph, 4 tries",371,0,4,4,0,0
+"text: handwritten graph, 4 tries",372,1,11,2,0,0
+"text: handwritten graph, 4 tries",373,1,11,2,0,0
+"text: handwritten graph, 4 tries",374,1,12,3,0,0
+"text: handwritten graph, 4 tries",375,0,10,6,0,0
+"text: handwritten graph, 4 tries",376,1,18,9,0,0
+"text: handwritten graph, 4 tries",377,1,12,3,0,0
+"text: handwritten graph, 4 tries",378,1,9,0,0,0
+"text: handwritten graph, 4 tries",379,1,12,3,0,0
+"text: handwritten graph, 4 tries",380,1,11,2,0,0
+"text: handwritten graph, 4 tries",381,1,11,2,0,0
+"text: handwritten graph, 4 tries",382,1,15,6,0,0
+"text: handwritten graph, 4 tries",383,1,14,5,0,0
+"text: handwritten graph, 4 tries",384,1,10,1,0,0
+"text: handwritten graph, 4 tries",385,1,10,1,0,0
+"text: handwritten graph, 4 tries",386,1,9,0,0,0
+"text: handwritten graph, 4 tries",387,1,10,1,0,0
+"text: handwritten graph, 4 tries",388,1,15,6,0,0
+"text: handwritten graph, 4 tries",389,1,11,2,0,0
+"text: handwritten graph, 4 tries",390,1,11,2,0,0
+"text: handwritten graph, 4 tries",391,1,10,1,0,0
+"text: handwritten graph, 4 tries",392,1,14,5,0,0
+"text: handwritten graph, 4 tries",393,0,14,7,0,0
+"text: handwritten graph, 4 tries",394,1,11,2,0,0
+"text: handwritten graph, 4 tries",395,0,10,4,0,0
+"text: handwritten graph, 4 tries",396,1,9,0,0,0
+"text: handwritten graph, 4 tries",397,1,12,3,0,0
+"text: handwritten graph, 4 tries",398,1,10,1,0,0
+"text: handwritten graph, 4 tries",399,1,12,3,0,0
