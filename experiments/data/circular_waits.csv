@@ -1,0 +1,91 @@
+jobs,mix,system,circular,jobs_in_a_circle,true_waits,readable_waits
+9,0,planner,0,0,11,11
+9,0,each reads all,1,2,11,11
+9,0,each reads 8 nearest,1,2,11,11
+9,1,planner,0,0,10,10
+9,1,each reads all,1,2,10,10
+9,1,each reads 8 nearest,1,2,10,10
+9,2,planner,0,0,10,10
+9,2,each reads all,1,2,10,10
+9,2,each reads 8 nearest,1,2,10,10
+9,3,planner,0,0,10,10
+9,3,each reads all,1,4,10,10
+9,3,each reads 8 nearest,1,4,10,10
+9,4,planner,0,0,10,10
+9,4,each reads all,1,2,10,10
+9,4,each reads 8 nearest,1,2,10,10
+9,5,planner,0,0,10,10
+9,5,each reads all,1,2,10,10
+9,5,each reads 8 nearest,1,2,10,10
+9,6,planner,0,0,10,10
+9,6,each reads all,1,5,10,10
+9,6,each reads 8 nearest,1,5,10,10
+9,7,planner,0,0,10,10
+9,7,each reads all,1,4,10,10
+9,7,each reads 8 nearest,1,4,10,10
+9,8,planner,0,0,9,9
+9,8,each reads all,1,2,9,9
+9,8,each reads 8 nearest,1,2,9,9
+9,9,planner,0,0,9,9
+9,9,each reads all,1,4,9,9
+9,9,each reads 8 nearest,1,4,9,9
+9,10,planner,1,2,10,10
+9,10,each reads all,0,0,10,10
+9,10,each reads 8 nearest,0,0,10,10
+9,11,planner,1,2,9,9
+9,11,each reads all,1,4,9,9
+9,11,each reads 8 nearest,1,4,9,9
+9,12,planner,0,0,9,9
+9,12,each reads all,1,2,9,9
+9,12,each reads 8 nearest,1,2,9,9
+9,13,planner,0,0,10,10
+9,13,each reads all,1,4,10,10
+9,13,each reads 8 nearest,1,4,10,10
+9,14,planner,0,0,9,9
+9,14,each reads all,1,4,9,9
+9,14,each reads 8 nearest,1,4,9,9
+9,15,planner,0,0,9,9
+9,15,each reads all,1,2,9,9
+9,15,each reads 8 nearest,1,2,9,9
+18,0,planner,0,0,19,19
+18,0,each reads all,0,0,19,19
+18,0,each reads 8 nearest,1,4,19,19
+18,1,planner,0,0,20,20
+18,1,each reads all,1,4,20,20
+18,1,each reads 8 nearest,1,4,20,20
+18,2,planner,0,0,21,21
+18,2,each reads all,1,4,21,21
+18,2,each reads 8 nearest,1,6,21,21
+18,3,planner,0,0,18,18
+18,3,each reads all,1,8,18,18
+18,3,each reads 8 nearest,1,6,18,18
+18,4,planner,0,0,19,19
+18,4,each reads all,1,6,19,19
+18,4,each reads 8 nearest,1,4,19,19
+18,5,planner,0,0,19,19
+18,5,each reads all,1,4,19,19
+18,5,each reads 8 nearest,1,6,19,19
+18,6,planner,1,2,19,19
+18,6,each reads all,1,6,19,19
+18,6,each reads 8 nearest,1,8,19,19
+18,7,planner,1,16,19,19
+18,7,each reads all,1,6,19,19
+18,7,each reads 8 nearest,1,2,19,19
+36,0,planner,0,0,39,39
+36,0,each reads all,1,15,39,39
+36,0,each reads 8 nearest,1,4,39,39
+36,1,planner,0,0,39,39
+36,1,each reads all,1,15,39,39
+36,1,each reads 8 nearest,1,8,39,39
+36,2,planner,0,0,40,40
+36,2,each reads all,1,13,40,40
+36,2,each reads 8 nearest,1,10,40,40
+36,3,planner,0,0,40,40
+36,3,each reads all,1,6,40,40
+36,3,each reads 8 nearest,1,6,40,40
+72,0,planner,0,0,80,80
+72,0,each reads all,1,4,80,80
+72,0,each reads 8 nearest,1,6,80,45
+72,1,planner,0,0,80,80
+72,1,each reads all,1,6,80,80
+72,1,each reads 8 nearest,1,4,80,52

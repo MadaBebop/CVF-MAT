@@ -82,6 +82,7 @@ def field_coordination(
     cooldown: int = 5,  # passi di pausa prima di riprovare nello stesso punto
     feed: float = 0.2,  # quanto cresce una macchia a ogni passo, finché il lavoro non è fatto  math: S
     decay: float = 0.1,  # quanto sbiadisce a ogni passo: senza, le macchie crescerebbero per sempre  math: λ
+    news_spread: float = 0.1,  # quanto una notizia si allarga a ogni passo; 0 = resta dov'è nata  math: D
     news_growth: float = 0.7,  # quanto in fretta una notizia si rafforza dove è arrivata  math: ρ
     max_steps: int = 1000,
 ) -> None:
@@ -99,7 +100,7 @@ def field_coordination(
     # Un canale per sotto-compito: 0 = notizia non arrivata, vicino a 1 = arrivata.
     # Diffusione e crescita insieme non devono essere troppo veloci per il passo, o la
     # notizia oscilla e si perde: serve 8 D + ρ − λ < 2 (qui 1.4). `step` non lo controlla.
-    news = LayerStructure("finished", len(subtasks), diffusion_rate=0.1)  # math: Φ_finished
+    news = LayerStructure("finished", len(subtasks), diffusion_rate=news_spread)  # math: Φ_finished
     # Un canale per sotto-compito anche qui, ma senza rafforzarsi: la traccia resta locale.
     traces = LayerStructure("experience", len(subtasks), diffusion_rate=0.2)  # math: Φ_experience
     layers = (*layers, news) if useful_to is None else (*layers, news, traces)
@@ -110,6 +111,10 @@ def field_coordination(
     experience = None if useful_to is None else structure.slice("experience")
     field = LatentField(structure)
     dynamics = FieldDynamics(structure, decay=decay)
+    # FieldDynamics tiene la diffusione sempre un po' sopra lo zero, perché serve al training. Alla
+    # notizia basta quel poco per ripartire da sola, quindi qui "ferma" va imposto.
+    if news_spread == 0:
+        dynamics.raw_diffusion_rate[finished] = -torch.inf  # math: softplus(−∞) = 0, quindi D = 0
     gate = ActivationGate(structure, threshold, ("task",), peak_window=2 * radius + 1, cooldown=cooldown)
 
     # needs[k, j] vale 1 se il sotto-compito k deve aspettare j, altrimenti 0.

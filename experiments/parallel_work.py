@@ -42,6 +42,7 @@ class TimedSession(ChangingSession):
         self.now = 0  # che ora è, in passi
         self.running: list[tuple[int, StartedJob]] = []  # lavori in corso, con l'ora in cui finiscono
         self.finished_at: int | None = None  # a che ora il progetto è finito
+        self.sent = 0  # comunicazioni spedite, arrivate o no
 
     # La durata va da metà a una volta e mezza la media. Come la risposta, dipende solo
     # dalla richiesta e dal numero del tentativo: è uguale per tutti i sistemi.
@@ -98,25 +99,52 @@ def parallel_graph(session: TimedSession, workers: int, max_calls: int) -> None:
             passed |= {job.name for job, succeeded, _ in session.wait_for_next() if succeeded}
 
 
+# La posta: consegna ogni lettera dopo `delay` passi, senza perderne nessuna. Quella che le
+# perde è in lost_communications.py.
+class Post:
+    def __init__(self, delay: int = 1) -> None:
+        self.delay = delay
+        self.letters: list[tuple[int, str, str, int]] = []  # in viaggio: ora di arrivo, a chi, da chi, gradino
+        self.sent = 0  # lettere spedite
+
+    def send(self, now: int, user: str, sender: str, level: int) -> None:
+        self.sent += 1
+        self.letters.append((now + self.delay, user, sender, level))
+
+    # Consegna le lettere arrivate entro adesso: a chi, da chi, gradino.
+    def collect(self, now: int) -> list[tuple[str, str, int]]:
+        arrived = [letter[1:] for letter in self.letters if letter[0] <= now]
+        self.letters = [letter for letter in self.letters if letter[0] > now]
+        return arrived
+
+    # Le ore in cui la posta ha qualcosa da fare.
+    def events(self) -> list[int]:
+        return [letter[0] for letter in self.letters]
+
+
 """
 I messaggi diretti: nessuno dirige e non c'è un campo. Chi finisce, o deve rifare il suo
 lavoro, scrive a chi usa il suo risultato, e ogni lavoro decide solo da ciò che gli è
 arrivato. Le notizie sono le stesse del campo: 1 "fatto", 2 "lo sto rifacendo", 3
 "rifatto"; dispari è pronto, pari no. Cambia solo come viaggiano: una lettera a chi serve
-invece di un'onda per tutti. `delay` è quanti passi ci mette una lettera ad arrivare.
+invece di un'onda per tutti. `delay` è quanti passi ci mette una lettera ad arrivare;
+`post`, se c'è, prende il posto della posta normale.
 """
-def parallel_messages(session: TimedSession, workers: int, max_calls: int, delay: int = 1) -> None:
+def parallel_messages(
+    session: TimedSession, workers: int, max_calls: int, delay: int = 1, post: Post | None = None
+) -> None:
+    post = post or Post(delay)
     subtasks = session.project.subtasks
     users = {subtask.name: [other.name for other in subtasks if subtask.name in other.depends_on] for subtask in subtasks}
     levels = dict.fromkeys(users, 0)  # a che gradino è ogni lavoro
     heard = {subtask.name: dict.fromkeys(subtask.depends_on, 0) for subtask in subtasks}  # le ultime notizie ricevute
     read_at_start: dict[str, dict[str, int]] = {}  # le notizie che aveva chi ci sta lavorando
     built_with: dict[str, dict[str, int]] = {}  # le notizie su cui è costruito il risultato
-    letters: list[tuple[int, str, str, int]] = []  # in viaggio: ora di arrivo, a chi, da chi, gradino
 
     def announce(name: str) -> None:
         levels[name] += 1
-        letters.extend((session.now + delay, user, name, levels[name]) for user in users[name])
+        for user in users[name]:
+            post.send(session.now, user, name, levels[name])
 
     while True:
         for job, succeeded, _ in session.deliver():
@@ -128,14 +156,13 @@ def parallel_messages(session: TimedSession, workers: int, max_calls: int, delay
         if session.finished:
             break
 
-        for _, user, sender, level in [letter for letter in letters if letter[0] <= session.now]:
-            heard[user][sender] = level
-        letters = [letter for letter in letters if letter[0] > session.now]
+        for user, sender, level in post.collect(session.now):
+            heard[user][sender] = max(heard[user][sender], level)  # una notizia vecchia non cancella una nuova
 
         for name in users:
             if levels[name] % 2 == 1 and heard[name] != built_with[name]:
                 announce(name)  # ciò che ha usato è cambiato: avvisa subito chi dipende da lui
-        if any(letter[0] <= session.now for letter in letters):
+        if any(event <= session.now for event in post.events()):
             continue  # prima di far partire qualcuno si leggono tutte le lettere già arrivate
 
         for subtask in subtasks:
@@ -146,13 +173,29 @@ def parallel_messages(session: TimedSession, workers: int, max_calls: int, delay
                 session.start(subtask)
 
         # Fino al prossimo lavoro finito o alla prossima lettera non succede nulla.
-        events = [end for end, _ in session.running] + [letter[0] for letter in letters]
+        events = [end for end, _ in session.running] + post.events()
         if not events:
             break
         session.now = max(session.now, min(events))
+    session.sent = post.sent
 
 
 ##-- Il campo --
+# Quanto cresce una notizia a ogni passo: sale fino al gradino intero più vicino sopra di
+# lei e lì si ferma. Le tracce minime si cancellano, altrimenti basterebbe un residuo per
+# salire di un altro gradino. Lo sbiadire si compensa, altrimenti dai gradini si scende.
+# Per quali valori l'onda resta stabile è misurato in wave_settings.py.
+def news_climb(
+    news: Tensor,  # math: Φ_finished
+    growth: float,  # math: ρ
+    faintest_trace: float,
+    decay: float,  # math: λ
+) -> Tensor:
+    above = news - news.floor()  # math: Φ − ⌊Φ⌋
+    climbing = torch.where(above > faintest_trace, growth * above * (1 - above), -above)  # math: ρ Φ (1 − Φ)
+    return climbing + decay * news
+
+
 # Lo stesso di field_system.py con `revisable`, ma il tempo scorre anche mentre gli
 # agenti lavorano. Le notizie salgono come su una scala: 1 "fatto", 2 "lo sto rifacendo,
 # aspettate", 3 "rifatto". Dispari è pronto, pari no.
@@ -169,19 +212,22 @@ def parallel_field(
     radius: int = 4,  # quanto lontano dal sito l'agente legge e scrive
     feed: float = 0.2,  # quanto cresce una macchia a ogni passo  math: S
     decay: float = 0.1,  # quanto sbiadisce a ogni passo  math: λ
-    news_growth: float = 0.7,  # quanto in fretta una notizia si rafforza  math: ρ
+    news_spread: float = 0.1,  # quanto una notizia si allarga a ogni passo  math: D
+    news_growth: float = 0.7,  # quanto in fretta si rafforza  math: ρ
+    faintest_trace: float = 0.02,  # sotto questo valore una notizia si cancella
     max_steps: int = 100_000,
+    dynamics_type=FieldDynamics,  # come avanza il campo; lost_communications.py ne usa una che perde comunicazioni
 ) -> None:
     subtasks = session.project.subtasks
     names = [subtask.name for subtask in subtasks]
     random = Random(f"choices/{session.seed}")
     places = torch.tensor([[random.random(), random.random()] for _ in subtasks])  # math: x_n
     descriptions = reader.describe([subtask.text for subtask in subtasks])
-    news = LayerStructure("finished", len(subtasks), diffusion_rate=0.1)  # math: Φ_finished
+    news = LayerStructure("finished", len(subtasks), diffusion_rate=news_spread)  # math: Φ_finished
     layers = default_structure(execution_channels=descriptions.shape[1]).layers
     structure = FieldStructure((*layers, news), size=(grid, grid))
     task, execution, finished = (structure.slice(name) for name in ("task", "execution", "finished"))
-    field, dynamics = LatentField(structure), FieldDynamics(structure, decay=decay)
+    field, dynamics = LatentField(structure), dynamics_type(structure, decay=decay)
     gate = ActivationGate(structure, threshold, ("task",), peak_window=2 * radius + 1, cooldown=5)
 
     # needs[k, j] vale 1 se il lavoro k usa il risultato di j, altrimenti 0.
@@ -233,12 +279,7 @@ def parallel_field(
         growth = feed * spots * can_grow
         entering[0, task] = growth.sum(dim=0)
         entering[0, execution] = (descriptions[:, :, None, None] * growth[:, None]).sum(dim=0)
-        # L'onda sale un gradino alla volta. Sporgenze minime si cancellano, e lo sbiadire si
-        # compensa, altrimenti si scenderebbe dai gradini.
-        here = field.layer("finished")[0]
-        above = here - here.floor()  # math: Φ − ⌊Φ⌋
-        climbing = torch.where(above > 0.02, news_growth * above * (1 - above), -above)  # math: ρ Φ (1 − Φ)
-        entering[0, finished] = climbing + decay * here
+        entering[0, finished] = news_climb(field.layer("finished")[0], news_growth, faintest_trace, decay)
         return entering
 
     # Un agente libero prende il lavoro trovato nel sito e lo toglie dal campo. Il risultato

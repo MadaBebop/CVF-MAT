@@ -1,0 +1,801 @@
+system,project,finished,calls,failed,too_early,repeated
+field,0,1,10,0,0,1
+field,1,1,11,1,0,1
+field,2,1,11,2,0,0
+field,3,1,11,1,0,1
+field,4,1,10,1,0,0
+field,5,1,14,4,0,1
+field,6,1,10,0,0,1
+field,7,1,10,1,0,0
+field,8,1,12,1,0,2
+field,9,1,12,2,0,1
+field,10,1,11,0,0,2
+field,11,1,9,0,0,0
+field,12,1,10,1,0,0
+field,13,1,10,0,0,1
+field,14,1,11,1,0,1
+field,15,1,9,0,0,0
+field,16,1,12,3,0,0
+field,17,1,10,1,0,0
+field,18,1,9,0,0,0
+field,19,1,10,1,0,0
+field,20,1,10,1,0,0
+field,21,1,12,2,0,1
+field,22,1,11,2,0,0
+field,23,1,11,1,0,1
+field,24,1,10,0,0,1
+field,25,1,13,3,0,1
+field,26,1,9,0,0,0
+field,27,1,10,0,0,1
+field,28,1,10,1,0,0
+field,29,1,11,2,0,0
+field,30,1,10,1,0,0
+field,31,1,11,1,0,1
+field,32,1,9,0,0,0
+field,33,1,11,1,0,1
+field,34,1,11,1,0,1
+field,35,1,12,3,0,0
+field,36,1,11,0,0,2
+field,37,1,11,0,0,2
+field,38,1,9,0,0,0
+field,39,1,13,2,0,2
+field,40,1,9,0,0,0
+field,41,1,10,1,0,0
+field,42,1,9,0,0,0
+field,43,1,10,1,0,0
+field,44,1,9,0,0,0
+field,45,1,12,2,0,1
+field,46,1,10,1,0,0
+field,47,1,9,0,0,0
+field,48,1,10,0,0,1
+field,49,1,11,1,0,1
+field,50,1,10,1,0,0
+field,51,1,12,3,0,0
+field,52,1,9,0,0,0
+field,53,1,10,0,0,1
+field,54,1,12,2,0,1
+field,55,1,11,2,0,0
+field,56,1,10,0,0,1
+field,57,1,11,1,0,1
+field,58,1,11,1,0,1
+field,59,1,10,0,0,1
+field,60,1,10,1,0,0
+field,61,1,9,0,0,0
+field,62,1,12,2,0,1
+field,63,1,11,2,0,0
+field,64,1,14,2,0,3
+field,65,1,11,0,0,2
+field,66,1,9,0,0,0
+field,67,1,10,1,0,0
+field,68,1,9,0,0,0
+field,69,1,9,0,0,0
+field,70,1,10,0,0,1
+field,71,1,10,1,0,0
+field,72,1,11,1,0,1
+field,73,1,11,2,0,0
+field,74,1,9,0,0,0
+field,75,1,11,1,0,1
+field,76,1,12,2,0,1
+field,77,1,9,0,0,0
+field,78,1,10,0,0,1
+field,79,1,9,0,0,0
+field,80,1,11,1,0,1
+field,81,1,9,0,0,0
+field,82,1,12,1,0,2
+field,83,1,10,1,0,0
+field,84,1,9,0,0,0
+field,85,1,12,3,0,0
+field,86,1,10,1,0,0
+field,87,1,13,4,0,0
+field,88,1,13,2,0,2
+field,89,1,10,0,0,1
+field,90,1,9,0,0,0
+field,91,1,10,1,0,0
+field,92,1,13,4,0,0
+field,93,1,9,0,0,0
+field,94,1,16,2,0,5
+field,95,1,11,1,0,1
+field,96,1,11,0,0,2
+field,97,1,12,0,0,3
+field,98,1,10,1,0,0
+field,99,1,14,3,0,2
+field,100,1,12,2,0,1
+field,101,1,11,0,0,2
+field,102,1,10,1,0,0
+field,103,1,12,1,0,2
+field,104,1,10,0,0,1
+field,105,1,9,0,0,0
+field,106,1,10,1,0,0
+field,107,1,12,1,0,2
+field,108,1,10,0,0,1
+field,109,1,10,1,0,0
+field,110,1,10,0,0,1
+field,111,1,11,1,0,1
+field,112,1,10,0,0,1
+field,113,1,10,1,0,0
+field,114,1,10,0,0,1
+field,115,1,11,2,0,0
+field,116,1,9,0,0,0
+field,117,1,12,1,0,2
+field,118,1,9,0,0,0
+field,119,1,11,2,0,0
+field,120,1,10,0,0,1
+field,121,1,9,0,0,0
+field,122,1,10,0,0,1
+field,123,1,9,0,0,0
+field,124,1,12,2,0,1
+field,125,1,9,0,0,0
+field,126,1,9,0,0,0
+field,127,1,9,0,0,0
+field,128,1,15,5,0,1
+field,129,1,10,0,0,1
+field,130,1,12,1,0,2
+field,131,1,10,1,0,0
+field,132,1,10,1,0,0
+field,133,1,11,0,0,2
+field,134,1,12,1,0,2
+field,135,1,11,2,0,0
+field,136,1,10,1,0,0
+field,137,1,12,2,0,1
+field,138,1,9,0,0,0
+field,139,1,13,2,0,2
+field,140,1,9,0,0,0
+field,141,1,9,0,0,0
+field,142,1,9,0,0,0
+field,143,1,10,1,0,0
+field,144,1,10,1,0,0
+field,145,1,12,2,0,1
+field,146,1,9,0,0,0
+field,147,1,9,0,0,0
+field,148,1,10,0,0,1
+field,149,1,9,0,0,0
+field,150,1,11,1,0,1
+field,151,1,11,2,0,0
+field,152,1,10,0,0,1
+field,153,1,10,0,0,1
+field,154,1,10,1,0,0
+field,155,1,16,2,0,5
+field,156,1,9,0,0,0
+field,157,1,10,1,0,0
+field,158,1,10,0,0,1
+field,159,1,10,1,0,0
+field,160,1,10,0,0,1
+field,161,1,14,5,0,0
+field,162,1,11,1,0,1
+field,163,1,9,0,0,0
+field,164,1,10,1,0,0
+field,165,1,10,1,0,0
+field,166,1,10,0,0,1
+field,167,1,9,0,0,0
+field,168,1,12,2,0,1
+field,169,1,9,0,0,0
+field,170,1,10,0,0,1
+field,171,1,10,1,0,0
+field,172,1,10,0,0,1
+field,173,1,11,2,0,0
+field,174,1,11,2,0,0
+field,175,1,11,0,0,2
+field,176,1,10,1,0,0
+field,177,1,10,1,0,0
+field,178,1,9,0,0,0
+field,179,1,10,1,0,0
+field,180,1,10,1,0,0
+field,181,1,12,2,0,1
+field,182,1,10,0,0,1
+field,183,1,12,2,0,1
+field,184,1,11,2,0,0
+field,185,1,10,1,0,0
+field,186,1,10,1,0,0
+field,187,1,12,2,0,1
+field,188,1,10,1,0,0
+field,189,1,9,0,0,0
+field,190,1,10,1,0,0
+field,191,1,9,0,0,0
+field,192,1,9,0,0,0
+field,193,1,14,2,0,3
+field,194,1,11,1,0,1
+field,195,1,10,0,0,1
+field,196,1,10,1,0,0
+field,197,1,13,3,0,1
+field,198,1,10,1,0,0
+field,199,1,10,0,0,1
+field,200,1,10,1,0,0
+field,201,1,9,0,0,0
+field,202,1,12,3,0,0
+field,203,1,14,2,0,3
+field,204,1,13,2,0,2
+field,205,1,10,1,0,0
+field,206,1,11,1,0,1
+field,207,1,9,0,0,0
+field,208,1,10,1,0,0
+field,209,1,11,2,0,0
+field,210,1,9,0,0,0
+field,211,1,14,4,0,1
+field,212,1,10,0,0,1
+field,213,1,12,3,0,0
+field,214,1,9,0,0,0
+field,215,1,9,0,0,0
+field,216,1,10,0,0,1
+field,217,1,11,2,0,0
+field,218,1,11,2,0,0
+field,219,1,10,1,0,0
+field,220,1,9,0,0,0
+field,221,1,10,1,0,0
+field,222,1,13,4,0,0
+field,223,1,10,0,0,1
+field,224,1,9,0,0,0
+field,225,1,11,1,0,1
+field,226,1,13,3,0,1
+field,227,1,12,1,0,2
+field,228,1,10,1,0,0
+field,229,1,10,1,0,0
+field,230,1,9,0,0,0
+field,231,1,10,1,0,0
+field,232,1,9,0,0,0
+field,233,1,12,2,0,1
+field,234,1,10,1,0,0
+field,235,1,10,0,0,1
+field,236,1,9,0,0,0
+field,237,1,10,0,0,1
+field,238,1,12,2,0,1
+field,239,1,11,2,0,0
+field,240,1,10,1,0,0
+field,241,1,11,2,0,0
+field,242,1,11,1,0,1
+field,243,1,10,1,0,0
+field,244,1,13,3,0,1
+field,245,1,15,2,0,4
+field,246,1,10,0,0,1
+field,247,1,10,1,0,0
+field,248,1,10,0,0,1
+field,249,1,12,3,0,0
+field,250,1,12,1,0,2
+field,251,1,10,1,0,0
+field,252,1,12,1,0,2
+field,253,1,13,1,0,3
+field,254,1,9,0,0,0
+field,255,1,9,0,0,0
+field,256,1,10,0,0,1
+field,257,1,10,0,0,1
+field,258,1,13,1,0,3
+field,259,1,9,0,0,0
+field,260,1,9,0,0,0
+field,261,1,11,1,0,1
+field,262,1,9,0,0,0
+field,263,1,10,0,0,1
+field,264,1,13,3,0,1
+field,265,1,11,1,0,1
+field,266,1,11,2,0,0
+field,267,1,10,0,0,1
+field,268,1,10,0,0,1
+field,269,1,11,2,0,0
+field,270,1,10,1,0,0
+field,271,1,9,0,0,0
+field,272,1,11,1,0,1
+field,273,1,9,0,0,0
+field,274,1,10,1,0,0
+field,275,1,10,0,0,1
+field,276,1,11,1,0,1
+field,277,1,10,0,0,1
+field,278,1,10,0,0,1
+field,279,1,10,1,0,0
+field,280,1,10,0,0,1
+field,281,1,11,1,0,1
+field,282,1,9,0,0,0
+field,283,1,13,3,0,1
+field,284,1,9,0,0,0
+field,285,1,12,1,0,2
+field,286,1,10,0,0,1
+field,287,1,9,0,0,0
+field,288,1,11,1,0,1
+field,289,1,11,2,0,0
+field,290,1,10,1,0,0
+field,291,1,12,2,0,1
+field,292,1,10,1,0,0
+field,293,1,11,2,0,0
+field,294,1,10,1,0,0
+field,295,1,10,0,0,1
+field,296,1,10,0,0,1
+field,297,1,11,1,0,1
+field,298,1,11,1,0,1
+field,299,1,11,1,0,1
+field,300,1,11,2,0,0
+field,301,1,10,1,0,0
+field,302,1,11,0,0,2
+field,303,1,10,1,0,0
+field,304,1,12,1,0,2
+field,305,1,11,1,0,1
+field,306,1,9,0,0,0
+field,307,1,10,0,0,1
+field,308,1,12,1,0,2
+field,309,1,11,2,0,0
+field,310,1,10,0,0,1
+field,311,1,9,0,0,0
+field,312,1,11,2,0,0
+field,313,1,10,1,0,0
+field,314,1,11,2,0,0
+field,315,1,10,1,0,0
+field,316,1,10,1,0,0
+field,317,1,10,1,0,0
+field,318,1,11,2,0,0
+field,319,1,11,1,0,1
+field,320,1,9,0,0,0
+field,321,1,10,1,0,0
+field,322,1,10,0,0,1
+field,323,1,10,1,0,0
+field,324,1,10,1,0,0
+field,325,1,9,0,0,0
+field,326,1,12,2,0,1
+field,327,1,9,0,0,0
+field,328,1,11,1,0,1
+field,329,1,9,0,0,0
+field,330,1,9,0,0,0
+field,331,1,11,1,0,1
+field,332,1,10,0,0,1
+field,333,1,9,0,0,0
+field,334,1,12,3,0,0
+field,335,1,11,1,0,1
+field,336,1,11,2,0,0
+field,337,1,9,0,0,0
+field,338,1,10,1,0,0
+field,339,1,18,7,0,2
+field,340,1,10,0,0,1
+field,341,1,10,1,0,0
+field,342,1,12,1,0,2
+field,343,1,10,1,0,0
+field,344,1,10,1,0,0
+field,345,1,11,1,0,1
+field,346,1,11,1,0,1
+field,347,1,12,3,0,0
+field,348,1,9,0,0,0
+field,349,1,9,0,0,0
+field,350,1,14,4,0,1
+field,351,1,10,0,0,1
+field,352,1,10,0,0,1
+field,353,1,10,1,0,0
+field,354,1,10,1,0,0
+field,355,1,11,0,0,2
+field,356,1,10,0,0,1
+field,357,1,10,1,0,0
+field,358,1,9,0,0,0
+field,359,1,12,2,0,1
+field,360,1,13,3,0,1
+field,361,1,10,0,0,1
+field,362,1,10,1,0,0
+field,363,1,11,2,0,0
+field,364,1,12,3,0,0
+field,365,1,12,3,0,0
+field,366,1,9,0,0,0
+field,367,1,11,2,0,0
+field,368,1,12,3,0,0
+field,369,1,16,5,0,2
+field,370,1,11,1,0,1
+field,371,1,13,3,0,1
+field,372,1,9,0,0,0
+field,373,1,11,2,0,0
+field,374,1,10,1,0,0
+field,375,1,12,3,0,0
+field,376,1,12,3,0,0
+field,377,1,11,1,0,1
+field,378,1,9,0,0,0
+field,379,1,10,0,0,1
+field,380,1,9,0,0,0
+field,381,1,10,0,0,1
+field,382,1,11,1,0,1
+field,383,1,11,2,0,0
+field,384,1,9,0,0,0
+field,385,1,9,0,0,0
+field,386,1,9,0,0,0
+field,387,1,10,0,0,1
+field,388,1,10,1,0,0
+field,389,1,9,0,0,0
+field,390,1,11,1,0,1
+field,391,1,11,2,0,0
+field,392,1,10,1,0,0
+field,393,1,10,1,0,0
+field,394,1,9,0,0,0
+field,395,1,11,1,0,1
+field,396,1,10,0,0,1
+field,397,1,11,2,0,0
+field,398,1,12,1,0,2
+field,399,1,10,1,0,0
+"field, news does not spread",0,0,4,0,0,1
+"field, news does not spread",1,0,3,0,0,0
+"field, news does not spread",2,0,5,2,0,0
+"field, news does not spread",3,0,6,1,0,1
+"field, news does not spread",4,0,3,0,0,0
+"field, news does not spread",5,0,5,1,0,0
+"field, news does not spread",6,0,4,0,0,0
+"field, news does not spread",7,0,4,1,0,0
+"field, news does not spread",8,0,5,0,0,2
+"field, news does not spread",9,0,7,2,0,2
+"field, news does not spread",10,0,3,0,0,0
+"field, news does not spread",11,0,3,0,0,0
+"field, news does not spread",12,0,5,1,0,0
+"field, news does not spread",13,0,6,0,0,2
+"field, news does not spread",14,0,4,1,0,0
+"field, news does not spread",15,0,3,0,0,0
+"field, news does not spread",16,0,4,1,0,0
+"field, news does not spread",17,0,4,0,0,0
+"field, news does not spread",18,0,3,0,0,0
+"field, news does not spread",19,0,5,1,0,0
+"field, news does not spread",20,0,3,0,0,0
+"field, news does not spread",21,0,8,2,0,1
+"field, news does not spread",22,0,4,0,0,0
+"field, news does not spread",23,0,4,1,0,0
+"field, news does not spread",24,0,3,0,0,0
+"field, news does not spread",25,0,8,3,0,2
+"field, news does not spread",26,0,3,0,0,0
+"field, news does not spread",27,0,3,0,0,0
+"field, news does not spread",28,0,3,0,0,0
+"field, news does not spread",29,0,6,1,0,1
+"field, news does not spread",30,0,3,0,0,0
+"field, news does not spread",31,0,6,1,0,0
+"field, news does not spread",32,0,6,0,0,0
+"field, news does not spread",33,0,6,1,0,1
+"field, news does not spread",34,0,4,1,0,0
+"field, news does not spread",35,0,3,0,0,0
+"field, news does not spread",36,0,4,0,0,1
+"field, news does not spread",37,0,3,0,0,0
+"field, news does not spread",38,0,7,0,0,1
+"field, news does not spread",39,0,3,0,0,0
+"field, news does not spread",40,0,4,0,0,1
+"field, news does not spread",41,0,4,1,0,0
+"field, news does not spread",42,0,5,0,0,0
+"field, news does not spread",43,0,5,1,0,0
+"field, news does not spread",44,0,3,0,0,0
+"field, news does not spread",45,0,3,0,0,0
+"field, news does not spread",46,0,5,1,0,0
+"field, news does not spread",47,0,5,0,0,1
+"field, news does not spread",48,0,3,0,0,0
+"field, news does not spread",49,0,3,0,0,0
+"field, news does not spread",50,0,3,0,0,0
+"field, news does not spread",51,0,5,1,0,1
+"field, news does not spread",52,0,5,0,0,1
+"field, news does not spread",53,0,4,0,0,1
+"field, news does not spread",54,0,3,0,0,0
+"field, news does not spread",55,0,3,0,0,0
+"field, news does not spread",56,0,4,0,0,0
+"field, news does not spread",57,0,5,1,0,0
+"field, news does not spread",58,0,3,0,0,0
+"field, news does not spread",59,0,4,0,0,0
+"field, news does not spread",60,0,6,1,0,1
+"field, news does not spread",61,0,5,0,0,1
+"field, news does not spread",62,0,3,0,0,0
+"field, news does not spread",63,0,5,2,0,0
+"field, news does not spread",64,0,5,1,0,0
+"field, news does not spread",65,0,4,0,0,1
+"field, news does not spread",66,0,3,0,0,0
+"field, news does not spread",67,0,6,0,0,2
+"field, news does not spread",68,0,4,0,0,1
+"field, news does not spread",69,0,6,0,0,1
+"field, news does not spread",70,0,4,0,0,0
+"field, news does not spread",71,0,8,1,0,1
+"field, news does not spread",72,0,4,0,0,1
+"field, news does not spread",73,0,3,0,0,0
+"field, news does not spread",74,0,3,0,0,0
+"field, news does not spread",75,0,7,1,0,2
+"field, news does not spread",76,0,3,0,0,0
+"field, news does not spread",77,0,5,0,0,0
+"field, news does not spread",78,0,3,0,0,0
+"field, news does not spread",79,0,3,0,0,0
+"field, news does not spread",80,0,4,0,0,1
+"field, news does not spread",81,0,3,0,0,0
+"field, news does not spread",82,0,6,1,0,2
+"field, news does not spread",83,0,4,0,0,0
+"field, news does not spread",84,0,3,0,0,0
+"field, news does not spread",85,0,4,1,0,0
+"field, news does not spread",86,0,3,0,0,0
+"field, news does not spread",87,0,4,1,0,0
+"field, news does not spread",88,0,5,1,0,1
+"field, news does not spread",89,0,5,0,0,1
+"field, news does not spread",90,0,5,0,0,1
+"field, news does not spread",91,0,3,0,0,0
+"field, news does not spread",92,0,5,1,0,0
+"field, news does not spread",93,0,4,0,0,0
+"field, news does not spread",94,0,7,2,0,2
+"field, news does not spread",95,0,4,1,0,0
+"field, news does not spread",96,0,3,0,0,0
+"field, news does not spread",97,0,3,0,0,0
+"field, news does not spread",98,0,3,0,0,0
+"field, news does not spread",99,0,6,2,0,1
+"field, news does not spread",100,0,5,1,0,1
+"field, news does not spread",101,0,3,0,0,0
+"field, news does not spread",102,0,4,1,0,0
+"field, news does not spread",103,0,3,0,0,0
+"field, news does not spread",104,0,4,0,0,0
+"field, news does not spread",105,0,3,0,0,0
+"field, news does not spread",106,0,4,0,0,0
+"field, news does not spread",107,0,4,1,0,0
+"field, news does not spread",108,0,4,0,0,0
+"field, news does not spread",109,0,4,0,0,1
+"field, news does not spread",110,0,3,0,0,0
+"field, news does not spread",111,0,4,0,0,0
+"field, news does not spread",112,0,5,0,0,1
+"field, news does not spread",113,0,3,0,0,0
+"field, news does not spread",114,0,4,0,0,0
+"field, news does not spread",115,0,6,0,0,1
+"field, news does not spread",116,0,4,0,0,0
+"field, news does not spread",117,0,3,0,0,0
+"field, news does not spread",118,0,3,0,0,0
+"field, news does not spread",119,0,5,0,0,0
+"field, news does not spread",120,0,6,0,0,2
+"field, news does not spread",121,0,4,0,0,0
+"field, news does not spread",122,0,3,0,0,0
+"field, news does not spread",123,0,4,0,0,0
+"field, news does not spread",124,0,4,1,0,0
+"field, news does not spread",125,0,5,0,0,1
+"field, news does not spread",126,0,4,0,0,0
+"field, news does not spread",127,0,3,0,0,0
+"field, news does not spread",128,0,4,1,0,0
+"field, news does not spread",129,0,3,0,0,0
+"field, news does not spread",130,0,4,1,0,0
+"field, news does not spread",131,0,7,1,0,2
+"field, news does not spread",132,0,3,0,0,0
+"field, news does not spread",133,0,5,0,0,1
+"field, news does not spread",134,0,3,0,0,0
+"field, news does not spread",135,0,3,0,0,0
+"field, news does not spread",136,0,3,0,0,0
+"field, news does not spread",137,0,8,1,0,1
+"field, news does not spread",138,0,6,0,0,0
+"field, news does not spread",139,0,4,0,0,0
+"field, news does not spread",140,0,3,0,0,0
+"field, news does not spread",141,0,5,0,0,1
+"field, news does not spread",142,0,3,0,0,0
+"field, news does not spread",143,0,3,0,0,0
+"field, news does not spread",144,0,4,1,0,0
+"field, news does not spread",145,0,5,0,0,2
+"field, news does not spread",146,0,3,0,0,0
+"field, news does not spread",147,0,3,0,0,0
+"field, news does not spread",148,0,3,0,0,0
+"field, news does not spread",149,0,3,0,0,0
+"field, news does not spread",150,0,5,0,0,2
+"field, news does not spread",151,0,6,1,0,2
+"field, news does not spread",152,0,5,0,0,1
+"field, news does not spread",153,0,5,0,0,0
+"field, news does not spread",154,0,8,0,0,2
+"field, news does not spread",155,0,12,2,0,4
+"field, news does not spread",156,0,4,0,0,1
+"field, news does not spread",157,0,3,0,0,0
+"field, news does not spread",158,0,3,0,0,0
+"field, news does not spread",159,0,4,1,0,0
+"field, news does not spread",160,0,5,0,0,1
+"field, news does not spread",161,0,5,2,0,0
+"field, news does not spread",162,0,4,1,0,0
+"field, news does not spread",163,0,7,0,0,1
+"field, news does not spread",164,0,3,0,0,0
+"field, news does not spread",165,0,4,0,0,0
+"field, news does not spread",166,0,4,0,0,1
+"field, news does not spread",167,0,4,0,0,0
+"field, news does not spread",168,0,5,2,0,0
+"field, news does not spread",169,0,3,0,0,0
+"field, news does not spread",170,0,3,0,0,0
+"field, news does not spread",171,0,4,1,0,0
+"field, news does not spread",172,0,3,0,0,0
+"field, news does not spread",173,0,6,1,0,1
+"field, news does not spread",174,0,6,1,0,1
+"field, news does not spread",175,0,4,0,0,0
+"field, news does not spread",176,0,4,1,0,0
+"field, news does not spread",177,0,4,1,0,0
+"field, news does not spread",178,0,3,0,0,0
+"field, news does not spread",179,0,4,0,0,1
+"field, news does not spread",180,0,3,0,0,0
+"field, news does not spread",181,0,3,0,0,0
+"field, news does not spread",182,0,3,0,0,0
+"field, news does not spread",183,0,6,1,0,0
+"field, news does not spread",184,0,3,0,0,0
+"field, news does not spread",185,0,4,0,0,1
+"field, news does not spread",186,0,3,0,0,0
+"field, news does not spread",187,0,6,0,0,1
+"field, news does not spread",188,0,5,1,0,1
+"field, news does not spread",189,0,5,0,0,0
+"field, news does not spread",190,0,6,1,0,0
+"field, news does not spread",191,0,6,0,0,2
+"field, news does not spread",192,0,4,0,0,0
+"field, news does not spread",193,0,9,2,0,3
+"field, news does not spread",194,0,4,0,0,0
+"field, news does not spread",195,0,3,0,0,0
+"field, news does not spread",196,0,3,0,0,0
+"field, news does not spread",197,0,4,0,0,1
+"field, news does not spread",198,0,3,0,0,0
+"field, news does not spread",199,0,4,0,0,0
+"field, news does not spread",200,0,4,1,0,0
+"field, news does not spread",201,0,3,0,0,0
+"field, news does not spread",202,0,4,1,0,0
+"field, news does not spread",203,0,7,1,0,2
+"field, news does not spread",204,0,4,1,0,0
+"field, news does not spread",205,0,4,1,0,0
+"field, news does not spread",206,0,5,0,0,2
+"field, news does not spread",207,0,3,0,0,0
+"field, news does not spread",208,0,4,1,0,0
+"field, news does not spread",209,0,5,1,0,0
+"field, news does not spread",210,0,6,0,0,1
+"field, news does not spread",211,0,4,0,0,1
+"field, news does not spread",212,0,3,0,0,0
+"field, news does not spread",213,0,3,0,0,0
+"field, news does not spread",214,0,3,0,0,0
+"field, news does not spread",215,0,6,0,0,0
+"field, news does not spread",216,0,3,0,0,0
+"field, news does not spread",217,0,4,0,0,0
+"field, news does not spread",218,0,4,1,0,0
+"field, news does not spread",219,0,4,1,0,0
+"field, news does not spread",220,0,3,0,0,0
+"field, news does not spread",221,0,3,0,0,0
+"field, news does not spread",222,0,3,0,0,0
+"field, news does not spread",223,0,3,0,0,0
+"field, news does not spread",224,0,3,0,0,0
+"field, news does not spread",225,0,3,0,0,0
+"field, news does not spread",226,0,5,2,0,0
+"field, news does not spread",227,0,4,1,0,0
+"field, news does not spread",228,0,4,0,0,1
+"field, news does not spread",229,0,6,1,0,1
+"field, news does not spread",230,0,5,0,0,0
+"field, news does not spread",231,0,3,0,0,0
+"field, news does not spread",232,0,3,0,0,0
+"field, news does not spread",233,0,6,1,0,0
+"field, news does not spread",234,0,3,0,0,0
+"field, news does not spread",235,0,3,0,0,0
+"field, news does not spread",236,0,3,0,0,0
+"field, news does not spread",237,0,4,0,0,0
+"field, news does not spread",238,0,5,1,0,1
+"field, news does not spread",239,0,3,0,0,0
+"field, news does not spread",240,0,3,0,0,0
+"field, news does not spread",241,0,3,0,0,0
+"field, news does not spread",242,0,6,1,0,1
+"field, news does not spread",243,0,3,0,0,0
+"field, news does not spread",244,0,7,3,0,1
+"field, news does not spread",245,0,7,0,0,3
+"field, news does not spread",246,0,3,0,0,0
+"field, news does not spread",247,0,3,0,0,0
+"field, news does not spread",248,0,4,0,0,1
+"field, news does not spread",249,0,3,0,0,0
+"field, news does not spread",250,0,4,1,0,0
+"field, news does not spread",251,0,3,0,0,0
+"field, news does not spread",252,0,6,1,0,2
+"field, news does not spread",253,0,7,1,0,2
+"field, news does not spread",254,0,3,0,0,0
+"field, news does not spread",255,0,5,0,0,1
+"field, news does not spread",256,0,5,0,0,0
+"field, news does not spread",257,0,3,0,0,0
+"field, news does not spread",258,0,6,0,0,3
+"field, news does not spread",259,0,4,0,0,0
+"field, news does not spread",260,0,3,0,0,0
+"field, news does not spread",261,0,4,1,0,0
+"field, news does not spread",262,0,5,0,0,2
+"field, news does not spread",263,0,3,0,0,0
+"field, news does not spread",264,0,3,0,0,0
+"field, news does not spread",265,0,4,0,0,0
+"field, news does not spread",266,0,4,1,0,0
+"field, news does not spread",267,0,3,0,0,0
+"field, news does not spread",268,0,3,0,0,0
+"field, news does not spread",269,0,9,2,0,2
+"field, news does not spread",270,0,4,1,0,0
+"field, news does not spread",271,0,3,0,0,0
+"field, news does not spread",272,0,5,1,0,0
+"field, news does not spread",273,0,6,0,0,0
+"field, news does not spread",274,0,4,0,0,1
+"field, news does not spread",275,0,3,0,0,0
+"field, news does not spread",276,0,4,1,0,0
+"field, news does not spread",277,0,4,0,0,0
+"field, news does not spread",278,0,4,0,0,0
+"field, news does not spread",279,0,4,0,0,0
+"field, news does not spread",280,0,5,0,0,1
+"field, news does not spread",281,0,3,0,0,0
+"field, news does not spread",282,0,4,0,0,0
+"field, news does not spread",283,0,3,0,0,0
+"field, news does not spread",284,0,5,0,0,0
+"field, news does not spread",285,0,6,1,0,2
+"field, news does not spread",286,0,3,0,0,0
+"field, news does not spread",287,0,3,0,0,0
+"field, news does not spread",288,0,6,1,0,2
+"field, news does not spread",289,0,6,2,0,0
+"field, news does not spread",290,0,4,0,0,1
+"field, news does not spread",291,0,6,2,0,1
+"field, news does not spread",292,0,3,0,0,0
+"field, news does not spread",293,0,6,1,0,1
+"field, news does not spread",294,0,3,0,0,0
+"field, news does not spread",295,0,3,0,0,0
+"field, news does not spread",296,0,4,0,0,1
+"field, news does not spread",297,0,5,0,0,1
+"field, news does not spread",298,0,7,1,0,1
+"field, news does not spread",299,0,4,1,0,0
+"field, news does not spread",300,0,3,0,0,0
+"field, news does not spread",301,0,4,0,0,0
+"field, news does not spread",302,0,5,0,0,1
+"field, news does not spread",303,0,5,1,0,0
+"field, news does not spread",304,0,3,0,0,0
+"field, news does not spread",305,0,4,0,0,1
+"field, news does not spread",306,0,3,0,0,0
+"field, news does not spread",307,0,3,0,0,0
+"field, news does not spread",308,0,7,1,0,2
+"field, news does not spread",309,0,4,1,0,0
+"field, news does not spread",310,0,3,0,0,0
+"field, news does not spread",311,0,5,0,0,0
+"field, news does not spread",312,0,6,2,0,0
+"field, news does not spread",313,0,3,0,0,0
+"field, news does not spread",314,0,4,0,0,0
+"field, news does not spread",315,0,4,0,0,0
+"field, news does not spread",316,0,5,1,0,0
+"field, news does not spread",317,0,4,1,0,0
+"field, news does not spread",318,0,4,0,0,0
+"field, news does not spread",319,0,4,0,0,1
+"field, news does not spread",320,0,3,0,0,0
+"field, news does not spread",321,0,3,0,0,0
+"field, news does not spread",322,0,3,0,0,0
+"field, news does not spread",323,0,4,0,0,0
+"field, news does not spread",324,0,6,0,0,1
+"field, news does not spread",325,0,3,0,0,0
+"field, news does not spread",326,0,4,1,0,0
+"field, news does not spread",327,0,3,0,0,0
+"field, news does not spread",328,0,4,1,0,0
+"field, news does not spread",329,0,5,0,0,0
+"field, news does not spread",330,0,3,0,0,0
+"field, news does not spread",331,0,3,0,0,0
+"field, news does not spread",332,0,3,0,0,0
+"field, news does not spread",333,0,5,0,0,1
+"field, news does not spread",334,0,4,1,0,0
+"field, news does not spread",335,0,3,0,0,0
+"field, news does not spread",336,0,5,1,0,0
+"field, news does not spread",337,0,3,0,0,0
+"field, news does not spread",338,0,4,0,0,0
+"field, news does not spread",339,0,10,5,0,2
+"field, news does not spread",340,0,3,0,0,0
+"field, news does not spread",341,0,3,0,0,0
+"field, news does not spread",342,0,4,1,0,0
+"field, news does not spread",343,0,3,0,0,0
+"field, news does not spread",344,0,4,1,0,0
+"field, news does not spread",345,0,4,1,0,0
+"field, news does not spread",346,0,3,0,0,0
+"field, news does not spread",347,0,3,0,0,0
+"field, news does not spread",348,0,5,0,0,1
+"field, news does not spread",349,0,3,0,0,0
+"field, news does not spread",350,0,9,4,0,2
+"field, news does not spread",351,0,3,0,0,0
+"field, news does not spread",352,0,4,0,0,0
+"field, news does not spread",353,0,3,0,0,0
+"field, news does not spread",354,0,3,0,0,0
+"field, news does not spread",355,0,3,0,0,0
+"field, news does not spread",356,0,3,0,0,0
+"field, news does not spread",357,0,3,0,0,0
+"field, news does not spread",358,0,5,0,0,1
+"field, news does not spread",359,0,3,0,0,0
+"field, news does not spread",360,0,7,3,0,1
+"field, news does not spread",361,0,3,0,0,0
+"field, news does not spread",362,0,5,1,0,0
+"field, news does not spread",363,0,6,1,0,1
+"field, news does not spread",364,0,4,1,0,0
+"field, news does not spread",365,0,9,2,0,1
+"field, news does not spread",366,0,5,0,0,0
+"field, news does not spread",367,0,4,0,0,0
+"field, news does not spread",368,0,6,2,0,0
+"field, news does not spread",369,0,11,5,0,2
+"field, news does not spread",370,0,4,1,0,0
+"field, news does not spread",371,0,4,1,0,0
+"field, news does not spread",372,0,6,0,0,0
+"field, news does not spread",373,0,4,0,0,1
+"field, news does not spread",374,0,3,0,0,0
+"field, news does not spread",375,0,4,1,0,0
+"field, news does not spread",376,0,10,3,0,3
+"field, news does not spread",377,0,4,0,0,1
+"field, news does not spread",378,0,3,0,0,0
+"field, news does not spread",379,0,4,0,0,1
+"field, news does not spread",380,0,4,0,0,1
+"field, news does not spread",381,0,5,0,0,1
+"field, news does not spread",382,0,7,0,0,3
+"field, news does not spread",383,0,3,0,0,0
+"field, news does not spread",384,0,4,0,0,0
+"field, news does not spread",385,0,4,0,0,1
+"field, news does not spread",386,0,3,0,0,0
+"field, news does not spread",387,0,3,0,0,0
+"field, news does not spread",388,0,5,1,0,0
+"field, news does not spread",389,0,3,0,0,0
+"field, news does not spread",390,0,4,1,0,0
+"field, news does not spread",391,0,5,0,0,1
+"field, news does not spread",392,0,3,0,0,0
+"field, news does not spread",393,0,4,0,0,0
+"field, news does not spread",394,0,3,0,0,0
+"field, news does not spread",395,0,3,0,0,0
+"field, news does not spread",396,0,4,0,0,1
+"field, news does not spread",397,0,3,0,0,0
+"field, news does not spread",398,0,3,0,0,0
+"field, news does not spread",399,0,4,1,0,0

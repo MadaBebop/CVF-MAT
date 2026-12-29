@@ -10,6 +10,7 @@ Dalla radice del progetto:
     python -m experiments.export_data                     tutte, tranne experience
     python -m experiments.export_data trouble parallel    solo quelle indicate
     python -m experiments.export_data experience          con Ollama acceso, circa un'ora
+I controlli di side_checks.py sono compresi; gli allenamenti (trainings) durano circa mezz'ora.
 """
 
 import csv  # il formato dei dati
@@ -21,7 +22,10 @@ from multiprocessing import Lock  # un solo processo alla volta scrive le rispos
 from pathlib import Path  # dove salvare
 from random import Random  # scelte ripetibili
 
-from . import changing_projects, closeness, compare, language_agent, parallel_work, real_agents, trouble, true_dependencies
+from . import (
+    changing_projects, closeness, compare, language_agent, lost_communications, parallel_work, real_agents, side_checks,
+    trouble, true_dependencies, wave_settings,
+)
 from .chained_jobs import TITLES  # i lavori con dipendenze vere
 from .experience import ADVICE, RESULTS  # cosa si può leggere prima di un lavoro
 from .field_system import field_coordination  # il campo
@@ -84,6 +88,11 @@ def play_changing(system, number: int) -> dict:
 def play_parallel(system, job_steps: int, workers: int, number: int) -> dict:
     session = parallel_work.run(system, job_steps, workers, 60, number)
     return counts(session) | {"finished_at_step": session.finished_at}
+
+
+def play_losses(system, job_steps: int, workers: int, number: int) -> dict:
+    session = parallel_work.run(system, job_steps, workers, 60, number)
+    return counts(session) | {"finished_at_step": session.finished_at, "communications": session.sent}
 
 
 ##-- Le prove --
@@ -188,10 +197,77 @@ def parallel() -> list:
     ]
 
 
+# Durate: quella misurata su questo computer, e quella più favorevole al campo.
+def losses() -> list:
+    reader = load_reader(texts=TITLES, file=true_dependencies.VECTORS)
+    messages = lost_communications.messages_with_losses
+    systems = {
+        "repeated messages": partial(messages, repeat=True), "direct messages": messages,
+        "repeated messages, 30 steps late": partial(messages, repeat=True, delay=30),
+        "relayed messages": lost_communications.relayed_messages,
+        "gossip": partial(lost_communications.relayed_messages, gossip=True),
+        "field": partial(lost_communications.field_with_losses, reader=reader),
+    }
+    return [
+        (
+            {"loss": loss, "job_steps": steps, "workers": 3, "system": name},
+            partial(play_losses, partial(system, loss=loss), steps, 3), range(100),
+        )
+        for steps in (55, 500) for loss in (0.0, 0.1, 0.3, 0.5) for name, system in systems.items()
+    ]
+
+
+# Le prove 8 (perdita zero) e 10 con altre onde. A perdita zero i messaggi ripetuti fanno
+# le stesse scelte dei messaggi diretti della prova 8.
+def waves() -> list:
+    reader = load_reader(texts=TITLES, file=true_dependencies.VECTORS)
+    rivals = {
+        "repeated messages": partial(lost_communications.messages_with_losses, repeat=True),
+        "gossip": partial(lost_communications.relayed_messages, gossip=True),
+    }
+    cases = []
+    for steps, chances, names in (
+        (55, (0.0, 0.3, 0.5), wave_settings.WAVES), (500, (0.0, 0.5), wave_settings.LONG_JOB_WAVES),
+    ):
+        fields = {
+            name: partial(
+                lost_communications.field_with_losses, reader=reader, max_steps=wave_settings.PATIENCE * steps,
+                **wave_settings.wave_options(name),
+            )
+            for name in names
+        }
+        cases += [
+            (
+                {"loss": loss, "job_steps": steps, "workers": 3, "system": name},
+                partial(play_losses, partial(system, loss=loss), steps, 3), range(100),
+            )
+            for loss in chances for name, system in (rivals | fields).items()
+        ]
+    return cases
+
+
+# Il campo della prova 1 quando le notizie restano nel quadrato in cui sono state scritte.
+def no_spreading() -> list:
+    systems = {"field": field_coordination, "field, news does not spread": partial(field_coordination, news_spread=0.0)}
+    return [({"system": name}, partial(play_simulated, system), range(400)) for name, system in systems.items()]
+
+
+# I lavori scritti a parole della prova 3, con un grafo che insiste di più.
+def more_tries() -> list:
+    reader = load_reader()
+    systems = {
+        "text: field": partial(field_coordination, reader=reader),
+        "text: handwritten graph, 4 tries": partial(handwritten_graph, reader=reader),
+        "text: handwritten graph, 9 tries": partial(handwritten_graph, reader=reader, retries=8),
+    }
+    return [({"system": name}, partial(play_simulated, system), range(400)) for name, system in systems.items()]
+
+
 EXPERIMENTS = {
     "coordination": coordination, "trouble": trouble_zone, "placement": placement,
     "simulated_experience": simulated_experience, "real_agents": real_jobs, "true_dependencies": dependencies,
-    "changing_projects": changing, "parallel": parallel,
+    "changing_projects": changing, "parallel": parallel, "lost_communications": losses,
+    "wave_settings": waves, "no_spreading": no_spreading, "more_tries": more_tries,
 }
 
 
@@ -244,6 +320,13 @@ def experience_rows():
         print(f"  {model}, {what}: fatto", flush=True)
 
 
+WITHOUT_PROJECTS = {
+    "hidden_links": hidden_links_rows, "circular_waits": side_checks.circular_rows,
+    "specialist_choice": side_checks.specialist_rows, "sentence_pairs": side_checks.sentence_rows,
+    "experience": experience_rows,
+}
+
+
 ##-- Salvataggio --
 # Scrive man mano in un file provvisorio: se la prova si interrompe, i dati vecchi restano.
 def save(name: str, rows) -> None:
@@ -262,18 +345,21 @@ def save(name: str, rows) -> None:
 
 
 def rows_of(cases: list, pool: ProcessPoolExecutor):
-    for start, play, projects in cases:
-        for project, result in zip(projects, pool.map(play, projects, chunksize=2)):
+    # Tutti i casi partono subito: nessun processore resta fermo ad aspettare la fine di un caso.
+    runs = [(start, projects, pool.map(play, projects, chunksize=2)) for start, play, projects in cases]
+    for start, projects, results in runs:
+        for project, result in zip(projects, results):
             yield start | {"project": project if isinstance(project, int) else project[0]} | result
 
 
 def main(*names: str) -> None:
     with ProcessPoolExecutor(PROCESSES, initializer=parallel_work.prepare, initargs=(Lock(),)) as pool:
-        for name in names or (*EXPERIMENTS, "hidden_links"):
-            if name == "hidden_links":
-                save(name, hidden_links_rows())
-            elif name == "experience":
-                save(name, experience_rows())
+        everything = (*EXPERIMENTS, *WITHOUT_PROJECTS, "trainings")
+        for name in names or [name for name in everything if name != "experience"]:
+            if name in WITHOUT_PROJECTS:
+                save(name, WITHOUT_PROJECTS[name]())
+            elif name == "trainings":
+                save(name, side_checks.training_rows(pool))
             else:
                 save(name, rows_of(EXPERIMENTS[name](), pool))
 

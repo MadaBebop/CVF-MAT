@@ -1,0 +1,43 @@
+kind,topic,chosen,right,similarity_to_design,similarity_to_code,similarity_to_test,request
+design,pagine del sito,design,1,0.5548,0.4232,0.3403,Scegli i colori e i caratteri del sito
+design,pagine del sito,design,1,0.6002,0.4395,0.3679,Fai uno schizzo della pagina iniziale
+design,pagine del sito,design,1,0.4597,0.4593,0.3553,Crea l'icona dell'applicazione
+design,acquisti,design,1,0.3768,0.3643,0.3661,Decidi come disporre i pulsanti nel carrello
+design,dati dei clienti,design,1,0.5164,0.5019,0.4266,Prepara un bozzetto del profilo utente
+design,telefono e avvisi,design,1,0.5185,0.4989,0.4015,Progetta l'aspetto del menu per il telefono
+design,appuntamenti,design,1,0.6105,0.5705,0.4908,Disegna il calendario degli appuntamenti
+design,documenti e lingue,design,1,0.5476,0.4281,0.3822,Crea le illustrazioni della guida
+design,telefono e avvisi,code,0,0.5084,0.5133,0.4398,Studia come mostrare gli avvisi all'utente
+design,acquisti,design,1,0.4713,0.4154,0.3945,Impagina la fattura da stampare
+design,pagine del sito,design,1,0.5144,0.4619,0.3623,Proponi un nuovo logo
+design,documenti e lingue,design,1,0.5226,0.3698,0.3404,Definisci lo stile dei grafici nel riepilogo mensile
+design,acquisti,design,1,0.6213,0.5232,0.4101,Disegna la mappa dei negozi
+design,acquisti,design,1,0.5023,0.495,0.4535,Rendi più leggibile la scheda del prodotto
+code,dati dei clienti,design,0,0.4187,0.3953,0.3762,Collega il sito al database dei clienti
+code,documenti e lingue,design,0,0.3972,0.3813,0.3661,Aggiungi il salvataggio automatico delle bozze
+code,acquisti,code,1,0.4006,0.4833,0.4243,Realizza la funzione che calcola lo sconto
+code,documenti e lingue,design,0,0.4213,0.4181,0.3782,Implementa l'esportazione in PDF
+code,acquisti,code,1,0.3177,0.3817,0.3421,Correggi l'errore che blocca il carrello
+code,appuntamenti,code,1,0.5108,0.5344,0.5073,Sviluppa il servizio che sincronizza gli appuntamenti
+code,dati dei clienti,code,1,0.4206,0.5136,0.4159,Scrivi lo script che importa i contatti
+code,pagine del sito,design,0,0.5511,0.4297,0.3688,Rendi più veloce il caricamento delle immagini
+code,acquisti,code,1,0.4748,0.5583,0.4674,Crea l'interfaccia di programmazione per i fornitori
+code,acquisti,code,1,0.3943,0.4397,0.4212,Automatizza il calcolo delle tasse in fattura
+code,telefono e avvisi,code,1,0.3785,0.5156,0.382,Programma le notifiche sul telefono
+code,dati dei clienti,code,1,0.4166,0.4341,0.3473,Sposta l'archivio sul nuovo server
+code,documenti e lingue,code,1,0.4282,0.4391,0.3916,Aggiungi il supporto a più lingue
+code,dati dei clienti,code,1,0.4199,0.5222,0.4448,Scrivi la procedura che cancella i dati vecchi
+test,acquisti,code,0,0.3594,0.46,0.4412,Verifica che lo sconto sia calcolato bene
+test,pagine del sito,design,0,0.5232,0.5145,0.5015,Prova il sito con molti utenti insieme
+test,acquisti,test,1,0.3599,0.4362,0.4396,Assicurati che la fattura riporti i totali corretti
+test,documenti e lingue,code,0,0.434,0.4659,0.4562,Cerca errori nel salvataggio delle bozze
+test,telefono e avvisi,test,1,0.3534,0.401,0.4188,Controlla che il menu si apra su ogni telefono
+test,acquisti,test,1,0.4814,0.5119,0.514,Simula un ordine dall'inizio alla fine
+test,dati dei clienti,test,1,0.4016,0.4872,0.5289,Verifica che i dati importati siano completi
+test,appuntamenti,test,1,0.406,0.469,0.5281,Collauda la sincronizzazione del calendario
+test,dati dei clienti,code,0,0.3916,0.4566,0.4472,Controlla che nessuno veda i dati degli altri
+test,pagine del sito,design,0,0.4673,0.4407,0.4,Misura quanto tempo impiega la pagina ad aprirsi
+test,pagine del sito,test,1,0.3939,0.4428,0.4568,Prova cosa succede se manca la connessione
+test,documenti e lingue,test,1,0.3745,0.4747,0.506,Scrivi i casi di prova per l'esportazione
+test,telefono e avvisi,code,0,0.3668,0.4441,0.395,Controlla che le notifiche arrivino una volta sola
+test,documenti e lingue,test,1,0.3616,0.3806,0.4173,Verifica le traduzioni in tutte le lingue

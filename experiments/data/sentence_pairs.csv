@@ -1,0 +1,862 @@
+same_kind,same_topic,squared_distance,squared_distance_on_map,first_request,second_request
+1,1,0.758527,0.008171,Scegli i colori e i caratteri del sito,Fai uno schizzo della pagina iniziale
+1,1,0.928486,0.003319,Scegli i colori e i caratteri del sito,Crea l'icona dell'applicazione
+1,0,0.943497,0.039868,Scegli i colori e i caratteri del sito,Decidi come disporre i pulsanti nel carrello
+1,0,0.865936,0.007635,Scegli i colori e i caratteri del sito,Prepara un bozzetto del profilo utente
+1,0,0.923352,0.017735,Scegli i colori e i caratteri del sito,Progetta l'aspetto del menu per il telefono
+1,0,1.01573,0.006577,Scegli i colori e i caratteri del sito,Disegna il calendario degli appuntamenti
+1,0,0.898508,0.024568,Scegli i colori e i caratteri del sito,Crea le illustrazioni della guida
+1,0,1.006041,0.053469,Scegli i colori e i caratteri del sito,Studia come mostrare gli avvisi all'utente
+1,0,1.121756,0.278858,Scegli i colori e i caratteri del sito,Impagina la fattura da stampare
+1,1,0.858109,0.01522,Scegli i colori e i caratteri del sito,Proponi un nuovo logo
+1,0,0.905532,0.021275,Scegli i colori e i caratteri del sito,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.98411,0.02857,Scegli i colori e i caratteri del sito,Disegna la mappa dei negozi
+1,0,0.860091,0.028272,Scegli i colori e i caratteri del sito,Rendi più leggibile la scheda del prodotto
+0,0,1.020664,0.149352,Scegli i colori e i caratteri del sito,Collega il sito al database dei clienti
+0,0,1.090763,0.071122,Scegli i colori e i caratteri del sito,Aggiungi il salvataggio automatico delle bozze
+0,0,1.166945,0.299252,Scegli i colori e i caratteri del sito,Realizza la funzione che calcola lo sconto
+0,0,1.245966,0.225306,Scegli i colori e i caratteri del sito,Implementa l'esportazione in PDF
+0,0,1.115246,0.220994,Scegli i colori e i caratteri del sito,Correggi l'errore che blocca il carrello
+0,0,1.203682,0.142201,Scegli i colori e i caratteri del sito,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,1.042361,0.143973,Scegli i colori e i caratteri del sito,Scrivi lo script che importa i contatti
+0,1,0.944575,0.048403,Scegli i colori e i caratteri del sito,Rendi più veloce il caricamento delle immagini
+0,0,1.02708,0.025047,Scegli i colori e i caratteri del sito,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.215252,0.316684,Scegli i colori e i caratteri del sito,Automatizza il calcolo delle tasse in fattura
+0,0,1.114124,0.16124,Scegli i colori e i caratteri del sito,Programma le notifiche sul telefono
+0,0,1.165226,0.242728,Scegli i colori e i caratteri del sito,Sposta l'archivio sul nuovo server
+0,0,0.916951,0.103656,Scegli i colori e i caratteri del sito,Aggiungi il supporto a più lingue
+0,0,1.126066,0.24929,Scegli i colori e i caratteri del sito,Scrivi la procedura che cancella i dati vecchi
+0,0,1.161201,0.458589,Scegli i colori e i caratteri del sito,Verifica che lo sconto sia calcolato bene
+0,1,0.938537,0.146665,Scegli i colori e i caratteri del sito,Prova il sito con molti utenti insieme
+0,0,1.241382,0.499582,Scegli i colori e i caratteri del sito,Assicurati che la fattura riporti i totali corretti
+0,0,1.156621,0.185983,Scegli i colori e i caratteri del sito,Cerca errori nel salvataggio delle bozze
+0,0,1.182948,0.194424,Scegli i colori e i caratteri del sito,Controlla che il menu si apra su ogni telefono
+0,0,1.115858,0.115233,Scegli i colori e i caratteri del sito,Simula un ordine dall'inizio alla fine
+0,0,1.127007,0.512118,Scegli i colori e i caratteri del sito,Verifica che i dati importati siano completi
+0,0,1.265175,0.14679,Scegli i colori e i caratteri del sito,Collauda la sincronizzazione del calendario
+0,0,1.260348,0.382205,Scegli i colori e i caratteri del sito,Controlla che nessuno veda i dati degli altri
+0,1,1.104486,0.063541,Scegli i colori e i caratteri del sito,Misura quanto tempo impiega la pagina ad aprirsi
+0,1,1.328909,0.358166,Scegli i colori e i caratteri del sito,Prova cosa succede se manca la connessione
+0,0,1.190283,0.222618,Scegli i colori e i caratteri del sito,Scrivi i casi di prova per l'esportazione
+0,0,1.143275,0.310728,Scegli i colori e i caratteri del sito,Controlla che le notifiche arrivino una volta sola
+0,0,1.122871,0.367382,Scegli i colori e i caratteri del sito,Verifica le traduzioni in tutte le lingue
+1,1,0.803243,0.021519,Fai uno schizzo della pagina iniziale,Crea l'icona dell'applicazione
+1,0,1.115037,0.051095,Fai uno schizzo della pagina iniziale,Decidi come disporre i pulsanti nel carrello
+1,0,0.601192,0.010024,Fai uno schizzo della pagina iniziale,Prepara un bozzetto del profilo utente
+1,0,0.849314,0.048615,Fai uno schizzo della pagina iniziale,Progetta l'aspetto del menu per il telefono
+1,0,0.91374,0.026076,Fai uno schizzo della pagina iniziale,Disegna il calendario degli appuntamenti
+1,0,0.749116,0.004403,Fai uno schizzo della pagina iniziale,Crea le illustrazioni della guida
+1,0,0.978069,0.088522,Fai uno schizzo della pagina iniziale,Studia come mostrare gli avvisi all'utente
+1,0,0.941126,0.215385,Fai uno schizzo della pagina iniziale,Impagina la fattura da stampare
+1,1,0.831158,0.038724,Fai uno schizzo della pagina iniziale,Proponi un nuovo logo
+1,0,0.978868,0.005012,Fai uno schizzo della pagina iniziale,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.873696,0.009737,Fai uno schizzo della pagina iniziale,Disegna la mappa dei negozi
+1,0,0.855394,0.020912,Fai uno schizzo della pagina iniziale,Rendi più leggibile la scheda del prodotto
+0,0,1.063245,0.188352,Fai uno schizzo della pagina iniziale,Collega il sito al database dei clienti
+0,0,0.909799,0.086507,Fai uno schizzo della pagina iniziale,Aggiungi il salvataggio automatico delle bozze
+0,0,1.078779,0.259155,Fai uno schizzo della pagina iniziale,Realizza la funzione che calcola lo sconto
+0,0,1.052935,0.195484,Fai uno schizzo della pagina iniziale,Implementa l'esportazione in PDF
+0,0,1.177704,0.241723,Fai uno schizzo della pagina iniziale,Correggi l'errore che blocca il carrello
+0,0,1.14866,0.201839,Fai uno schizzo della pagina iniziale,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,1.025815,0.182281,Fai uno schizzo della pagina iniziale,Scrivi lo script che importa i contatti
+0,1,0.934406,0.081942,Fai uno schizzo della pagina iniziale,Rendi più veloce il caricamento delle immagini
+0,0,1.006445,0.031245,Fai uno schizzo della pagina iniziale,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.161014,0.275743,Fai uno schizzo della pagina iniziale,Automatizza il calcolo delle tasse in fattura
+0,0,1.102224,0.22446,Fai uno schizzo della pagina iniziale,Programma le notifiche sul telefono
+0,0,1.09988,0.305734,Fai uno schizzo della pagina iniziale,Sposta l'archivio sul nuovo server
+0,0,1.035589,0.14664,Fai uno schizzo della pagina iniziale,Aggiungi il supporto a più lingue
+0,0,1.003913,0.279207,Fai uno schizzo della pagina iniziale,Scrivi la procedura che cancella i dati vecchi
+0,0,1.105652,0.433905,Fai uno schizzo della pagina iniziale,Verifica che lo sconto sia calcolato bene
+0,1,0.919582,0.209435,Fai uno schizzo della pagina iniziale,Prova il sito con molti utenti insieme
+0,0,1.173004,0.47386,Fai uno schizzo della pagina iniziale,Assicurati che la fattura riporti i totali corretti
+0,0,0.971688,0.211325,Fai uno schizzo della pagina iniziale,Cerca errori nel salvataggio delle bozze
+0,0,1.172271,0.269223,Fai uno schizzo della pagina iniziale,Controlla che il menu si apra su ogni telefono
+0,0,0.935038,0.140423,Fai uno schizzo della pagina iniziale,Simula un ordine dall'inizio alla fine
+0,0,1.105598,0.52958,Fai uno schizzo della pagina iniziale,Verifica che i dati importati siano completi
+0,0,1.253101,0.191555,Fai uno schizzo della pagina iniziale,Collauda la sincronizzazione del calendario
+0,0,1.276829,0.460199,Fai uno schizzo della pagina iniziale,Controlla che nessuno veda i dati degli altri
+0,1,0.946242,0.088161,Fai uno schizzo della pagina iniziale,Misura quanto tempo impiega la pagina ad aprirsi
+0,1,1.211713,0.426513,Fai uno schizzo della pagina iniziale,Prova cosa succede se manca la connessione
+0,0,1.030554,0.206934,Fai uno schizzo della pagina iniziale,Scrivi i casi di prova per l'esportazione
+0,0,1.114865,0.387452,Fai uno schizzo della pagina iniziale,Controlla che le notifiche arrivino una volta sola
+0,0,1.163827,0.394567,Fai uno schizzo della pagina iniziale,Verifica le traduzioni in tutte le lingue
+1,0,1.074446,0.047511,Crea l'icona dell'applicazione,Decidi come disporre i pulsanti nel carrello
+1,0,0.849301,0.017036,Crea l'icona dell'applicazione,Prepara un bozzetto del profilo utente
+1,0,0.763931,0.005741,Crea l'icona dell'applicazione,Progetta l'aspetto del menu per il telefono
+1,0,0.940498,0.00455,Crea l'icona dell'applicazione,Disegna il calendario degli appuntamenti
+1,0,0.717778,0.045234,Crea l'icona dell'applicazione,Crea le illustrazioni della guida
+1,0,0.929777,0.045811,Crea l'icona dell'applicazione,Studia come mostrare gli avvisi all'utente
+1,0,1.075392,0.337015,Crea l'icona dell'applicazione,Impagina la fattura da stampare
+1,1,0.836066,0.011923,Crea l'icona dell'applicazione,Proponi un nuovo logo
+1,0,1.112495,0.041296,Crea l'icona dell'applicazione,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.91016,0.050926,Crea l'icona dell'applicazione,Disegna la mappa dei negozi
+1,0,0.926725,0.045624,Crea l'icona dell'applicazione,Rendi più leggibile la scheda del prodotto
+0,0,1.05678,0.144559,Crea l'icona dell'applicazione,Collega il sito al database dei clienti
+0,0,1.050868,0.078231,Crea l'icona dell'applicazione,Aggiungi il salvataggio automatico delle bozze
+0,0,0.987519,0.347066,Crea l'icona dell'applicazione,Realizza la funzione che calcola lo sconto
+0,0,1.084403,0.265199,Crea l'icona dell'applicazione,Implementa l'esportazione in PDF
+0,0,1.168482,0.231094,Crea l'icona dell'applicazione,Correggi l'errore che blocca il carrello
+0,0,1.048958,0.121643,Crea l'icona dell'applicazione,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,0.903144,0.13942,Crea l'icona dell'applicazione,Scrivi lo script che importa i contatti
+0,1,0.944366,0.041436,Crea l'icona dell'applicazione,Rendi più veloce il caricamento delle immagini
+0,0,0.752704,0.034497,Crea l'icona dell'applicazione,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.032898,0.365495,Crea l'icona dell'applicazione,Automatizza il calcolo delle tasse in fattura
+0,0,0.880056,0.138935,Crea l'icona dell'applicazione,Programma le notifiche sul telefono
+0,0,1.141924,0.224495,Crea l'icona dell'applicazione,Sposta l'archivio sul nuovo server
+0,0,0.974506,0.093652,Crea l'icona dell'applicazione,Aggiungi il supporto a più lingue
+0,0,1.06971,0.254364,Crea l'icona dell'applicazione,Scrivi la procedura che cancella i dati vecchi
+0,0,1.204266,0.502394,Crea l'icona dell'applicazione,Verifica che lo sconto sia calcolato bene
+0,1,1.01621,0.123818,Crea l'icona dell'applicazione,Prova il sito con molti utenti insieme
+0,0,1.279324,0.544932,Crea l'icona dell'applicazione,Assicurati che la fattura riporti i totali corretti
+0,0,1.18661,0.191872,Crea l'icona dell'applicazione,Cerca errori nel salvataggio delle bozze
+0,0,0.911949,0.164401,Crea l'icona dell'applicazione,Controlla che il menu si apra su ogni telefono
+0,0,1.052846,0.11827,Crea l'icona dell'applicazione,Simula un ordine dall'inizio alla fine
+0,0,1.139246,0.531974,Crea l'icona dell'applicazione,Verifica che i dati importati siano completi
+0,0,1.17647,0.137789,Crea l'icona dell'applicazione,Collauda la sincronizzazione del calendario
+0,0,1.194312,0.35772,Crea l'icona dell'applicazione,Controlla che nessuno veda i dati degli altri
+0,1,1.15864,0.064091,Crea l'icona dell'applicazione,Misura quanto tempo impiega la pagina ad aprirsi
+0,1,1.181492,0.340057,Crea l'icona dell'applicazione,Prova cosa succede se manca la connessione
+0,0,1.20191,0.254689,Crea l'icona dell'applicazione,Scrivi i casi di prova per l'esportazione
+0,0,1.035816,0.284712,Crea l'icona dell'applicazione,Controlla che le notifiche arrivino una volta sola
+0,0,1.233058,0.377633,Crea l'icona dell'applicazione,Verifica le traduzioni in tutte le lingue
+1,0,1.101711,0.016228,Decidi come disporre i pulsanti nel carrello,Prepara un bozzetto del profilo utente
+1,0,1.001512,0.070964,Decidi come disporre i pulsanti nel carrello,Progetta l'aspetto del menu per il telefono
+1,0,0.894762,0.023838,Decidi come disporre i pulsanti nel carrello,Disegna il calendario degli appuntamenti
+1,0,1.050082,0.07027,Decidi come disporre i pulsanti nel carrello,Crea le illustrazioni della guida
+1,0,0.942295,0.017847,Decidi come disporre i pulsanti nel carrello,Studia come mostrare gli avvisi all'utente
+1,1,1.045321,0.193245,Decidi come disporre i pulsanti nel carrello,Impagina la fattura da stampare
+1,0,1.084566,0.01657,Decidi come disporre i pulsanti nel carrello,Proponi un nuovo logo
+1,0,1.055223,0.043883,Decidi come disporre i pulsanti nel carrello,Definisci lo stile dei grafici nel riepilogo mensile
+1,1,0.888526,0.042008,Decidi come disporre i pulsanti nel carrello,Disegna la mappa dei negozi
+1,1,1.029596,0.01353,Decidi come disporre i pulsanti nel carrello,Rendi più leggibile la scheda del prodotto
+0,0,1.075028,0.04546,Decidi come disporre i pulsanti nel carrello,Collega il sito al database dei clienti
+0,0,1.14929,0.004719,Decidi come disporre i pulsanti nel carrello,Aggiungi il salvataggio automatico delle bozze
+0,1,1.028926,0.158159,Decidi come disporre i pulsanti nel carrello,Realizza la funzione che calcola lo sconto
+0,0,1.237049,0.102925,Decidi come disporre i pulsanti nel carrello,Implementa l'esportazione in PDF
+0,1,0.825093,0.073512,Decidi come disporre i pulsanti nel carrello,Correggi l'errore che blocca il carrello
+0,0,1.122885,0.074044,Decidi come disporre i pulsanti nel carrello,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,1.115773,0.042576,Decidi come disporre i pulsanti nel carrello,Scrivi lo script che importa i contatti
+0,0,1.065362,0.016102,Decidi come disporre i pulsanti nel carrello,Rendi più veloce il caricamento delle immagini
+0,1,1.042475,0.00246,Decidi come disporre i pulsanti nel carrello,Crea l'interfaccia di programmazione per i fornitori
+0,1,1.042707,0.169632,Decidi come disporre i pulsanti nel carrello,Automatizza il calcolo delle tasse in fattura
+0,0,1.031833,0.086657,Decidi come disporre i pulsanti nel carrello,Programma le notifiche sul telefono
+0,0,1.170841,0.117859,Decidi come disporre i pulsanti nel carrello,Sposta l'archivio sul nuovo server
+0,0,1.044749,0.034347,Decidi come disporre i pulsanti nel carrello,Aggiungi il supporto a più lingue
+0,0,1.187066,0.092273,Decidi come disporre i pulsanti nel carrello,Scrivi la procedura che cancella i dati vecchi
+0,1,1.036212,0.245025,Decidi come disporre i pulsanti nel carrello,Verifica che lo sconto sia calcolato bene
+0,0,1.11962,0.082619,Decidi come disporre i pulsanti nel carrello,Prova il sito con molti utenti insieme
+0,1,1.154674,0.274616,Decidi come disporre i pulsanti nel carrello,Assicurati che la fattura riporti i totali corretti
+0,0,1.241051,0.055254,Decidi come disporre i pulsanti nel carrello,Cerca errori nel salvataggio delle bozze
+0,0,1.00187,0.125511,Decidi come disporre i pulsanti nel carrello,Controlla che il menu si apra su ogni telefono
+0,1,0.975245,0.022144,Decidi come disporre i pulsanti nel carrello,Simula un ordine dall'inizio alla fine
+0,0,1.202384,0.266232,Decidi come disporre i pulsanti nel carrello,Verifica che i dati importati siano completi
+0,0,1.158172,0.050378,Decidi come disporre i pulsanti nel carrello,Collauda la sincronizzazione del calendario
+0,0,1.213832,0.21693,Decidi come disporre i pulsanti nel carrello,Controlla che nessuno veda i dati degli altri
+0,0,1.217419,0.006794,Decidi come disporre i pulsanti nel carrello,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.255138,0.188877,Decidi come disporre i pulsanti nel carrello,Prova cosa succede se manca la connessione
+0,0,1.218873,0.086695,Decidi come disporre i pulsanti nel carrello,Scrivi i casi di prova per l'esportazione
+0,0,1.051422,0.175199,Decidi come disporre i pulsanti nel carrello,Controlla che le notifiche arrivino una volta sola
+0,0,1.252017,0.166174,Decidi come disporre i pulsanti nel carrello,Verifica le traduzioni in tutte le lingue
+1,0,0.778437,0.0406,Prepara un bozzetto del profilo utente,Progetta l'aspetto del menu per il telefono
+1,0,0.85609,0.009845,Prepara un bozzetto del profilo utente,Disegna il calendario degli appuntamenti
+1,0,0.789763,0.022397,Prepara un bozzetto del profilo utente,Crea le illustrazioni della guida
+1,0,0.84315,0.041814,Prepara un bozzetto del profilo utente,Studia come mostrare gli avvisi all'utente
+1,0,0.943901,0.204386,Prepara un bozzetto del profilo utente,Impagina la fattura da stampare
+1,0,0.978306,0.013708,Prepara un bozzetto del profilo utente,Proponi un nuovo logo
+1,0,0.976606,0.011344,Prepara un bozzetto del profilo utente,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.936239,0.013785,Prepara un bozzetto del profilo utente,Disegna la mappa dei negozi
+1,0,0.904742,0.006905,Prepara un bozzetto del profilo utente,Rendi più leggibile la scheda del prodotto
+0,1,0.935035,0.111492,Prepara un bozzetto del profilo utente,Collega il sito al database dei clienti
+0,0,0.947451,0.038426,Prepara un bozzetto del profilo utente,Aggiungi il salvataggio automatico delle bozze
+0,0,1.013717,0.21216,Prepara un bozzetto del profilo utente,Realizza la funzione che calcola lo sconto
+0,0,1.058876,0.150282,Prepara un bozzetto del profilo utente,Implementa l'esportazione in PDF
+0,0,1.184906,0.157458,Prepara un bozzetto del profilo utente,Correggi l'errore che blocca il carrello
+0,0,1.011779,0.127826,Prepara un bozzetto del profilo utente,Sviluppa il servizio che sincronizza gli appuntamenti
+0,1,0.932634,0.106836,Prepara un bozzetto del profilo utente,Scrivi lo script che importa i contatti
+0,0,1.004506,0.037455,Prepara un bozzetto del profilo utente,Rendi più veloce il caricamento delle immagini
+0,0,0.890951,0.006307,Prepara un bozzetto del profilo utente,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.065524,0.226793,Prepara un bozzetto del profilo utente,Automatizza il calcolo delle tasse in fattura
+0,0,0.963716,0.145779,Prepara un bozzetto del profilo utente,Programma le notifiche sul telefono
+0,1,1.095869,0.206622,Prepara un bozzetto del profilo utente,Sposta l'archivio sul nuovo server
+0,0,1.068028,0.081645,Prepara un bozzetto del profilo utente,Aggiungi il supporto a più lingue
+0,1,0.946698,0.18581,Prepara un bozzetto del profilo utente,Scrivi la procedura che cancella i dati vecchi
+0,0,1.066142,0.348508,Prepara un bozzetto del profilo utente,Verifica che lo sconto sia calcolato bene
+0,0,0.877939,0.135317,Prepara un bozzetto del profilo utente,Prova il sito con molti utenti insieme
+0,0,1.089629,0.384394,Prepara un bozzetto del profilo utente,Assicurati che la fattura riporti i totali corretti
+0,0,0.945071,0.131279,Prepara un bozzetto del profilo utente,Cerca errori nel salvataggio delle bozze
+0,0,1.100698,0.186262,Prepara un bozzetto del profilo utente,Controlla che il menu si apra su ogni telefono
+0,0,1.020156,0.075848,Prepara un bozzetto del profilo utente,Simula un ordine dall'inizio alla fine
+0,1,0.960284,0.406957,Prepara un bozzetto del profilo utente,Verifica che i dati importati siano completi
+0,0,1.244103,0.114468,Prepara un bozzetto del profilo utente,Collauda la sincronizzazione del calendario
+0,1,1.084102,0.336032,Prepara un bozzetto del profilo utente,Controlla che nessuno veda i dati degli altri
+0,0,1.094439,0.038764,Prepara un bozzetto del profilo utente,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.169378,0.306203,Prepara un bozzetto del profilo utente,Prova cosa succede se manca la connessione
+0,0,1.033023,0.148142,Prepara un bozzetto del profilo utente,Scrivi i casi di prova per l'esportazione
+0,0,1.111245,0.276167,Prepara un bozzetto del profilo utente,Controlla che le notifiche arrivino una volta sola
+0,0,1.250749,0.284665,Prepara un bozzetto del profilo utente,Verifica le traduzioni in tutte le lingue
+1,0,0.786236,0.013129,Progetta l'aspetto del menu per il telefono,Disegna il calendario degli appuntamenti
+1,0,0.910102,0.08156,Progetta l'aspetto del menu per il telefono,Crea le illustrazioni della guida
+1,1,0.807151,0.049522,Progetta l'aspetto del menu per il telefono,Studia come mostrare gli avvisi all'utente
+1,0,1.089394,0.427034,Progetta l'aspetto del menu per il telefono,Impagina la fattura da stampare
+1,0,0.857707,0.019579,Progetta l'aspetto del menu per il telefono,Proponi un nuovo logo
+1,0,0.953459,0.077816,Progetta l'aspetto del menu per il telefono,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.822701,0.090831,Progetta l'aspetto del menu per il telefono,Disegna la mappa dei negozi
+1,0,0.823486,0.080379,Progetta l'aspetto del menu per il telefono,Rendi più leggibile la scheda del prodotto
+0,0,1.121503,0.154939,Progetta l'aspetto del menu per il telefono,Collega il sito al database dei clienti
+0,0,1.070728,0.102168,Progetta l'aspetto del menu per il telefono,Aggiungi il salvataggio automatico delle bozze
+0,0,1.035162,0.426311,Progetta l'aspetto del menu per il telefono,Realizza la funzione che calcola lo sconto
+0,0,1.058447,0.333498,Progetta l'aspetto del menu per il telefono,Implementa l'esportazione in PDF
+0,0,1.150322,0.262423,Progetta l'aspetto del menu per il telefono,Correggi l'errore che blocca il carrello
+0,0,0.922451,0.110303,Progetta l'aspetto del menu per il telefono,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,0.899642,0.149996,Progetta l'aspetto del menu per il telefono,Scrivi lo script che importa i contatti
+0,0,0.94826,0.045884,Progetta l'aspetto del menu per il telefono,Rendi più veloce il caricamento delle immagini
+0,0,0.872921,0.059497,Progetta l'aspetto del menu per il telefono,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.132553,0.446276,Progetta l'aspetto del menu per il telefono,Automatizza il calcolo delle tasse in fattura
+0,1,0.667051,0.125645,Progetta l'aspetto del menu per il telefono,Programma le notifiche sul telefono
+0,0,1.190642,0.218623,Progetta l'aspetto del menu per il telefono,Sposta l'archivio sul nuovo server
+0,0,0.935345,0.095849,Progetta l'aspetto del menu per il telefono,Aggiungi il supporto a più lingue
+0,0,1.100923,0.279691,Progetta l'aspetto del menu per il telefono,Scrivi la procedura che cancella i dati vecchi
+0,0,1.134161,0.579707,Progetta l'aspetto del menu per il telefono,Verifica che lo sconto sia calcolato bene
+0,0,1.030496,0.109371,Progetta l'aspetto del menu per il telefono,Prova il sito con molti utenti insieme
+0,0,1.240128,0.624722,Progetta l'aspetto del menu per il telefono,Assicurati che la fattura riporti i totali corretti
+0,0,1.114687,0.217084,Progetta l'aspetto del menu per il telefono,Cerca errori nel salvataggio delle bozze
+0,1,0.531767,0.140997,Progetta l'aspetto del menu per il telefono,Controlla che il menu si apra su ogni telefono
+0,0,1.019434,0.138179,Progetta l'aspetto del menu per il telefono,Simula un ordine dall'inizio alla fine
+0,0,1.161902,0.580106,Progetta l'aspetto del menu per il telefono,Verifica che i dati importati siano completi
+0,0,1.172304,0.142462,Progetta l'aspetto del menu per il telefono,Collauda la sincronizzazione del calendario
+0,0,1.269985,0.345637,Progetta l'aspetto del menu per il telefono,Controlla che nessuno veda i dati degli altri
+0,0,1.082425,0.079222,Progetta l'aspetto del menu per il telefono,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.134377,0.336298,Progetta l'aspetto del menu per il telefono,Prova cosa succede se manca la connessione
+0,0,1.086362,0.313588,Progetta l'aspetto del menu per il telefono,Scrivi i casi di prova per l'esportazione
+0,1,1.058612,0.269362,Progetta l'aspetto del menu per il telefono,Controlla che le notifiche arrivino una volta sola
+0,0,1.237193,0.411521,Progetta l'aspetto del menu per il telefono,Verifica le traduzioni in tutte le lingue
+1,0,0.760627,0.050925,Disegna il calendario degli appuntamenti,Crea le illustrazioni della guida
+1,0,0.821344,0.023176,Disegna il calendario degli appuntamenti,Studia come mostrare gli avvisi all'utente
+1,0,0.984178,0.29915,Disegna il calendario degli appuntamenti,Impagina la fattura da stampare
+1,0,0.965165,0.001943,Disegna il calendario degli appuntamenti,Proponi un nuovo logo
+1,0,0.936061,0.039138,Disegna il calendario degli appuntamenti,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.632892,0.045718,Disegna il calendario degli appuntamenti,Disegna la mappa dei negozi
+1,0,1.002522,0.030728,Disegna il calendario degli appuntamenti,Rendi più leggibile la scheda del prodotto
+0,0,1.017787,0.098844,Disegna il calendario degli appuntamenti,Collega il sito al database dei clienti
+0,0,1.113193,0.045543,Disegna il calendario degli appuntamenti,Aggiungi il salvataggio automatico delle bozze
+0,0,0.994046,0.290113,Disegna il calendario degli appuntamenti,Realizza la funzione che calcola lo sconto
+0,0,1.127149,0.214385,Disegna il calendario degli appuntamenti,Implementa l'esportazione in PDF
+0,0,1.19168,0.170984,Disegna il calendario degli appuntamenti,Correggi l'errore che blocca il carrello
+0,1,0.495079,0.087636,Disegna il calendario degli appuntamenti,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,0.96768,0.094558,Disegna il calendario degli appuntamenti,Scrivi lo script che importa i contatti
+0,0,1.0736,0.019946,Disegna il calendario degli appuntamenti,Rendi più veloce il caricamento delle immagini
+0,0,0.816103,0.016732,Disegna il calendario degli appuntamenti,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.059346,0.306547,Disegna il calendario degli appuntamenti,Automatizza il calcolo delle tasse in fattura
+0,0,0.815635,0.102702,Disegna il calendario degli appuntamenti,Programma le notifiche sul telefono
+0,0,1.112177,0.171313,Disegna il calendario degli appuntamenti,Sposta l'archivio sul nuovo server
+0,0,1.068627,0.05953,Disegna il calendario degli appuntamenti,Aggiungi il supporto a più lingue
+0,0,1.020906,0.190889,Disegna il calendario degli appuntamenti,Scrivi la procedura che cancella i dati vecchi
+0,0,1.072023,0.420756,Disegna il calendario degli appuntamenti,Verifica che lo sconto sia calcolato bene
+0,0,1.045401,0.091145,Disegna il calendario degli appuntamenti,Prova il sito con molti utenti insieme
+0,0,1.136067,0.459467,Disegna il calendario degli appuntamenti,Assicurati che la fattura riporti i totali corretti
+0,0,1.135756,0.137335,Disegna il calendario degli appuntamenti,Cerca errori nel salvataggio delle bozze
+0,0,1.041802,0.129888,Disegna il calendario degli appuntamenti,Controlla che il menu si apra su ogni telefono
+0,0,0.921391,0.076424,Disegna il calendario degli appuntamenti,Simula un ordine dall'inizio alla fine
+0,0,1.118627,0.438745,Disegna il calendario degli appuntamenti,Verifica che i dati importati siano completi
+0,1,0.706612,0.094501,Disegna il calendario degli appuntamenti,Collauda la sincronizzazione del calendario
+0,0,1.1757,0.290669,Disegna il calendario degli appuntamenti,Controlla che nessuno veda i dati degli altri
+0,0,1.167604,0.034507,Disegna il calendario degli appuntamenti,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.190295,0.271811,Disegna il calendario degli appuntamenti,Prova cosa succede se manca la connessione
+0,0,1.113465,0.199077,Disegna il calendario degli appuntamenti,Scrivi i casi di prova per l'esportazione
+0,0,1.019201,0.22771,Disegna il calendario degli appuntamenti,Controlla che le notifiche arrivino una volta sola
+0,0,1.220288,0.299305,Disegna il calendario degli appuntamenti,Verifica le traduzioni in tutte le lingue
+1,0,0.885498,0.125125,Crea le illustrazioni della guida,Studia come mostrare gli avvisi all'utente
+1,0,0.967783,0.18014,Crea le illustrazioni della guida,Impagina la fattura da stampare
+1,0,0.864208,0.066615,Crea le illustrazioni della guida,Proponi un nuovo logo
+1,1,0.986946,0.003625,Crea le illustrazioni della guida,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.756572,0.006528,Crea le illustrazioni della guida,Disegna la mappa dei negozi
+1,0,0.827275,0.0263,Crea le illustrazioni della guida,Rendi più leggibile la scheda del prodotto
+0,0,1.098822,0.228309,Crea le illustrazioni della guida,Collega il sito al database dei clienti
+0,1,0.880148,0.108908,Crea le illustrazioni della guida,Aggiungi il salvataggio automatico delle bozze
+0,0,1.038642,0.241412,Crea le illustrazioni della guida,Realizza la funzione che calcola lo sconto
+0,1,1.057283,0.185143,Crea le illustrazioni della guida,Implementa l'esportazione in PDF
+0,0,1.152838,0.268589,Crea le illustrazioni della guida,Correggi l'errore che blocca il carrello
+0,0,1.174611,0.256675,Crea le illustrazioni della guida,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,0.978276,0.221714,Crea le illustrazioni della guida,Scrivi lo script che importa i contatti
+0,0,0.949715,0.117414,Crea le illustrazioni della guida,Rendi più veloce il caricamento delle immagini
+0,0,0.867106,0.046618,Crea le illustrazioni della guida,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.019579,0.257422,Crea le illustrazioni della guida,Automatizza il calcolo delle tasse in fattura
+0,0,1.094001,0.281965,Crea le illustrazioni della guida,Programma le notifiche sul telefono
+0,0,1.239738,0.36342,Crea le illustrazioni della guida,Sposta l'archivio sul nuovo server
+0,1,0.949871,0.189282,Crea le illustrazioni della guida,Aggiungi il supporto a più lingue
+0,0,1.107509,0.312868,Crea le illustrazioni della guida,Scrivi la procedura che cancella i dati vecchi
+0,0,1.135184,0.427944,Crea le illustrazioni della guida,Verifica che lo sconto sia calcolato bene
+0,0,1.106946,0.266538,Crea le illustrazioni della guida,Prova il sito con molti utenti insieme
+0,0,1.185921,0.467216,Crea le illustrazioni della guida,Assicurati che la fattura riporti i totali corretti
+0,1,1.02151,0.241457,Crea le illustrazioni della guida,Cerca errori nel salvataggio delle bozze
+0,0,1.20254,0.335172,Crea le illustrazioni della guida,Controlla che il menu si apra su ogni telefono
+0,0,0.994183,0.17019,Crea le illustrazioni della guida,Simula un ordine dall'inizio alla fine
+0,0,1.126086,0.554718,Crea le illustrazioni della guida,Verifica che i dati importati siano completi
+0,0,1.189838,0.235685,Crea le illustrazioni della guida,Collauda la sincronizzazione del calendario
+0,0,1.311097,0.52914,Crea le illustrazioni della guida,Controlla che nessuno veda i dati degli altri
+0,0,1.242778,0.117263,Crea le illustrazioni della guida,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.233368,0.488414,Crea le illustrazioni della guida,Prova cosa succede se manca la connessione
+0,1,1.049565,0.207042,Crea le illustrazioni della guida,Scrivi i casi di prova per l'esportazione
+0,0,1.134499,0.455262,Crea le illustrazioni della guida,Controlla che le notifiche arrivino una volta sola
+0,1,1.065843,0.426525,Crea le illustrazioni della guida,Verifica le traduzioni in tutte le lingue
+1,0,1.07436,0.326563,Studia come mostrare gli avvisi all'utente,Impagina la fattura da stampare
+1,0,0.965888,0.011735,Studia come mostrare gli avvisi all'utente,Proponi un nuovo logo
+1,0,0.990143,0.095505,Studia come mostrare gli avvisi all'utente,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.946517,0.09844,Studia come mostrare gli avvisi all'utente,Disegna la mappa dei negozi
+1,0,0.86631,0.056095,Studia come mostrare gli avvisi all'utente,Rendi più leggibile la scheda del prodotto
+0,0,0.936014,0.029281,Studia come mostrare gli avvisi all'utente,Collega il sito al database dei clienti
+0,0,1.107877,0.019334,Studia come mostrare gli avvisi all'utente,Aggiungi il salvataggio automatico delle bozze
+0,0,0.953327,0.263012,Studia come mostrare gli avvisi all'utente,Realizza la funzione che calcola lo sconto
+0,0,1.031937,0.19053,Studia come mostrare gli avvisi all'utente,Implementa l'esportazione in PDF
+0,0,1.218844,0.089136,Studia come mostrare gli avvisi all'utente,Correggi l'errore che blocca il carrello
+0,0,0.860546,0.023423,Studia come mostrare gli avvisi all'utente,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,0.993203,0.027146,Studia come mostrare gli avvisi all'utente,Scrivi lo script che importa i contatti
+0,0,1.009038,0.000128,Studia come mostrare gli avvisi all'utente,Rendi più veloce il caricamento delle immagini
+0,0,0.81051,0.025843,Studia come mostrare gli avvisi all'utente,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.058858,0.276388,Studia come mostrare gli avvisi all'utente,Automatizza il calcolo delle tasse in fattura
+0,1,0.744174,0.031446,Studia come mostrare gli avvisi all'utente,Programma le notifiche sul telefono
+0,0,1.039523,0.068493,Studia come mostrare gli avvisi all'utente,Sposta l'archivio sul nuovo server
+0,0,0.92571,0.008475,Studia come mostrare gli avvisi all'utente,Aggiungi il supporto a più lingue
+0,0,1.058207,0.095362,Studia come mostrare gli avvisi all'utente,Scrivi la procedura che cancella i dati vecchi
+0,0,0.988564,0.335055,Studia come mostrare gli avvisi all'utente,Verifica che lo sconto sia calcolato bene
+0,0,0.867564,0.026917,Studia come mostrare gli avvisi all'utente,Prova il sito con molti utenti insieme
+0,0,1.110615,0.367434,Studia come mostrare gli avvisi all'utente,Assicurati che la fattura riporti i totali corretti
+0,0,1.012697,0.062216,Studia come mostrare gli avvisi all'utente,Cerca errori nel salvataggio delle bozze
+0,1,0.941004,0.052558,Studia come mostrare gli avvisi all'utente,Controlla che il menu si apra su ogni telefono
+0,0,0.98653,0.025193,Studia come mostrare gli avvisi all'utente,Simula un ordine dall'inizio alla fine
+0,0,1.024683,0.297501,Studia come mostrare gli avvisi all'utente,Verifica che i dati importati siano completi
+0,0,1.127256,0.024852,Studia come mostrare gli avvisi all'utente,Collauda la sincronizzazione del calendario
+0,0,1.06707,0.149844,Studia come mostrare gli avvisi all'utente,Controlla che nessuno veda i dati degli altri
+0,0,1.046304,0.006693,Studia come mostrare gli avvisi all'utente,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.072549,0.136496,Studia come mostrare gli avvisi all'utente,Prova cosa succede se manca la connessione
+0,0,0.993779,0.154886,Studia come mostrare gli avvisi all'utente,Scrivi i casi di prova per l'esportazione
+0,1,0.786041,0.106722,Studia come mostrare gli avvisi all'utente,Controlla che le notifiche arrivino una volta sola
+0,0,1.111989,0.178159,Studia come mostrare gli avvisi all'utente,Verifica le traduzioni in tutte le lingue
+1,0,1.163739,0.298755,Impagina la fattura da stampare,Proponi un nuovo logo
+1,0,1.072688,0.154725,Impagina la fattura da stampare,Definisci lo stile dei grafici nel riepilogo mensile
+1,1,0.917028,0.133817,Impagina la fattura da stampare,Disegna la mappa dei negozi
+1,1,0.928124,0.138149,Impagina la fattura da stampare,Rendi più leggibile la scheda del prodotto
+0,0,1.157365,0.321281,Impagina la fattura da stampare,Collega il sito al database dei clienti
+0,0,1.239944,0.197543,Impagina la fattura da stampare,Aggiungi il salvataggio automatico delle bozze
+0,1,0.886999,0.033218,Impagina la fattura da stampare,Realizza la funzione che calcola lo sconto
+0,0,0.904142,0.040514,Impagina la fattura da stampare,Implementa l'esportazione in PDF
+0,1,1.211508,0.230362,Impagina la fattura da stampare,Correggi l'errore che blocca il carrello
+0,0,1.156785,0.474069,Impagina la fattura da stampare,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,1.038912,0.317019,Impagina la fattura da stampare,Scrivi lo script che importa i contatti
+0,0,1.193733,0.320191,Impagina la fattura da stampare,Rendi più veloce il caricamento delle immagini
+0,1,0.942404,0.185043,Impagina la fattura da stampare,Crea l'interfaccia di programmazione per i fornitori
+0,1,0.62819,0.036217,Impagina la fattura da stampare,Automatizza il calcolo delle tasse in fattura
+0,0,1.101174,0.498712,Impagina la fattura da stampare,Programma le notifiche sul telefono
+0,0,1.232221,0.490975,Impagina la fattura da stampare,Sposta l'archivio sul nuovo server
+0,0,1.191672,0.355028,Impagina la fattura da stampare,Aggiungi il supporto a più lingue
+0,0,1.081664,0.285223,Impagina la fattura da stampare,Scrivi la procedura che cancella i dati vecchi
+0,1,0.997482,0.138045,Impagina la fattura da stampare,Verifica che lo sconto sia calcolato bene
+0,0,1.272039,0.500501,Impagina la fattura da stampare,Prova il sito con molti utenti insieme
+0,1,0.725041,0.154144,Impagina la fattura da stampare,Assicurati che la fattura riporti i totali corretti
+0,0,1.313221,0.246479,Impagina la fattura da stampare,Cerca errori nel salvataggio delle bozze
+0,0,1.285152,0.596402,Impagina la fattura da stampare,Controlla che il menu si apra su ogni telefono
+0,1,1.096623,0.241045,Impagina la fattura da stampare,Simula un ordine dall'inizio alla fine
+0,0,1.055044,0.333469,Impagina la fattura da stampare,Verifica che i dati importati siano completi
+0,0,1.245238,0.359008,Impagina la fattura da stampare,Collauda la sincronizzazione del calendario
+0,0,1.34649,0.630192,Impagina la fattura da stampare,Controlla che nessuno veda i dati degli altri
+0,0,1.172873,0.250418,Impagina la fattura da stampare,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.341518,0.553653,Impagina la fattura da stampare,Prova cosa succede se manca la connessione
+0,0,1.007163,0.080687,Impagina la fattura da stampare,Scrivi i casi di prova per l'esportazione
+0,0,1.23346,0.604916,Impagina la fattura da stampare,Controlla che le notifiche arrivino una volta sola
+0,0,1.261619,0.312918,Impagina la fattura da stampare,Verifica le traduzioni in tutte le lingue
+1,0,1.017053,0.049589,Proponi un nuovo logo,Definisci lo stile dei grafici nel riepilogo mensile
+1,0,0.929859,0.05495,Proponi un nuovo logo,Disegna la mappa dei negozi
+1,0,0.86434,0.032163,Proponi un nuovo logo,Rendi più leggibile la scheda del prodotto
+0,0,1.119872,0.073503,Proponi un nuovo logo,Collega il sito al database dei clienti
+0,0,0.936846,0.032324,Proponi un nuovo logo,Aggiungi il salvataggio automatico delle bozze
+0,0,1.167675,0.2742,Proponi un nuovo logo,Realizza la funzione che calcola lo sconto
+0,0,1.230968,0.199905,Proponi un nuovo logo,Implementa l'esportazione in PDF
+0,0,1.074368,0.141118,Proponi un nuovo logo,Correggi l'errore che blocca il carrello
+0,0,1.057554,0.064819,Proponi un nuovo logo,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,1.005728,0.069839,Proponi un nuovo logo,Scrivi lo script che importa i contatti
+0,1,0.89017,0.009458,Proponi un nuovo logo,Rendi più veloce il caricamento delle immagini
+0,0,0.980238,0.013827,Proponi un nuovo logo,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.146386,0.289669,Proponi un nuovo logo,Automatizza il calcolo delle tasse in fattura
+0,0,0.990871,0.077905,Proponi un nuovo logo,Programma le notifiche sul telefono
+0,0,1.001774,0.136931,Proponi un nuovo logo,Sposta l'archivio sul nuovo server
+0,0,0.821113,0.039978,Proponi un nuovo logo,Aggiungi il supporto a più lingue
+0,0,0.950604,0.157274,Proponi un nuovo logo,Scrivi la procedura che cancella i dati vecchi
+0,0,1.077697,0.387738,Proponi un nuovo logo,Verifica che lo sconto sia calcolato bene
+0,1,0.991125,0.06846,Proponi un nuovo logo,Prova il sito con molti utenti insieme
+0,0,1.100958,0.424482,Proponi un nuovo logo,Assicurati che la fattura riporti i totali corretti
+0,0,1.081876,0.109712,Proponi un nuovo logo,Cerca errori nel salvataggio delle bozze
+0,0,1.111667,0.103754,Proponi un nuovo logo,Controlla che il menu si apra su ogni telefono
+0,0,1.094345,0.056042,Proponi un nuovo logo,Simula un ordine dall'inizio alla fine
+0,0,1.117027,0.390716,Proponi un nuovo logo,Verifica che i dati importati siano completi
+0,0,1.181551,0.069386,Proponi un nuovo logo,Collauda la sincronizzazione del calendario
+0,0,1.164878,0.245411,Proponi un nuovo logo,Controlla che nessuno veda i dati degli altri
+0,1,1.302638,0.021203,Proponi un nuovo logo,Misura quanto tempo impiega la pagina ad aprirsi
+0,1,1.258284,0.227803,Proponi un nuovo logo,Prova cosa succede se manca la connessione
+0,0,1.111594,0.179045,Proponi un nuovo logo,Scrivi i casi di prova per l'esportazione
+0,0,1.039512,0.188414,Proponi un nuovo logo,Controlla che le notifiche arrivino una volta sola
+0,0,1.068426,0.257798,Proponi un nuovo logo,Verifica le traduzioni in tutte le lingue
+1,0,1.022187,0.000791,Definisci lo stile dei grafici nel riepilogo mensile,Disegna la mappa dei negozi
+1,0,1.010282,0.010468,Definisci lo stile dei grafici nel riepilogo mensile,Rendi più leggibile la scheda del prodotto
+0,0,1.173405,0.178669,Definisci lo stile dei grafici nel riepilogo mensile,Collega il sito al database dei clienti
+0,1,1.174366,0.074252,Definisci lo stile dei grafici nel riepilogo mensile,Aggiungi il salvataggio automatico delle bozze
+0,0,1.109612,0.195977,Definisci lo stile dei grafici nel riepilogo mensile,Realizza la funzione che calcola lo sconto
+0,1,1.170823,0.143082,Definisci lo stile dei grafici nel riepilogo mensile,Implementa l'esportazione in PDF
+0,0,1.320438,0.210034,Definisci lo stile dei grafici nel riepilogo mensile,Correggi l'errore che blocca il carrello
+0,0,1.148161,0.213292,Definisci lo stile dei grafici nel riepilogo mensile,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,1.169812,0.172908,Definisci lo stile dei grafici nel riepilogo mensile,Scrivi lo script che importa i contatti
+0,0,1.098437,0.089014,Definisci lo stile dei grafici nel riepilogo mensile,Rendi più veloce il caricamento delle immagini
+0,0,1.088002,0.026049,Definisci lo stile dei grafici nel riepilogo mensile,Crea l'interfaccia di programmazione per i fornitori
+0,0,1.140323,0.21046,Definisci lo stile dei grafici nel riepilogo mensile,Automatizza il calcolo delle tasse in fattura
+0,0,1.179083,0.2361,Definisci lo stile dei grafici nel riepilogo mensile,Programma le notifiche sul telefono
+0,0,1.269545,0.30339,Definisci lo stile dei grafici nel riepilogo mensile,Sposta l'archivio sul nuovo server
+0,1,1.12688,0.148671,Definisci lo stile dei grafici nel riepilogo mensile,Aggiungi il supporto a più lingue
+0,0,1.144432,0.249911,Definisci lo stile dei grafici nel riepilogo mensile,Scrivi la procedura che cancella i dati vecchi
+0,0,1.155427,0.359169,Definisci lo stile dei grafici nel riepilogo mensile,Verifica che lo sconto sia calcolato bene
+0,0,1.248777,0.223733,Definisci lo stile dei grafici nel riepilogo mensile,Prova il sito con molti utenti insieme
+0,0,1.154342,0.395413,Definisci lo stile dei grafici nel riepilogo mensile,Assicurati che la fattura riporti i totali corretti
+0,1,1.270119,0.186777,Definisci lo stile dei grafici nel riepilogo mensile,Cerca errori nel salvataggio delle bozze
+0,0,1.208617,0.288755,Definisci lo stile dei grafici nel riepilogo mensile,Controlla che il menu si apra su ogni telefono
+0,0,1.17466,0.126171,Definisci lo stile dei grafici nel riepilogo mensile,Simula un ordine dall'inizio alla fine
+0,0,1.222603,0.468973,Definisci lo stile dei grafici nel riepilogo mensile,Verifica che i dati importati siano completi
+0,0,1.194854,0.187087,Definisci lo stile dei grafici nel riepilogo mensile,Collauda la sincronizzazione del calendario
+0,0,1.357938,0.454908,Definisci lo stile dei grafici nel riepilogo mensile,Controlla che nessuno veda i dati degli altri
+0,0,1.200717,0.083617,Definisci lo stile dei grafici nel riepilogo mensile,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.454766,0.414841,Definisci lo stile dei grafici nel riepilogo mensile,Prova cosa succede se manca la connessione
+0,1,1.223784,0.158526,Definisci lo stile dei grafici nel riepilogo mensile,Scrivi i casi di prova per l'esportazione
+0,0,1.224233,0.389669,Definisci lo stile dei grafici nel riepilogo mensile,Controlla che le notifiche arrivino una volta sola
+0,1,1.289049,0.351592,Definisci lo stile dei grafici nel riepilogo mensile,Verifica le traduzioni in tutte le lingue
+1,1,0.905463,0.008308,Disegna la mappa dei negozi,Rendi più leggibile la scheda del prodotto
+0,0,1.069409,0.173992,Disegna la mappa dei negozi,Collega il sito al database dei clienti
+0,0,1.19327,0.069891,Disegna la mappa dei negozi,Aggiungi il salvataggio automatico delle bozze
+0,1,0.912837,0.172516,Disegna la mappa dei negozi,Realizza la funzione che calcola lo sconto
+0,0,1.081406,0.123753,Disegna la mappa dei negozi,Implementa l'esportazione in PDF
+0,1,1.048912,0.196751,Disegna la mappa dei negozi,Correggi l'errore che blocca il carrello
+0,0,1.011145,0.216689,Disegna la mappa dei negozi,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,1.088842,0.16841,Disegna la mappa dei negozi,Scrivi lo script che importa i contatti
+0,0,1.057337,0.092081,Disegna la mappa dei negozi,Rendi più veloce il caricamento delle immagini
+0,1,0.892173,0.025375,Disegna la mappa dei negozi,Crea l'interfaccia di programmazione per i fornitori
+0,1,1.023559,0.18612,Disegna la mappa dei negozi,Automatizza il calcolo delle tasse in fattura
+0,0,1.037352,0.239358,Disegna la mappa dei negozi,Programma le notifiche sul telefono
+0,0,1.289669,0.300479,Disegna la mappa dei negozi,Sposta l'archivio sul nuovo server
+0,0,1.144126,0.148928,Disegna la mappa dei negozi,Aggiungi il supporto a più lingue
+0,0,1.110412,0.23712,Disegna la mappa dei negozi,Scrivi la procedura che cancella i dati vecchi
+0,1,1.007356,0.329649,Disegna la mappa dei negozi,Verifica che lo sconto sia calcolato bene
+0,0,1.07274,0.228195,Disegna la mappa dei negozi,Prova il sito con molti utenti insieme
+0,1,1.100619,0.364316,Disegna la mappa dei negozi,Assicurati che la fattura riporti i totali corretti
+0,0,1.136149,0.176367,Disegna la mappa dei negozi,Cerca errori nel salvataggio delle bozze
+0,0,1.068618,0.29479,Disegna la mappa dei negozi,Controlla che il menu si apra su ogni telefono
+0,1,0.833007,0.120323,Disegna la mappa dei negozi,Simula un ordine dall'inizio alla fine
+0,0,1.114304,0.443104,Disegna la mappa dei negozi,Verifica che i dati importati siano completi
+0,0,1.118582,0.184359,Disegna la mappa dei negozi,Collauda la sincronizzazione del calendario
+0,0,1.213514,0.44977,Disegna la mappa dei negozi,Controlla che nessuno veda i dati degli altri
+0,0,1.155523,0.082097,Disegna la mappa dei negozi,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.207231,0.407477,Disegna la mappa dei negozi,Prova cosa succede se manca la connessione
+0,0,1.088869,0.140093,Disegna la mappa dei negozi,Scrivi i casi di prova per l'esportazione
+0,0,1.239305,0.387929,Disegna la mappa dei negozi,Controlla che le notifiche arrivino una volta sola
+0,0,1.171767,0.332922,Disegna la mappa dei negozi,Verifica le traduzioni in tutte le lingue
+0,0,1.091405,0.106667,Rendi più leggibile la scheda del prodotto,Collega il sito al database dei clienti
+0,0,1.050757,0.030023,Rendi più leggibile la scheda del prodotto,Aggiungi il salvataggio automatico delle bozze
+0,1,0.950883,0.143628,Rendi più leggibile la scheda del prodotto,Realizza la funzione che calcola lo sconto
+0,0,1.020731,0.094436,Rendi più leggibile la scheda del prodotto,Implementa l'esportazione in PDF
+0,1,1.059349,0.126796,Rendi più leggibile la scheda del prodotto,Correggi l'errore che blocca il carrello
+0,0,1.1091,0.147895,Rendi più leggibile la scheda del prodotto,Sviluppa il servizio che sincronizza gli appuntamenti
+0,0,1.06176,0.10235,Rendi più leggibile la scheda del prodotto,Scrivi lo script che importa i contatti
+0,0,0.668615,0.051798,Rendi più leggibile la scheda del prodotto,Rendi più veloce il caricamento delle immagini
+0,1,0.8593,0.005801,Rendi più leggibile la scheda del prodotto,Crea l'interfaccia di programmazione per i fornitori
+0,1,1.090001,0.155813,Rendi più leggibile la scheda del prodotto,Automatizza il calcolo delle tasse in fattura
+0,0,0.997032,0.166156,Rendi più leggibile la scheda del prodotto,Programma le notifiche sul telefono
+0,0,1.225845,0.210879,Rendi più leggibile la scheda del prodotto,Sposta l'archivio sul nuovo server
+0,0,0.841713,0.090424,Rendi più leggibile la scheda del prodotto,Aggiungi il supporto a più lingue
+0,0,1.057225,0.158144,Rendi più leggibile la scheda del prodotto,Scrivi la procedura che cancella i dati vecchi
+0,1,0.902586,0.267055,Rendi più leggibile la scheda del prodotto,Verifica che lo sconto sia calcolato bene
+0,0,1.067983,0.158747,Rendi più leggibile la scheda del prodotto,Prova il sito con molti utenti insieme
+0,1,1.011578,0.298637,Rendi più leggibile la scheda del prodotto,Assicurati che la fattura riporti i totali corretti
+0,0,1.129656,0.108966,Rendi più leggibile la scheda del prodotto,Cerca errori nel salvataggio delle bozze
+0,0,0.985183,0.216036,Rendi più leggibile la scheda del prodotto,Controlla che il menu si apra su ogni telefono
+0,1,1.095915,0.065397,Rendi più leggibile la scheda del prodotto,Simula un ordine dall'inizio alla fine
+0,0,0.993783,0.342881,Rendi più leggibile la scheda del prodotto,Verifica che i dati importati siano completi
+0,0,1.206276,0.115802,Rendi più leggibile la scheda del prodotto,Collauda la sincronizzazione del calendario
+0,0,1.089709,0.33728,Rendi più leggibile la scheda del prodotto,Controlla che nessuno veda i dati degli altri
+0,0,1.046781,0.039488,Rendi più leggibile la scheda del prodotto,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.302648,0.299846,Rendi più leggibile la scheda del prodotto,Prova cosa succede se manca la connessione
+0,0,1.034941,0.097266,Rendi più leggibile la scheda del prodotto,Scrivi i casi di prova per l'esportazione
+0,0,1.06761,0.286035,Rendi più leggibile la scheda del prodotto,Controlla che le notifiche arrivino una volta sola
+0,0,1.07687,0.241164,Rendi più leggibile la scheda del prodotto,Verifica le traduzioni in tutte le lingue
+1,0,1.102092,0.023971,Collega il sito al database dei clienti,Aggiungi il salvataggio automatico delle bozze
+1,0,1.054593,0.208485,Collega il sito al database dei clienti,Realizza la funzione che calcola lo sconto
+1,0,1.080948,0.151123,Collega il sito al database dei clienti,Implementa l'esportazione in PDF
+1,0,1.138715,0.024169,Collega il sito al database dei clienti,Correggi l'errore che blocca il carrello
+1,0,0.901856,0.022934,Collega il sito al database dei clienti,Sviluppa il servizio che sincronizza gli appuntamenti
+1,1,0.832579,5e-05,Collega il sito al database dei clienti,Scrivi lo script che importa i contatti
+1,0,1.11518,0.032366,Collega il sito al database dei clienti,Rendi più veloce il caricamento delle immagini
+1,0,0.848845,0.068611,Collega il sito al database dei clienti,Crea l'interfaccia di programmazione per i fornitori
+1,0,1.043786,0.216847,Collega il sito al database dei clienti,Automatizza il calcolo delle tasse in fattura
+1,0,1.091759,0.02518,Collega il sito al database dei clienti,Programma le notifiche sul telefono
+1,1,0.925529,0.019349,Collega il sito al database dei clienti,Sposta l'archivio sul nuovo server
+1,0,0.93091,0.008368,Collega il sito al database dei clienti,Aggiungi il supporto a più lingue
+1,1,0.972905,0.021508,Collega il sito al database dei clienti,Scrivi la procedura che cancella i dati vecchi
+0,0,1.108995,0.217443,Collega il sito al database dei clienti,Verifica che lo sconto sia calcolato bene
+0,0,0.81478,0.029677,Collega il sito al database dei clienti,Prova il sito con molti utenti insieme
+0,0,1.066709,0.24018,Collega il sito al database dei clienti,Assicurati che la fattura riporti i totali corretti
+0,0,1.189826,0.011163,Collega il sito al database dei clienti,Cerca errori nel salvataggio delle bozze
+0,0,1.162744,0.050179,Collega il sito al database dei clienti,Controlla che il menu si apra su ogni telefono
+0,0,1.141179,0.006261,Collega il sito al database dei clienti,Simula un ordine dall'inizio alla fine
+0,1,0.945033,0.14886,Collega il sito al database dei clienti,Verifica che i dati importati siano completi
+0,0,1.054161,0.00148,Collega il sito al database dei clienti,Collauda la sincronizzazione del calendario
+0,1,1.060929,0.065002,Collega il sito al database dei clienti,Controlla che nessuno veda i dati degli altri
+0,0,1.18942,0.018809,Collega il sito al database dei clienti,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.106783,0.04902,Collega il sito al database dei clienti,Prova cosa succede se manca la connessione
+0,0,1.214553,0.102767,Collega il sito al database dei clienti,Scrivi i casi di prova per l'esportazione
+0,0,1.126479,0.047359,Collega il sito al database dei clienti,Controlla che le notifiche arrivino una volta sola
+0,0,1.140094,0.066832,Collega il sito al database dei clienti,Verifica le traduzioni in tutte le lingue
+1,0,1.112494,0.13988,Aggiungi il salvataggio automatico delle bozze,Realizza la funzione che calcola lo sconto
+1,1,1.05533,0.088745,Aggiungi il salvataggio automatico delle bozze,Implementa l'esportazione in PDF
+1,0,1.098902,0.041377,Aggiungi il salvataggio automatico delle bozze,Correggi l'errore che blocca il carrello
+1,0,1.064135,0.060187,Aggiungi il salvataggio automatico delle bozze,Sviluppa il servizio che sincronizza gli appuntamenti
+1,0,1.039732,0.022033,Aggiungi il salvataggio automatico delle bozze,Scrivi lo script che importa i contatti
+1,0,0.883186,0.018964,Aggiungi il salvataggio automatico delle bozze,Rendi più veloce il caricamento delle immagini
+1,0,1.096821,0.013776,Aggiungi il salvataggio automatico delle bozze,Crea l'interfaccia di programmazione per i fornitori
+1,0,0.931647,0.149577,Aggiungi il salvataggio automatico delle bozze,Automatizza il calcolo delle tasse in fattura
+1,0,1.082677,0.070014,Aggiungi il salvataggio automatico delle bozze,Programma le notifiche sul telefono
+1,0,0.986463,0.084898,Aggiungi il salvataggio automatico delle bozze,Sposta l'archivio sul nuovo server
+1,1,0.82773,0.023338,Aggiungi il salvataggio automatico delle bozze,Aggiungi il supporto a più lingue
+1,0,1.013224,0.055257,Aggiungi il salvataggio automatico delle bozze,Scrivi la procedura che cancella i dati vecchi
+0,0,1.163783,0.200182,Aggiungi il salvataggio automatico delle bozze,Verifica che lo sconto sia calcolato bene
+0,0,1.257389,0.069493,Aggiungi il salvataggio automatico delle bozze,Prova il sito con molti utenti insieme
+0,0,1.239478,0.226264,Aggiungi il salvataggio automatico delle bozze,Assicurati che la fattura riporti i totali corretti
+0,1,0.580583,0.027677,Aggiungi il salvataggio automatico delle bozze,Cerca errori nel salvataggio delle bozze
+0,0,1.21879,0.108472,Aggiungi il salvataggio automatico delle bozze,Controlla che il menu si apra su ogni telefono
+0,0,1.179238,0.006843,Aggiungi il salvataggio automatico delle bozze,Simula un ordine dall'inizio alla fine
+0,0,1.141675,0.202713,Aggiungi il salvataggio automatico delle bozze,Verifica che i dati importati siano completi
+0,0,1.215177,0.030206,Aggiungi il salvataggio automatico delle bozze,Collauda la sincronizzazione del calendario
+0,0,1.250067,0.167919,Aggiungi il salvataggio automatico delle bozze,Controlla che nessuno veda i dati degli altri
+0,0,1.341826,0.003428,Aggiungi il salvataggio automatico delle bozze,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.347153,0.140428,Aggiungi il salvataggio automatico delle bozze,Prova cosa succede se manca la connessione
+0,1,1.128322,0.065372,Aggiungi il salvataggio automatico delle bozze,Scrivi i casi di prova per l'esportazione
+0,0,1.056031,0.136113,Aggiungi il salvataggio automatico delle bozze,Controlla che le notifiche arrivino una volta sola
+0,1,1.097903,0.115309,Aggiungi il salvataggio automatico delle bozze,Verifica le traduzioni in tutte le lingue
+1,0,0.908056,0.005919,Realizza la funzione che calcola lo sconto,Implementa l'esportazione in PDF
+1,1,1.07061,0.113354,Realizza la funzione che calcola lo sconto,Correggi l'errore che blocca il carrello
+1,0,1.020627,0.357313,Realizza la funzione che calcola lo sconto,Sviluppa il servizio che sincronizza gli appuntamenti
+1,0,1.011472,0.206739,Realizza la funzione che calcola lo sconto,Scrivi lo script che importa i contatti
+1,0,1.097899,0.260767,Realizza la funzione che calcola lo sconto,Rendi più veloce il caricamento delle immagini
+1,1,0.963708,0.1677,Realizza la funzione che calcola lo sconto,Crea l'interfaccia di programmazione per i fornitori
+1,1,0.677256,0.000258,Realizza la funzione che calcola lo sconto,Automatizza il calcolo delle tasse in fattura
+1,0,1.035424,0.373115,Realizza la funzione che calcola lo sconto,Programma le notifiche sul telefono
+1,0,1.301433,0.333195,Realizza la funzione che calcola lo sconto,Sposta l'archivio sul nuovo server
+1,0,1.172937,0.25934,Realizza la funzione che calcola lo sconto,Aggiungi il supporto a più lingue
+1,0,0.886864,0.150026,Realizza la funzione che calcola lo sconto,Scrivi la procedura che cancella i dati vecchi
+0,1,0.412115,0.037854,Realizza la funzione che calcola lo sconto,Verifica che lo sconto sia calcolato bene
+0,0,1.16181,0.382297,Realizza la funzione che calcola lo sconto,Prova il sito con molti utenti insieme
+0,1,0.906639,0.047951,Realizza la funzione che calcola lo sconto,Assicurati che la fattura riporti i totali corretti
+0,0,1.141071,0.134244,Realizza la funzione che calcola lo sconto,Cerca errori nel salvataggio delle bozze
+0,0,1.173923,0.459301,Realizza la funzione che calcola lo sconto,Controlla che il menu si apra su ogni telefono
+0,1,0.961106,0.15331,Realizza la funzione che calcola lo sconto,Simula un ordine dall'inizio alla fine
+0,0,1.042397,0.157209,Realizza la funzione che calcola lo sconto,Verifica che i dati importati siano completi
+0,0,1.142102,0.24349,Realizza la funzione che calcola lo sconto,Collauda la sincronizzazione del calendario
+0,0,1.20806,0.426695,Realizza la funzione che calcola lo sconto,Controlla che nessuno veda i dati degli altri
+0,0,1.186515,0.186892,Realizza la funzione che calcola lo sconto,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.223887,0.360199,Realizza la funzione che calcola lo sconto,Prova cosa succede se manca la connessione
+0,0,1.106554,0.018833,Realizza la funzione che calcola lo sconto,Scrivi i casi di prova per l'esportazione
+0,0,1.124214,0.422286,Realizza la funzione che calcola lo sconto,Controlla che le notifiche arrivino una volta sola
+0,0,1.18172,0.15277,Realizza la funzione che calcola lo sconto,Verifica le traduzioni in tutte le lingue
+1,0,1.294487,0.07973,Implementa l'esportazione in PDF,Correggi l'errore che blocca il carrello
+1,0,1.144363,0.276654,Implementa l'esportazione in PDF,Sviluppa il servizio che sincronizza gli appuntamenti
+1,0,0.975024,0.149195,Implementa l'esportazione in PDF,Scrivi lo script che importa i contatti
+1,0,1.071689,0.188444,Implementa l'esportazione in PDF,Rendi più veloce il caricamento delle immagini
+1,0,0.962571,0.111369,Implementa l'esportazione in PDF,Crea l'interfaccia di programmazione per i fornitori
+1,0,0.957326,0.008302,Implementa l'esportazione in PDF,Automatizza il calcolo delle tasse in fattura
+1,0,1.116897,0.291705,Implementa l'esportazione in PDF,Programma le notifiche sul telefono
+1,0,1.054965,0.265036,Implementa l'esportazione in PDF,Sposta l'archivio sul nuovo server
+1,1,0.974982,0.190265,Implementa l'esportazione in PDF,Aggiungi il supporto a più lingue
+1,0,1.059587,0.112663,Implementa l'esportazione in PDF,Scrivi la procedura che cancella i dati vecchi
+0,0,1.065032,0.05222,Implementa l'esportazione in PDF,Verifica che lo sconto sia calcolato bene
+0,0,1.247113,0.298445,Implementa l'esportazione in PDF,Prova il sito con molti utenti insieme
+0,0,1.161088,0.065992,Implementa l'esportazione in PDF,Assicurati che la fattura riporti i totali corretti
+0,1,1.187848,0.093129,Implementa l'esportazione in PDF,Cerca errori nel salvataggio delle bozze
+0,0,1.281553,0.368568,Implementa l'esportazione in PDF,Controlla che il menu si apra su ogni telefono
+0,0,1.159373,0.102487,Implementa l'esportazione in PDF,Simula un ordine dall'inizio alla fine
+0,0,0.878525,0.151446,Implementa l'esportazione in PDF,Verifica che i dati importati siano completi
+0,0,1.199872,0.180271,Implementa l'esportazione in PDF,Collauda la sincronizzazione del calendario
+0,0,1.395457,0.358913,Implementa l'esportazione in PDF,Controlla che nessuno veda i dati degli altri
+0,0,1.224602,0.126984,Implementa l'esportazione in PDF,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.34926,0.3,Implementa l'esportazione in PDF,Prova cosa succede se manca la connessione
+0,1,0.67682,0.006865,Implementa l'esportazione in PDF,Scrivi i casi di prova per l'esportazione
+0,0,1.249692,0.347612,Implementa l'esportazione in PDF,Controlla che le notifiche arrivino una volta sola
+0,1,0.992874,0.128776,Implementa l'esportazione in PDF,Verifica le traduzioni in tutte le lingue
+1,0,1.242786,0.093688,Correggi l'errore che blocca il carrello,Sviluppa il servizio che sincronizza gli appuntamenti
+1,0,1.098819,0.02485,Correggi l'errore che blocca il carrello,Scrivi lo script che importa i contatti
+1,0,1.03985,0.092333,Correggi l'errore che blocca il carrello,Rendi più veloce il caricamento delle immagini
+1,1,1.172567,0.100743,Correggi l'errore che blocca il carrello,Crea l'interfaccia di programmazione per i fornitori
+1,1,1.179325,0.117139,Correggi l'errore che blocca il carrello,Automatizza il calcolo delle tasse in fattura
+1,0,1.153663,0.09652,Correggi l'errore che blocca il carrello,Programma le notifiche sul telefono
+1,0,1.203014,0.060567,Correggi l'errore che blocca il carrello,Sposta l'archivio sul nuovo server
+1,0,1.061582,0.05797,Correggi l'errore che blocca il carrello,Aggiungi il supporto a più lingue
+1,0,1.095885,0.002968,Correggi l'errore che blocca il carrello,Scrivi la procedura che cancella i dati vecchi
+0,1,0.925107,0.098222,Correggi l'errore che blocca il carrello,Verifica che lo sconto sia calcolato bene
+0,0,1.284892,0.10672,Correggi l'errore che blocca il carrello,Prova il sito con molti utenti insieme
+0,1,1.006913,0.112913,Correggi l'errore che blocca il carrello,Assicurati che la fattura riporti i totali corretti
+0,0,0.953657,0.002611,Correggi l'errore che blocca il carrello,Cerca errori nel salvataggio delle bozze
+0,0,1.095646,0.139117,Correggi l'errore che blocca il carrello,Controlla che il menu si apra su ogni telefono
+0,1,1.167164,0.019873,Correggi l'errore che blocca il carrello,Simula un ordine dall'inizio alla fine
+0,0,0.973593,0.062246,Correggi l'errore che blocca il carrello,Verifica che i dati importati siano completi
+0,0,1.235131,0.037176,Correggi l'errore che blocca il carrello,Collauda la sincronizzazione del calendario
+0,0,1.228421,0.100648,Correggi l'errore che blocca il carrello,Controlla che nessuno veda i dati degli altri
+0,0,1.188786,0.053299,Correggi l'errore che blocca il carrello,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.112079,0.070425,Correggi l'errore che blocca il carrello,Prova cosa succede se manca la connessione
+0,0,1.263705,0.04071,Correggi l'errore che blocca il carrello,Scrivi i casi di prova per l'esportazione
+0,0,1.004428,0.099107,Correggi l'errore che blocca il carrello,Controlla che le notifiche arrivino una volta sola
+0,0,1.15564,0.018695,Correggi l'errore che blocca il carrello,Verifica le traduzioni in tutte le lingue
+1,0,0.98133,0.022675,Sviluppa il servizio che sincronizza gli appuntamenti,Scrivi lo script che importa i contatti
+1,0,1.03785,0.026901,Sviluppa il servizio che sincronizza gli appuntamenti,Rendi più veloce il caricamento delle immagini
+1,0,0.860206,0.095374,Sviluppa il servizio che sincronizza gli appuntamenti,Crea l'interfaccia di programmazione per i fornitori
+1,0,1.010817,0.369801,Sviluppa il servizio che sincronizza gli appuntamenti,Automatizza il calcolo delle tasse in fattura
+1,0,0.788952,0.000602,Sviluppa il servizio che sincronizza gli appuntamenti,Programma le notifiche sul telefono
+1,0,1.014623,0.020212,Sviluppa il servizio che sincronizza gli appuntamenti,Sposta l'archivio sul nuovo server
+1,0,0.99459,0.008601,Sviluppa il servizio che sincronizza gli appuntamenti,Aggiungi il supporto a più lingue
+1,0,0.998201,0.083333,Sviluppa il servizio che sincronizza gli appuntamenti,Scrivi la procedura che cancella i dati vecchi
+0,0,1.138872,0.381612,Sviluppa il servizio che sincronizza gli appuntamenti,Verifica che lo sconto sia calcolato bene
+0,0,0.944646,0.000439,Sviluppa il servizio che sincronizza gli appuntamenti,Prova il sito con molti utenti insieme
+0,0,1.166401,0.41146,Sviluppa il servizio che sincronizza gli appuntamenti,Assicurati che la fattura riporti i totali corretti
+0,0,1.091447,0.066044,Sviluppa il servizio che sincronizza gli appuntamenti,Cerca errori nel salvataggio delle bozze
+0,0,1.005309,0.00706,Sviluppa il servizio che sincronizza gli appuntamenti,Controlla che il menu si apra su ogni telefono
+0,0,1.002815,0.042523,Sviluppa il servizio che sincronizza gli appuntamenti,Simula un ordine dall'inizio alla fine
+0,0,1.072011,0.272025,Sviluppa il servizio che sincronizza gli appuntamenti,Verifica che i dati importati siano completi
+0,1,0.647626,0.012852,Sviluppa il servizio che sincronizza gli appuntamenti,Collauda la sincronizzazione del calendario
+0,0,1.149037,0.065744,Sviluppa il servizio che sincronizza gli appuntamenti,Controlla che nessuno veda i dati degli altri
+0,0,1.158814,0.037668,Sviluppa il servizio che sincronizza gli appuntamenti,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.066387,0.064856,Sviluppa il servizio che sincronizza gli appuntamenti,Prova cosa succede se manca la connessione
+0,0,1.261288,0.215895,Sviluppa il servizio che sincronizza gli appuntamenti,Scrivi i casi di prova per l'esportazione
+0,0,0.946388,0.034946,Sviluppa il servizio che sincronizza gli appuntamenti,Controlla che le notifiche arrivino una volta sola
+0,0,1.186491,0.154466,Sviluppa il servizio che sincronizza gli appuntamenti,Verifica le traduzioni in tutte le lingue
+1,0,1.066533,0.030077,Scrivi lo script che importa i contatti,Rendi più veloce il caricamento delle immagini
+1,0,0.824644,0.065026,Scrivi lo script che importa i contatti,Crea l'interfaccia di programmazione per i fornitori
+1,0,1.036912,0.215248,Scrivi lo script che importa i contatti,Automatizza il calcolo delle tasse in fattura
+1,0,0.809477,0.025245,Scrivi lo script che importa i contatti,Programma le notifiche sul telefono
+1,1,0.972024,0.020908,Scrivi lo script che importa i contatti,Sposta l'archivio sul nuovo server
+1,0,0.908886,0.007532,Scrivi lo script che importa i contatti,Aggiungi il supporto a più lingue
+1,1,0.834084,0.022811,Scrivi lo script che importa i contatti,Scrivi la procedura che cancella i dati vecchi
+0,0,1.14889,0.218429,Scrivi lo script che importa i contatti,Verifica che lo sconto sia calcolato bene
+0,0,0.997654,0.02941,Scrivi lo script che importa i contatti,Prova il sito con molti utenti insieme
+0,0,1.112099,0.241469,Scrivi lo script che importa i contatti,Assicurati che la fattura riporti i totali corretti
+0,0,1.155037,0.011512,Scrivi lo script che importa i contatti,Cerca errori nel salvataggio delle bozze
+0,0,1.009551,0.0505,Scrivi lo script che importa i contatti,Controlla che il menu si apra su ogni telefono
+0,0,1.053664,0.005481,Scrivi lo script che importa i contatti,Simula un ordine dall'inizio alla fine
+0,1,0.837455,0.152361,Scrivi lo script che importa i contatti,Verifica che i dati importati siano completi
+0,0,1.159885,0.001518,Scrivi lo script che importa i contatti,Collauda la sincronizzazione del calendario
+0,1,1.030194,0.068319,Scrivi lo script che importa i contatti,Controlla che nessuno veda i dati degli altri
+0,0,1.235974,0.016922,Scrivi lo script che importa i contatti,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.084255,0.052103,Scrivi lo script che importa i contatti,Prova cosa succede se manca la connessione
+0,0,0.911326,0.101764,Scrivi lo script che importa i contatti,Scrivi i casi di prova per l'esportazione
+0,0,0.879983,0.04974,Scrivi lo script che importa i contatti,Controlla che le notifiche arrivino una volta sola
+0,0,1.082016,0.069356,Scrivi lo script che importa i contatti,Verifica le traduzioni in tutte le lingue
+1,0,1.05405,0.023006,Rendi più veloce il caricamento delle immagini,Crea l'interfaccia di programmazione per i fornitori
+1,0,1.097327,0.274299,Rendi più veloce il caricamento delle immagini,Automatizza il calcolo delle tasse in fattura
+1,0,1.027152,0.035476,Rendi più veloce il caricamento delle immagini,Programma le notifiche sul telefono
+1,0,0.85986,0.074434,Rendi più veloce il caricamento delle immagini,Sposta l'archivio sul nuovo server
+1,0,0.769925,0.010574,Rendi più veloce il caricamento delle immagini,Aggiungi il supporto a più lingue
+1,0,1.041044,0.09971,Rendi più veloce il caricamento delle immagini,Scrivi la procedura che cancella i dati vecchi
+0,0,1.1338,0.336908,Rendi più veloce il caricamento delle immagini,Verifica che lo sconto sia calcolato bene
+0,1,0.953609,0.030504,Rendi più veloce il caricamento delle immagini,Prova il sito con molti utenti insieme
+0,0,1.195548,0.369636,Rendi più veloce il caricamento delle immagini,Assicurati che la fattura riporti i totali corretti
+0,0,1.029563,0.065165,Rendi più veloce il caricamento delle immagini,Cerca errori nel salvataggio delle bozze
+0,0,1.087647,0.05736,Rendi più veloce il caricamento delle immagini,Controlla che il menu si apra su ogni telefono
+0,0,1.02411,0.026685,Rendi più veloce il caricamento delle immagini,Simula un ordine dall'inizio alla fine
+0,0,1.025191,0.304196,Rendi più veloce il caricamento delle immagini,Verifica che i dati importati siano completi
+0,0,1.133826,0.028144,Rendi più veloce il caricamento delle immagini,Collauda la sincronizzazione del calendario
+0,0,1.125883,0.158617,Rendi più veloce il caricamento delle immagini,Controlla che nessuno veda i dati degli altri
+0,1,1.011626,0.006741,Rendi più veloce il caricamento delle immagini,Misura quanto tempo impiega la pagina ad aprirsi
+0,1,1.197637,0.144599,Rendi più veloce il caricamento delle immagini,Prova cosa succede se manca la connessione
+0,0,1.220487,0.154528,Rendi più veloce il caricamento delle immagini,Scrivi i casi di prova per l'esportazione
+0,0,1.057181,0.114245,Rendi più veloce il caricamento delle immagini,Controlla che le notifiche arrivino una volta sola
+0,0,1.147184,0.18397,Rendi più veloce il caricamento delle immagini,Verifica le traduzioni in tutte le lingue
+1,1,0.937308,0.180176,Crea l'interfaccia di programmazione per i fornitori,Automatizza il calcolo delle tasse in fattura
+1,0,0.941746,0.110277,Crea l'interfaccia di programmazione per i fornitori,Programma le notifiche sul telefono
+1,0,1.079379,0.151801,Crea l'interfaccia di programmazione per i fornitori,Sposta l'archivio sul nuovo server
+1,0,0.91322,0.051432,Crea l'interfaccia di programmazione per i fornitori,Aggiungi il supporto a più lingue
+1,0,1.061001,0.123945,Crea l'interfaccia di programmazione per i fornitori,Scrivi la procedura che cancella i dati vecchi
+0,1,1.125266,0.273674,Crea l'interfaccia di programmazione per i fornitori,Verifica che lo sconto sia calcolato bene
+0,0,1.039624,0.103943,Crea l'interfaccia di programmazione per i fornitori,Prova il sito con molti utenti insieme
+0,1,1.064511,0.305339,Crea l'interfaccia di programmazione per i fornitori,Assicurati che la fattura riporti i totali corretti
+0,0,1.182522,0.080268,Crea l'interfaccia di programmazione per i fornitori,Cerca errori nel salvataggio delle bozze
+0,0,1.116574,0.151077,Crea l'interfaccia di programmazione per i fornitori,Controlla che il menu si apra su ogni telefono
+0,1,1.003375,0.039348,Crea l'interfaccia di programmazione per i fornitori,Simula un ordine dall'inizio alla fine
+0,0,1.025569,0.312896,Crea l'interfaccia di programmazione per i fornitori,Verifica che i dati importati siano completi
+0,0,1.109754,0.073537,Crea l'interfaccia di programmazione per i fornitori,Collauda la sincronizzazione del calendario
+0,0,1.155565,0.263246,Crea l'interfaccia di programmazione per i fornitori,Controlla che nessuno veda i dati degli altri
+0,0,1.23097,0.016343,Crea l'interfaccia di programmazione per i fornitori,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.186623,0.233426,Crea l'interfaccia di programmazione per i fornitori,Prova cosa succede se manca la connessione
+0,0,1.012083,0.10174,Crea l'interfaccia di programmazione per i fornitori,Scrivi i casi di prova per l'esportazione
+0,0,1.032861,0.215034,Crea l'interfaccia di programmazione per i fornitori,Controlla che le notifiche arrivino una volta sola
+0,0,1.187238,0.206233,Crea l'interfaccia di programmazione per i fornitori,Verifica le traduzioni in tutte le lingue
+1,0,1.008221,0.385343,Automatizza il calcolo delle tasse in fattura,Programma le notifiche sul telefono
+1,0,1.21643,0.341523,Automatizza il calcolo delle tasse in fattura,Sposta l'archivio sul nuovo server
+1,0,1.122718,0.270638,Automatizza il calcolo delle tasse in fattura,Aggiungi il supporto a più lingue
+1,0,0.957783,0.153682,Automatizza il calcolo delle tasse in fattura,Scrivi la procedura che cancella i dati vecchi
+0,1,0.921471,0.033531,Automatizza il calcolo delle tasse in fattura,Verifica che lo sconto sia calcolato bene
+0,0,1.286503,0.395309,Automatizza il calcolo delle tasse in fattura,Prova il sito con molti utenti insieme
+0,1,0.770335,0.042678,Automatizza il calcolo delle tasse in fattura,Assicurati che la fattura riporti i totali corretti
+0,0,1.226664,0.13963,Automatizza il calcolo delle tasse in fattura,Cerca errori nel salvataggio delle bozze
+0,0,1.206263,0.472732,Automatizza il calcolo delle tasse in fattura,Controlla che il menu si apra su ogni telefono
+0,1,1.085182,0.161593,Automatizza il calcolo delle tasse in fattura,Simula un ordine dall'inizio alla fine
+0,0,0.963714,0.153175,Automatizza il calcolo delle tasse in fattura,Verifica che i dati importati siano completi
+0,0,1.177738,0.252811,Automatizza il calcolo delle tasse in fattura,Collauda la sincronizzazione del calendario
+0,0,1.212405,0.432892,Automatizza il calcolo delle tasse in fattura,Controlla che nessuno veda i dati degli altri
+0,0,1.258739,0.197946,Automatizza il calcolo delle tasse in fattura,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.308236,0.365448,Automatizza il calcolo delle tasse in fattura,Prova cosa succede se manca la connessione
+0,0,1.119123,0.021105,Automatizza il calcolo delle tasse in fattura,Scrivi i casi di prova per l'esportazione
+0,0,1.103073,0.430697,Automatizza il calcolo delle tasse in fattura,Controlla che le notifiche arrivino una volta sola
+0,0,1.106347,0.152831,Automatizza il calcolo delle tasse in fattura,Verifica le traduzioni in tutte le lingue
+1,0,1.039624,0.015997,Programma le notifiche sul telefono,Sposta l'archivio sul nuovo server
+1,0,0.957342,0.012543,Programma le notifiche sul telefono,Aggiungi il supporto a più lingue
+1,0,0.944443,0.083583,Programma le notifiche sul telefono,Scrivi la procedura che cancella i dati vecchi
+0,0,1.064096,0.388974,Programma le notifiche sul telefono,Verifica che lo sconto sia calcolato bene
+0,0,1.132322,0.000696,Programma le notifiche sul telefono,Prova il sito con molti utenti insieme
+0,0,1.071318,0.418206,Programma le notifiche sul telefono,Assicurati che la fattura riporti i totali corretti
+0,0,1.165836,0.069146,Programma le notifiche sul telefono,Cerca errori nel salvataggio delle bozze
+0,1,0.697404,0.00449,Programma le notifiche sul telefono,Controlla che il menu si apra su ogni telefono
+0,0,1.021086,0.048393,Programma le notifiche sul telefono,Simula un ordine dall'inizio alla fine
+0,0,1.062107,0.268372,Programma le notifiche sul telefono,Verifica che i dati importati siano completi
+0,0,1.000656,0.014457,Programma le notifiche sul telefono,Collauda la sincronizzazione del calendario
+0,0,1.037926,0.05551,Programma le notifiche sul telefono,Controlla che nessuno veda i dati degli altri
+0,0,1.259265,0.046299,Programma le notifiche sul telefono,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.085858,0.056312,Programma le notifiche sul telefono,Prova cosa succede se manca la connessione
+0,0,1.119214,0.227054,Programma le notifiche sul telefono,Scrivi i casi di prova per l'esportazione
+0,1,0.579324,0.027135,Programma le notifiche sul telefono,Controlla che le notifiche arrivino una volta sola
+0,0,1.044656,0.152063,Programma le notifiche sul telefono,Verifica le traduzioni in tutte le lingue
+1,0,0.937694,0.029222,Sposta l'archivio sul nuovo server,Aggiungi il supporto a più lingue
+1,1,0.786473,0.042781,Sposta l'archivio sul nuovo server,Scrivi la procedura che cancella i dati vecchi
+0,0,1.295957,0.305019,Sposta l'archivio sul nuovo server,Verifica che lo sconto sia calcolato bene
+0,0,1.083114,0.023333,Sposta l'archivio sul nuovo server,Prova il sito con molti utenti insieme
+0,0,1.214336,0.326866,Sposta l'archivio sul nuovo server,Assicurati che la fattura riporti i totali corretti
+0,0,1.077361,0.044452,Sposta l'archivio sul nuovo server,Cerca errori nel salvataggio delle bozze
+0,0,1.186442,0.02562,Sposta l'archivio sul nuovo server,Controlla che il menu si apra su ogni telefono
+0,0,1.123466,0.047607,Sposta l'archivio sul nuovo server,Simula un ordine dall'inizio alla fine
+0,1,1.017371,0.169434,Sposta l'archivio sul nuovo server,Verifica che i dati importati siano completi
+0,0,1.176695,0.014142,Sposta l'archivio sul nuovo server,Collauda la sincronizzazione del calendario
+0,1,1.089014,0.015804,Sposta l'archivio sul nuovo server,Controlla che nessuno veda i dati degli altri
+0,0,1.282573,0.06854,Sposta l'archivio sul nuovo server,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.239326,0.012782,Sposta l'archivio sul nuovo server,Prova cosa succede se manca la connessione
+0,0,1.16666,0.193644,Sposta l'archivio sul nuovo server,Scrivi i casi di prova per l'esportazione
+0,0,1.024314,0.006172,Sposta l'archivio sul nuovo server,Controlla che le notifiche arrivino una volta sola
+0,0,1.098799,0.082809,Sposta l'archivio sul nuovo server,Verifica le traduzioni in tutte le lingue
+1,0,1.157642,0.056556,Aggiungi il supporto a più lingue,Scrivi la procedura che cancella i dati vecchi
+0,0,1.135081,0.295595,Aggiungi il supporto a più lingue,Verifica che lo sconto sia calcolato bene
+0,0,0.852995,0.012485,Aggiungi il supporto a più lingue,Prova il sito con molti utenti insieme
+0,0,1.118862,0.32376,Aggiungi il supporto a più lingue,Assicurati che la fattura riporti i totali corretti
+0,1,1.136186,0.035977,Aggiungi il supporto a più lingue,Cerca errori nel salvataggio delle bozze
+0,0,0.949276,0.031222,Aggiungi il supporto a più lingue,Controlla che il menu si apra su ogni telefono
+0,0,1.108113,0.014328,Aggiungi il supporto a più lingue,Simula un ordine dall'inizio alla fine
+0,0,0.925288,0.227642,Aggiungi il supporto a più lingue,Verifica che i dati importati siano completi
+0,0,1.093955,0.004623,Aggiungi il supporto a più lingue,Collauda la sincronizzazione del calendario
+0,0,1.199059,0.088002,Aggiungi il supporto a più lingue,Controlla che nessuno veda i dati degli altri
+0,0,1.211882,0.010845,Aggiungi il supporto a più lingue,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.176543,0.076968,Aggiungi il supporto a più lingue,Prova cosa succede se manca la connessione
+0,1,1.034829,0.143326,Aggiungi il supporto a più lingue,Scrivi i casi di prova per l'esportazione
+0,0,1.055562,0.057499,Aggiungi il supporto a più lingue,Controlla che le notifiche arrivino una volta sola
+0,1,0.714026,0.122495,Aggiungi il supporto a più lingue,Verifica le traduzioni in tutte le lingue
+0,0,0.998224,0.119358,Scrivi la procedura che cancella i dati vecchi,Verifica che lo sconto sia calcolato bene
+0,0,1.05761,0.095069,Scrivi la procedura che cancella i dati vecchi,Prova il sito con molti utenti insieme
+0,0,1.059239,0.133487,Scrivi la procedura che cancella i dati vecchi,Assicurati che la fattura riporti i totali corretti
+0,0,1.012642,0.004726,Scrivi la procedura che cancella i dati vecchi,Cerca errori nel salvataggio delle bozze
+0,0,1.146803,0.120444,Scrivi la procedura che cancella i dati vecchi,Controlla che il menu si apra su ogni telefono
+0,0,0.940343,0.025787,Scrivi la procedura che cancella i dati vecchi,Simula un ordine dall'inizio alla fine
+0,1,0.831777,0.057274,Scrivi la procedura che cancella i dati vecchi,Verifica che i dati importati siano completi
+0,0,1.146067,0.032118,Scrivi la procedura che cancella i dati vecchi,Collauda la sincronizzazione del calendario
+0,1,0.866808,0.070723,Scrivi la procedura che cancella i dati vecchi,Controlla che nessuno veda i dati degli altri
+0,0,1.228487,0.063111,Scrivi la procedura che cancella i dati vecchi,Misura quanto tempo impiega la pagina ad aprirsi
+0,0,1.180793,0.045349,Scrivi la procedura che cancella i dati vecchi,Prova cosa succede se manca la connessione
+0,0,0.99193,0.064618,Scrivi la procedura che cancella i dati vecchi,Scrivi i casi di prova per l'esportazione
+0,0,0.9398,0.072809,Scrivi la procedura che cancella i dati vecchi,Controlla che le notifiche arrivino una volta sola
+0,0,1.110573,0.012849,Scrivi la procedura che cancella i dati vecchi,Verifica le traduzioni in tutte le lingue
+1,0,1.125666,0.40777,Verifica che lo sconto sia calcolato bene,Prova il sito con molti utenti insieme
+1,1,0.670385,0.000882,Verifica che lo sconto sia calcolato bene,Assicurati che la fattura riporti i totali corretti
+1,0,0.979034,0.130247,Verifica che lo sconto sia calcolato bene,Cerca errori nel salvataggio delle bozze
+1,0,1.115608,0.471128,Verifica che lo sconto sia calcolato bene,Controlla che il menu si apra su ogni telefono
+1,1,1.088295,0.182518,Verifica che lo sconto sia calcolato bene,Simula un ordine dall'inizio alla fine
+1,0,0.725848,0.058121,Verifica che lo sconto sia calcolato bene,Verifica che i dati importati siano completi
+1,0,1.144271,0.254533,Verifica che lo sconto sia calcolato bene,Collauda la sincronizzazione del calendario
+1,0,1.168589,0.351328,Verifica che lo sconto sia calcolato bene,Controlla che nessuno veda i dati degli altri
+1,0,1.18148,0.248491,Verifica che lo sconto sia calcolato bene,Misura quanto tempo impiega la pagina ad aprirsi
+1,0,1.061132,0.288816,Verifica che lo sconto sia calcolato bene,Prova cosa succede se manca la connessione
+1,0,1.022083,0.04222,Verifica che lo sconto sia calcolato bene,Scrivi i casi di prova per l'esportazione
+1,0,1.027289,0.374056,Verifica che lo sconto sia calcolato bene,Controlla che le notifiche arrivino una volta sola
+1,0,0.913363,0.085385,Verifica che lo sconto sia calcolato bene,Verifica le traduzioni in tutte le lingue
+1,0,1.196707,0.438505,Prova il sito con molti utenti insieme,Assicurati che la fattura riporti i totali corretti
+1,0,1.106202,0.077148,Prova il sito con molti utenti insieme,Cerca errori nel salvataggio delle bozze
+1,0,1.076623,0.004471,Prova il sito con molti utenti insieme,Controlla che il menu si apra su ogni telefono
+1,0,0.910552,0.051424,Prova il sito con molti utenti insieme,Simula un ordine dall'inizio alla fine
+1,0,1.02525,0.291557,Prova il sito con molti utenti insieme,Verifica che i dati importati siano completi
+1,0,1.114945,0.017983,Prova il sito con molti utenti insieme,Collauda la sincronizzazione del calendario
+1,0,0.98884,0.068224,Prova il sito con molti utenti insieme,Controlla che nessuno veda i dati degli altri
+1,1,1.061233,0.044529,Prova il sito con molti utenti insieme,Misura quanto tempo impiega la pagina ad aprirsi
+1,1,0.91203,0.069529,Prova il sito con molti utenti insieme,Prova cosa succede se manca la connessione
+1,0,1.09263,0.235624,Prova il sito con molti utenti insieme,Scrivi i casi di prova per l'esportazione
+1,0,1.102226,0.035918,Prova il sito con molti utenti insieme,Controlla che le notifiche arrivino una volta sola
+1,0,1.122706,0.169377,Prova il sito con molti utenti insieme,Verifica le traduzioni in tutte le lingue
+1,0,1.127878,0.147811,Assicurati che la fattura riporti i totali corretti,Cerca errori nel salvataggio delle bozze
+1,0,1.149443,0.502243,Assicurati che la fattura riporti i totali corretti,Controlla che il menu si apra su ogni telefono
+1,1,1.048211,0.205582,Assicurati che la fattura riporti i totali corretti,Simula un ordine dall'inizio alla fine
+1,0,0.653143,0.0581,Assicurati che la fattura riporti i totali corretti,Verifica che i dati importati siano completi
+1,0,1.155704,0.27889,Assicurati che la fattura riporti i totali corretti,Collauda la sincronizzazione del calendario
+1,0,1.139361,0.368618,Assicurati che la fattura riporti i totali corretti,Controlla che nessuno veda i dati degli altri
+1,0,1.284839,0.276826,Assicurati che la fattura riporti i totali corretti,Misura quanto tempo impiega la pagina ad aprirsi
+1,0,1.239021,0.304641,Assicurati che la fattura riporti i totali corretti,Prova cosa succede se manca la connessione
+1,0,1.086924,0.055294,Assicurati che la fattura riporti i totali corretti,Scrivi i casi di prova per l'esportazione
+1,0,1.073333,0.395588,Assicurati che la fattura riporti i totali corretti,Controlla che le notifiche arrivino una volta sola
+1,0,1.011415,0.092792,Assicurati che la fattura riporti i totali corretti,Verifica le traduzioni in tutte le lingue
+1,0,1.214987,0.106731,Cerca errori nel salvataggio delle bozze,Controlla che il menu si apra su ogni telefono
+1,0,1.064076,0.008935,Cerca errori nel salvataggio delle bozze,Simula un ordine dall'inizio alla fine
+1,0,0.905586,0.087812,Cerca errori nel salvataggio delle bozze,Verifica che i dati importati siano completi
+1,0,1.278168,0.020638,Cerca errori nel salvataggio delle bozze,Collauda la sincronizzazione del calendario
+1,0,1.238081,0.08867,Cerca errori nel salvataggio delle bozze,Controlla che nessuno veda i dati degli altri
+1,0,1.196481,0.034459,Cerca errori nel salvataggio delle bozze,Misura quanto tempo impiega la pagina ad aprirsi
+1,0,1.101066,0.062466,Cerca errori nel salvataggio delle bozze,Prova cosa succede se manca la connessione
+1,1,1.091205,0.052542,Cerca errori nel salvataggio delle bozze,Scrivi i casi di prova per l'esportazione
+1,0,1.128353,0.080921,Cerca errori nel salvataggio delle bozze,Controlla che le notifiche arrivino una volta sola
+1,1,0.984429,0.031171,Cerca errori nel salvataggio delle bozze,Verifica le traduzioni in tutte le lingue
+1,0,1.061902,0.082363,Controlla che il menu si apra su ogni telefono,Simula un ordine dall'inizio alla fine
+1,0,1.07093,0.323083,Controlla che il menu si apra su ogni telefono,Verifica che i dati importati siano completi
+1,0,1.178185,0.034524,Controlla che il menu si apra su ogni telefono,Collauda la sincronizzazione del calendario
+1,0,0.948569,0.058235,Controlla che il menu si apra su ogni telefono,Controlla che nessuno veda i dati degli altri
+1,0,1.124665,0.077087,Controlla che il menu si apra su ogni telefono,Misura quanto tempo impiega la pagina ad aprirsi
+1,0,1.127099,0.066449,Controlla che il menu si apra su ogni telefono,Prova cosa succede se manca la connessione
+1,0,1.288211,0.29498,Controlla che il menu si apra su ogni telefono,Scrivi i casi di prova per l'esportazione
+1,1,0.840501,0.027839,Controlla che il menu si apra su ogni telefono,Controlla che le notifiche arrivino una volta sola
+1,0,1.007089,0.195284,Controlla che il menu si apra su ogni telefono,Verifica le traduzioni in tutte le lingue
+1,0,0.89645,0.152086,Simula un ordine dall'inizio alla fine,Verifica che i dati importati siano completi
+1,0,1.027567,0.011724,Simula un ordine dall'inizio alla fine,Collauda la sincronizzazione del calendario
+1,0,1.079121,0.10983,Simula un ordine dall'inizio alla fine,Controlla che nessuno veda i dati degli altri
+1,0,1.131495,0.008303,Simula un ordine dall'inizio alla fine,Misura quanto tempo impiega la pagina ad aprirsi
+1,0,1.072646,0.0863,Simula un ordine dall'inizio alla fine,Prova cosa succede se manca la connessione
+1,0,1.084742,0.067209,Simula un ordine dall'inizio alla fine,Scrivi i casi di prova per l'esportazione
+1,0,0.991371,0.088049,Simula un ordine dall'inizio alla fine,Controlla che le notifiche arrivino una volta sola
+1,0,1.102569,0.073445,Simula un ordine dall'inizio alla fine,Verifica le traduzioni in tutte le lingue
+1,0,1.112645,0.173722,Verifica che i dati importati siano completi,Collauda la sincronizzazione del calendario
+1,1,1.010754,0.165478,Verifica che i dati importati siano completi,Controlla che nessuno veda i dati degli altri
+1,0,1.157854,0.230718,Verifica che i dati importati siano completi,Misura quanto tempo impiega la pagina ad aprirsi
+1,0,0.926928,0.12605,Verifica che i dati importati siano completi,Prova cosa succede se manca la connessione
+1,0,0.878056,0.10162,Verifica che i dati importati siano completi,Scrivi i casi di prova per l'esportazione
+1,0,0.967662,0.200591,Verifica che i dati importati siano completi,Controlla che le notifiche arrivino una volta sola
+1,0,0.673229,0.016545,Verifica che i dati importati siano completi,Verifica le traduzioni in tutte le lingue
+1,0,1.295228,0.058572,Collauda la sincronizzazione del calendario,Controlla che nessuno veda i dati degli altri
+1,0,1.247561,0.020556,Collauda la sincronizzazione del calendario,Misura quanto tempo impiega la pagina ad aprirsi
+1,0,1.227654,0.046623,Collauda la sincronizzazione del calendario,Prova cosa succede se manca la connessione
+1,0,1.27818,0.128107,Collauda la sincronizzazione del calendario,Scrivi i casi di prova per l'esportazione
+1,0,1.121117,0.038187,Collauda la sincronizzazione del calendario,Controlla che le notifiche arrivino una volta sola
+1,0,1.177972,0.083239,Collauda la sincronizzazione del calendario,Verifica le traduzioni in tutte le lingue
+1,0,1.279633,0.148498,Controlla che nessuno veda i dati degli altri,Misura quanto tempo impiega la pagina ad aprirsi
+1,0,1.10965,0.003061,Controlla che nessuno veda i dati degli altri,Prova cosa succede se manca la connessione
+1,0,1.297355,0.269377,Controlla che nessuno veda i dati degli altri,Scrivi i casi di prova per l'esportazione
+1,0,0.838748,0.005549,Controlla che nessuno veda i dati degli altri,Controlla che le notifiche arrivino una volta sola
+1,0,1.209351,0.092023,Controlla che nessuno veda i dati degli altri,Verifica le traduzioni in tutte le lingue
+1,1,1.109483,0.127295,Misura quanto tempo impiega la pagina ad aprirsi,Prova cosa succede se manca la connessione
+1,0,1.233031,0.097188,Misura quanto tempo impiega la pagina ad aprirsi,Scrivi i casi di prova per l'esportazione
+1,0,1.179231,0.113167,Misura quanto tempo impiega la pagina ad aprirsi,Controlla che le notifiche arrivino una volta sola
+1,0,1.33094,0.131134,Misura quanto tempo impiega la pagina ad aprirsi,Verifica le traduzioni in tutte le lingue
+1,0,1.17989,0.218009,Prova cosa succede se manca la connessione,Scrivi i casi di prova per l'esportazione
+1,0,1.069424,0.01003,Prova cosa succede se manca la connessione,Controlla che le notifiche arrivino una volta sola
+1,0,1.116568,0.061751,Prova cosa succede se manca la connessione,Verifica le traduzioni in tutte le lingue
+1,0,1.225162,0.263236,Scrivi i casi di prova per l'esportazione,Controlla che le notifiche arrivino una volta sola
+1,1,0.972744,0.076941,Scrivi i casi di prova per l'esportazione,Verifica le traduzioni in tutte le lingue
+1,0,1.129242,0.11056,Controlla che le notifiche arrivino una volta sola,Verifica le traduzioni in tutte le lingue
